@@ -1,0 +1,2195 @@
+{
+  "version": "1.0.0",
+  "title": "Licensing deal terms disclosed by the IPO cohort, read from SEC filings",
+  "status": "Read on 2026-12-08 from the filings listed in filingsRead. Fields, cohort and cutoff were fixed and committed before the first filing was read.",
+  "readOn": "2026-12-08",
+  "cohort": {
+    "source": "data/ipo-evidence-ledger.json",
+    "ledgerVersion": "1.1.0",
+    "issuers": 39,
+    "rule": "The 39 issuers in the existing ledger (US life-sciences IPOs and direct listings priced from 1 July 2025 to 1 October 2026). No issuer is added or removed for this reading."
+  },
+  "sources": {
+    "forms": [
+      "8-K (Item 1.01)",
+      "10-K",
+      "10-Q",
+      "exhibits filed with those forms"
+    ],
+    "window": "Filings made by each cohort issuer on SEC EDGAR after its IPO pricing date and on or before dataThrough.",
+    "dataThrough": "2026-11-30",
+    "dataThroughRule": "Set and committed before the first filing is read, and the same date for every issuer."
+  },
+  "fields": {
+    "issuerId": "The issuer's id in data/ipo-evidence-ledger.json (for example LSH-2025Q3-25942).",
+    "counterparty": "The other party to the agreement, as named in the filing read.",
+    "signingDate": "Date the agreement was entered into, as stated in the filing read (ISO 8601).",
+    "direction": "in-license when the cohort issuer receives rights to the asset; out-license when it grants them.",
+    "developmentStage": "Clinical stage of the licensed asset at signing, using the stage categories already used on /biotech-ipos-2025-2026: Preclinical; No trial started; Phase 1; Phase 1/2; Phase 2; Phase 2/3; Phase 3; Marketing application submitted; Not stated in the filing read.",
+    "upfrontUsd": "Upfront or signing payment in US dollars, only when the filing states a dollar amount.",
+    "milestoneTotalUsd": "Total of development, regulatory and commercial milestone payments in US dollars, only when the filing states a dollar amount. A total written as up to a figure is recorded as that figure and the quote keeps the words up to.",
+    "royaltyStated": "true when the filing states that royalties are payable on the asset; false when it does not.",
+    "sourceUrl": "SEC EDGAR URL of the document the values were read from.",
+    "accession": "EDGAR accession number of that filing.",
+    "quote": "The passage the values were read from, copied word for word."
+  },
+  "rules": [
+    "Numbers are taken only from dollar amounts written in the filing read. Nothing is estimated, converted or summed from other documents.",
+    "Where a filing redacts or omits an amount as confidential, the value is \"Not stated in the filing read\".",
+    "A milestone total written as up to a figure is stored in milestoneTotalUsd, and the quote keeps the words up to.",
+    "The page built from this file will publish counts and medians only. It will not rank or order individual deals."
+  ],
+  "readingConventions": [
+    "Written before the first record was taken and committed with the records.",
+    "Only the primary document of each 8-K (Item 1.01), 10-K and 10-Q was read. Exhibits, including the agreements themselves, and filings before the IPO pricing date (such as the 424B4) were not read.",
+    "An agreement is recorded when rights to a drug candidate, product, technology platform or patents are licensed into or out of the issuer, or when a collaboration grants or options such rights. Leases, loans, equity, services, supply, internal-use software, separation agreements and acquisitions of companies are not recorded. An agreement under which the filing says rights are granted in both directions is not recorded, because it has no single direction.",
+    "An agreement disclosed in several filings is one record, read from the earliest filing in filingsRead that states its terms. Values from different filings are not combined. Amendments belong to the original agreement.",
+    "A milestone total is recorded only when the filing writes one figure for it. Development and commercial components given without a written total are not added together; a figure given per product, or one that combines upfront and milestone payments, is not recorded as a total.",
+    "Amounts written in a currency other than US dollars are recorded as not stated. Upfront consideration paid only in shares, with no dollar amount for the payment, is recorded as not stated.",
+    "A quote may join up to three passages from the same filing with \" [...] \"; each passage is checked word for word against the filing."
+  ],
+  "records": [
+    {
+      "issuerId": "LSH-2026Q3-02369",
+      "counterparty": "AbbVie Biotechnology Ltd (Puerto Rico branch)",
+      "signingDate": "2025-05",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 335000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526458444/adrx-20260930.htm",
+      "accession": "0001193125-26-458444",
+      "quote": "Collaboration and license option agreement In May 2025, we entered into the Collaboration and License Option Agreement (the \"AbbVie Agreement\") with the Puerto Rico branch of AbbVie Biotechnology Ltd (\"AbbVie\"), pursuant to which we will use our proprietary platform, and AbbVie may contribute certain technology, to develop therapeutic agents that contain siRNA directed to certain agreed upon collaboration targets, in multiple disease areas including neuroscience, immunology and oncology, which AbbVie may select for further development. [...] Under the terms of the AbbVie Agreement, we received a $335.0 million upfront payment from AbbVie. [...] In addition, contingent upon AbbVie exercising the option to acquire a target license, we are eligible to receive development and commercial milestone payments up to $3.5 billion, sales milestone payments up to $3.95 billion for all licensed targets, and tiered 17 royalty earnout payments on net sales of licensed products sold by AbbVie, its affiliates and sublicensees at rates in the high single digits to mid-teens subject to reduction in specified circumstances."
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "counterparty": "Institute for Protein Innovation, Inc.",
+      "signingDate": "2021-11-01",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 200000,
+      "milestoneTotalUsd": 24000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526131748/aktis_12.31.25_10k.htm",
+      "accession": "0001193125-26-131748",
+      "quote": "Institute for Protein Innovation License Agreement On November 1, 2021, we and the Institute for Protein Innovation, Inc., or IPI, entered into an Exclusive License Agreement, as amended on July 26, 2022, the IPI Agreement, pursuant to which IPI granted us an exclusive, worldwide license, with the right to sublicense (subject to certain conditions), under certain of IPI's patents and know-how related to certain binder proteins, targeting up to 14 target proteins, including Nectin-4, to research, develop, make, have made, and commercialize certain products. [...] Upon execution of the IPI Agreement, we paid an upfront license fee of $0.2 million and are required to pay an annual license fee of less than $0.1 million until the first commercial sale of the first licensed product, pursuant to which we have paid an aggregate of $0.2 million through December 31, 2025. The IPI Agreement requires us to pay up to an aggregate of $24.0 million upon achievement of certain regulatory and development milestones. In addition, if we successfully commercialize a licensed product under the IPI Agreement, we are required to pay low single-digit royalties on net sales, on a product-by-product and country-by-country basis, subject to specified reductions, until the later of (a) the expiration of the last to expire valid claim covering the manufacture, use or sale of such licensed product in such country or (b) ten years after the first licensed product sale in such country."
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "counterparty": "TRIUMF Inc. and TRIUMF Innovations, Inc. and the University of British Columbia and BC Cancer",
+      "signingDate": "2022-07-21",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 100000,
+      "milestoneTotalUsd": 2000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526131748/aktis_12.31.25_10k.htm",
+      "accession": "0001193125-26-131748",
+      "quote": "TRIUMF License Agreement On July 21, 2022, we and TRIUMF Inc., a Canadian non-profit, or TRIUMF, TRIUMF Innovations, Inc., a Canadian non-profit, the University of British Columbia, and BC Cancer, a provincial health services authority, entered into a License Agreement, the TRIUMF License. Pursuant to the TRIUMF License, TRIUMF, the University of British Columbia and BC Cancer, or the Licensors, granted us a non-exclusive, worldwide license, with right to sublicense (subject to certain conditions), under certain patents and know-how related to the Licensors' chelator technology to make, use, sell, offer for sale, import, and export certain radiopharmaceutical products for the diagnosis, treatment, amelioration, and prevention of human diseases and conditions. None of our product candidates currently incorporate, or rely on, the licensed patents and know-how from the TRIUMF License. We paid an initial license fee of $0.1 million upon execution of the TRIUMF License. The TRIUMF License requires us to pay up to an aggregate of $2.0 million upon achievement of certain regulatory and development milestones. We are also obligated to pay low single digit royalties on net sales of licensed products, on a product-by-product basis."
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "counterparty": "Regents of the University of Minnesota",
+      "signingDate": "2023-03-03",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 100000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526131748/aktis_12.31.25_10k.htm",
+      "accession": "0001193125-26-131748",
+      "quote": "University of Minnesota License Agreement On March 3, 2023, we and the Regents of the University of Minnesota, or the University of Minnesota, entered into an Exclusive License Agreement, the Minnesota License, pursuant to which the University of Minnesota and the Stanford University, or Stanford, granted us, solely for human and veterinary uses, an exclusive license under the University of Minnesota's and Stanford's rights in certain patents related to certain binding proteins to make, use, sell, offer for sale, and import certain therapeutic and diagnostic products in the countries where there are licensed patents and a non-exclusive license to use licensed technical information. None of our product candidates incorporate, or rely on, the patents and know-how from the Minnesota License. We paid an upfront fee of $0.1 million upon entering into the Minnesota License and paid an annual license fee of less than $0.1 million throughout the term of the Minnesota License, pursuant to which we have paid an aggregate of $0.4 million through September 30, 2025. [...] In addition, the Company will make running royalty payments on a product-by-product basis based on a low single digit percentages of net sales, until expiration of the Minnesota License, which is when there is no longer a valid claim covering a licensed product, unless earlier terminated."
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "counterparty": "Eli Lilly and Company",
+      "signingDate": "2024-05-16",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 60000000,
+      "milestoneTotalUsd": 1200000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526131748/aktis_12.31.25_10k.htm",
+      "accession": "0001193125-26-131748",
+      "quote": "Eli Lilly and Company License, Research and Collaboration Agreement On May 16, 2024, we and Eli Lilly entered into a License, Research and Collaboration Agreement, the Collaboration Agreement. Pursuant to the Collaboration Agreement, we granted Eli Lilly an exclusive (even as to us and our affiliates), royalty-bearing, worldwide license, with the right to sublicense, to certain of our patents and other intellectual property rights to exploit certain compounds and therapeutic or diagnostic products that contain such compounds solely as products that contain a radioactive isotope. [...] Eli Lilly paid us an upfront license fee of $60.0 million upon execution of the Collaboration Agreement. The Collaboration Agreement requires Eli Lilly to pay up to an aggregate of $525.0 million upon achievement of certain research, development, regulatory and commercial launch milestones and up to an aggregate of $630 million upon achievement of certain sales milestones. In addition, if Eli Lilly successfully commercializes a therapeutic or diagnostic product under the Collaboration Agreement, Eli Lilly is required to pay us tiered royalties of up to 10% based on annual net sales, on a product-by-product and country-by-country basis, subject to specified reductions, until the later of the expiration of licensed patent rights in a country, expiration of regulatory exclusivity, or ten years after the first product sale in such country. [...] Eli Lilly collaboration In May 2024, we entered into a discovery collaboration with Eli Lilly to leverage our proprietary miniprotein radioconjugate platform to generate novel anticancer radiopharmaceuticals against targets beyond the scope of our unpartnered pipeline programs. We received a $60.0 million upfront cash payment in addition to an equity investment and are eligible to receive up to an additional $1.2 billion upon achievement of preclinical, clinical, regulatory, and commercial milestones, as well as tiered royalties."
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "counterparty": "Brigham and Woman's Hospital, Inc.",
+      "signingDate": "2018-06-19",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": 8600000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385356/apmd-20260630.htm",
+      "accession": "0001193125-26-385356",
+      "quote": "COMMITMENTS AND CONTINGENCIES BWH License Agreement - The Company signed an Exclusive Patent License Agreement with the Brigham and Woman's Hospital, Inc. (\"BWH\"), now a subsidiary of Mass General Brigham, Inc., on June 19, 2018 (as amended and restated on December 29, 2020 and further amended on July 27, 2023, the \"BWH License\"). Under the BWH License, the Company is required to make milestone payments up to $ 8.6 million upon achievement of certain development, regulatory and commercial milestones across three different products including Oxnimbi. Subject to an annual minimum royalty amount that is creditable against royalties earned in the same calendar year for which the minimum royalty is paid, the Company agreed to pay BWH royalties equal to a low single digit percentage of net sales of the products covered by the BWH License and a tiered low double-digit percentage of revenue that the Company receives from sublicensing."
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "counterparty": "Desitin Arzneimittel GmbH and Cereus Pharma AB",
+      "signingDate": "2025-04",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 50000000,
+      "milestoneTotalUsd": 85000000,
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385356/apmd-20260630.htm",
+      "accession": "0001193125-26-385356",
+      "quote": "Desitin APA - In April 2025, the Company entered into the Desitin APA with Desiti n and Cereus, pursuant to which it purchased the Purchased Sulthiame IP and obtained a perpetual, irrevocable exclusive, and fully paid-up license to the Licensed Sulthiame IP. As consideration under the Desitin APA, the Company paid Desitin an upfront amount of $ 50.0 million. In addition to the upfront $ 50.0 million, upon achievement of certain development and regulatory milestones, the Company was previously required to pay Desitin up to $ 85.0 million in the aggregate (the \"Milestone Payments\"). The Company was also previously required to make certain earnout payments to Desitin based on set percentages of net sales if approved product is achieved."
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "counterparty": "Shionogi & Co., Ltd.",
+      "signingDate": "2025-04",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 55000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385356/apmd-20260630.htm",
+      "accession": "0001193125-26-385356",
+      "quote": "Negotiations ensued pursuant to the exercise of such right of first negotiation with respect to the Optioned Selective NRI/CAI IP and in April 2025, the Company and Shionogi entered into a joint ownership agreement (the \"Joint Ownership Agreement\") and a SASS CAI and Selective NRI/CAI Contribution Agreement with SASS (the \"Contribution Agreement\"). Pursuant to the Joint Ownership Agreement in April 2025, Apnimed granted to Shionogi (i) a 50 % joint ownership interest in the Purchased Sulthiame IP, (ii) a co-exclusive license under the Licensed Sulthiame IP and (iii) a co-exclusive license under certain intellectual property in respect of the compound atomoxetine (\"Atomoxetine Licensed IP\", and together with the intellectual property described in subsections (i) and (ii), the \"Joint Ownership IP\"). In addition to rights in the Joint Ownership IP, Shionogi was granted an exclusive right, exercisable at any time during the term of the Contribution Agreement to negotiate for additional rights over the Joint Ownership IP controlled by SASS to develop, manufacture or commercialize a product in Japan, South Korea, and Taiwan and the People's Republic of China (the \"Shionogi Option\"). Shionogi paid Apnimed $ 55.0 million upon execution of the Joint Ownership Agreement ."
+    },
+    {
+      "issuerId": "LSH-2026Q3-58707",
+      "counterparty": "Alamar Biosciences, Inc.",
+      "signingDate": "2023-06-01",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526380228/atto-20260630.htm",
+      "accession": "0001193125-26-380228",
+      "quote": "License Agreements Alamar Platform License Agreement On June 1, 2023, the Company and Alamar Biosciences, Inc. (\"Alamar\") entered into a Platform License Agreement, which was subsequently amended and restated (as amended and restated, the \"Alamar Platform License Agreement\"). Under the Alamar Platform License Agreement, Alamar granted the Company a worldwide, non-transferable, sublicensable license to use the antibody engineering platform developed by or on behalf of Alamar (the \"ATTOBODY Platform\") within the therapeutic field. The license is exclusive with respect to Alamar patents and patent applications and non-exclusive with respect to Alamar know-how. In connection with the Alamar Platform License Agreement, the Company issued 2,428,646 shares of its common stock to Alamar as consideration for the license. Alamar is further entitled to development and regulatory milestone payments of up to $ 0.8 million and $ 3.5 million, respectively, or up to $ 4.3 million in the aggregate per product, on a product-by-product basis, as well as royalties on net sales of the covered products in the low-single-digit percentage range."
+    },
+    {
+      "issuerId": "LSH-2026Q3-58707",
+      "counterparty": "EndPath RadioTherapeutics, Inc.",
+      "signingDate": "2025-07",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526380228/atto-20260630.htm",
+      "accession": "0001193125-26-380228",
+      "quote": "EndPath License Agreement and Equity Distribution In July 2025, the Company entered into a license agreement with EndPath RadioTherapeutics, Inc. (formerly Isotovia Biosciences, Inc.) (\"EndPath\") pursuant to which the Company granted EndPath an exclusive, worldwide license to certain of the Company's ATTOBODY Platform technology for use in the development and commercialization of radioligand products (the \"EndPath Agreement\"). Under the EndPath Agreement, the Company is responsible for using its ATTOBODY Platform technology to generate and develop initial Attobodies directed to two initial targets. As consideration for the license and related research and development obligations, the Company received 24,000,000 shares of EndPath common stock, of which 6,000,000 shares are subject to repurchase if specified conditions are not met, including the first accepted investigational new drug filing for a lead product, or certain termination events. The Company is also eligible to receive additional consideration under the EndPath Agreement of up to $ 14.5 million in development and regulatory milestone payments, up to $ 170.0 million in sales milestone payments, and low single-digit royalties on worldwide annual net sales of licensed products."
+    },
+    {
+      "issuerId": "LSH-2026Q2-40171",
+      "counterparty": "PARI Pharma GmbH",
+      "signingDate": "2017-04",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526254623/ck0001540171-20260331.htm",
+      "accession": "0001193125-26-254623",
+      "quote": "License Agreement In April 2017, the Company entered into a license agreement, or the PARI License Agreement, with PARI Pharma GmbH, or PARI. Pursuant to the PARI License Agreement, PARI granted the Company an exclusive, sublicensable license to use its nebulizer devices for the development and commercialization of certain inhalant drug products as outlined in the PARI License Agreement. [...] As consideration for the PARI License Agreement, the Company paid a non-refundable up-front initial payment of 400 thousand EUR ($ 0.4 million). In addition, the Company agreed to make payments upon the achievement of certain developmental and regulatory milestones as it relates to its Drug Product, including initiation of Phase 2 and Phase 3 clinical trials, acceptance for filing by either the FDA or the European Medicines Agency, or the EMA, and approval by either the FDA or the EMA. Upon the achievement of these development and regulatory milestones, the Company is required to make payments up to, in aggregate, a low-mid single-digit million-euro amount for products using the device. [...] After approval occurs, the Company is also required to pay PARI royalties equal to mid-single-digit percentage of net sales over a certain period."
+    },
+    {
+      "issuerId": "LSH-2026Q3-31524",
+      "counterparty": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "signingDate": "2025-09",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 32500000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026060905/bhb-20260630.htm",
+      "accession": "0001628280-26-060905",
+      "quote": "Hengrui Pharmaceuticals Exclusive License Agreement The Company entered into an Exclusive License Agreement (the \"License Agreement\") with Jiangsu Hengrui Pharmaceuticals Co., Ltd. [...] Pursuant to the terms of the Exclusive License Agreement, Hengrui received a $32.5 million upfront payment and 32,500,000 shares of non-voting Series A redeemable convertible preferred stock as consideration at an original price of $1.00 per share. [...] Hengrui is also potentially eligible to receive additional payments (i) up to $23.0 million upon achievement of certain technology transfer and development milestones and (ii) up to $1.0 billion upon achievement of certain commercial milestones. in addition to tiered royalties on a Licensed Product-by-Licensed Product basis and country-by-country basis ranging from 5% to 10%, on total annual net sales of each such Licensed Product and will be compensated for ongoing program expenses."
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "counterparty": "Seven and Eight Biotherapeutics Corp.",
+      "signingDate": "2023-03-29",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 10500000,
+      "milestoneTotalUsd": 369600000,
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm",
+      "accession": "0001193125-26-130395",
+      "quote": "Collaboration and License and Development Agreements with Seven and Eight and SW On March 29, 2023, we entered into an Exclusive Collaboration Agreement, or the Seven and Eight Collaboration Agreement, with Seven and Eight Biotherapeutics Corp. and related entities, collectively known as Seven and Eight, and an Exclusive License and Development Agreement, or the SW License Agreement, with Seven and Eight and Superb Wisdom Limited, or SW. Under each agreement, Seven and Eight and SW granted us a worldwide, exclusive license under certain of their patents, know-how, and other intellectual property rights to develop and commercialize certain TLR 7 and 8 agonist product candidates, including our product candidate, EIK1001. [...] We paid Seven and Eight and SW aggregate upfront payments of $11.0 million in cash ($10.5 million to Seven and Eight and $0.5 million to SW), and issued two Simple Agreements for Future Equity, or SAFEs, equal to $35.0 million ($31.5 million to Seven and Eight and $3.5 million to SW) upon entering into the applicable agreement. [...] We have also agreed to pay Seven and Eight additional milestone payments in the amount of up to approximately $369.6 million, of which $219.6 million are payable for a compound that is not a conjugate and $150.0 million for a compound that is a conjugate, in each case upon the achievement of certain development and regulatory milestones."
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "counterparty": "Seven and Eight Biotherapeutics Corp. and Superb Wisdom Limited",
+      "signingDate": "2023-03-29",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 500000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm",
+      "accession": "0001193125-26-130395",
+      "quote": "Collaboration and License and Development Agreements with Seven and Eight and SW On March 29, 2023, we entered into an Exclusive Collaboration Agreement, or the Seven and Eight Collaboration Agreement, with Seven and Eight Biotherapeutics Corp. and related entities, collectively known as Seven and Eight, and an Exclusive License and Development Agreement, or the SW License Agreement, with Seven and Eight and Superb Wisdom Limited, or SW. Under each agreement, Seven and Eight and SW granted us a worldwide, exclusive license under certain of their patents, know-how, and other intellectual property rights to develop and commercialize certain TLR 7 and 8 agonist product candidates, including our product candidate, EIK1001. [...] We paid Seven and Eight and SW aggregate upfront payments of $11.0 million in cash ($10.5 million to Seven and Eight and $0.5 million to SW), and issued two Simple Agreements for Future Equity, or SAFEs, equal to $35.0 million ($31.5 million to Seven and Eight and $3.5 million to SW) upon entering into the applicable agreement. [...] We have also agreed to pay SW additional milestone payments in the amount of up to $29.4 million and $350.0 million upon the achievement of certain regulatory and commercial milestones, respectively."
+    },
+    {
+      "issuerId": "LSH-2026Q3-88082",
+      "counterparty": "Not named in the filing read",
+      "signingDate": "Not stated in the filing read",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm",
+      "accession": "0001193125-26-458476",
+      "quote": "The Company is also party to a mouse platform agreement with an unrelated third party. Under the agreement, the Company was granted non-exclusive licenses to use transgenic mice to generate antibodies and to exploit products containing the resulting antibodies (Antibody Products). Under the agreement, the Company paid a one-time initial technology access fee and is obligated to pay annual low five-digit maintenance fees per distinct antigen with which the Company immunized the mice, continuing until the first commercial sale of an Antibody Product. In addition, the agreement requires the Company to make certain development and commercial milestone payments upon the achievement of specified events by each Antibody Product, as well as pay royalties on net sales of Antibody Products. Aggregate milestone payments are up to the low double-digit millions of dollars per distinct Antibody Product. Royalties under the agreement are a low single digit percentage of net sales of all Antibody Products and are payable on a product-by-product and country-by-country basis beginning with the first commercial sale of the applicable Antibody Product in the applicable country and continuing for 10 years thereafter."
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "counterparty": "Dermira, Inc., a wholly owned subsidiary of Eli Lilly and Company",
+      "signingDate": "2020-12",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 7500000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2044725/000119312525315972/evmn-20250930.htm",
+      "accession": "0001193125-25-315972",
+      "quote": "In December 2020, we entered into a License, Development and Commercialization Agreement with Dermira (the Dermira License Agreement\") pursuant to which Dermira granted us an exclusive, worldwide license to develop and commercialize certain compounds, including the compound in development by us known as EVO756. [...] In consideration for the licenses granted to us under the Dermira License Agreement, we paid to Dermira a $7.5 million upfront license fee. [...] We are also obligated to pay to Dermira up to $45.0 million in development milestones for the development of EVO756 (or up to $135.0 million for the development of all licensed products), and up to $240.0 million in sales milestones for the development of EVO756 (or up to $720.0 million for the development of all licensed products) as well as tiered royalty payments in mid-single digit to low-tens percentages on worldwide sales of the licensed products."
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "counterparty": "Maruho Co., Ltd.",
+      "signingDate": "2023-09",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2044725/000119312525315972/evmn-20250930.htm",
+      "accession": "0001193125-25-315972",
+      "quote": "Maruho Japan Agreement In September 2023, we entered into a strategic collaboration with Maruho and granted Maruho an exclusive license to develop and commercialize EVO756 in Japan (the \"Maruho Japan Agreement\"). Under the Maruho Japan Agreement, we are eligible to receive up to $60.0 million in upfront and customary milestone payments and royalty payments on future sales of EVO756 in Japan."
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "counterparty": "Maruho Co., Ltd.",
+      "signingDate": "2024-03",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2044725/000119312525315972/evmn-20250930.htm",
+      "accession": "0001193125-25-315972",
+      "quote": "Maruho Greater Asia Agreement In March 2024, we entered into a second strategic collaboration with Maruho (the \"Maruho Greater Asia Agreement\") and granted Maruho the exclusive license to develop and commercialize EVO756 in Greater China and certain other Asian countries. Under the Maruho Greater Asia Agreement, we are eligible to receive up to $62.0 million in upfront and customary milestone payments."
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "counterparty": "AprilBio Co., Ltd.",
+      "signingDate": "2024-06",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 15000000,
+      "milestoneTotalUsd": 460000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2044725/000119312525315972/evmn-20250930.htm",
+      "accession": "0001193125-25-315972",
+      "quote": "In June 2024, we entered into a license agreement with AprilBio (the \"AprilBio License Agreement\") under which AprilBio granted us an exclusive worldwide license to develop and commercialize EVO301. Under the AprilBio License Agreement, we paid an upfront payment of $15.0 million and may be required to pay milestone payments up to $460.0 million upon achievement of future milestones and royalties on future sales of EVO301."
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "counterparty": "Hinova Pharmaceuticals Inc.",
+      "signingDate": "2026-11-04",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 20000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526447608/evmn-20261104.htm",
+      "accession": "0001193125-26-447608",
+      "quote": "License Transaction License Agreement On November 4, 2026, Evommune, Inc. (the \"Company\") entered into an Exclusive License Agreement (the \"License Agreement\") with Hinova Pharmaceuticals Inc., a company incorporated in the People's Republic of China (\"Hinova\"). [...] As consideration for the rights granted to the Company by Hinova, the Company agreed to make a one-time, non-refundable upfront cash payment to Hinova of $20.0 million and to issue to a wholly owned subsidiary of Hinova pre-funded warrants (the \"Warrants\") to purchase up to 1,262,413 shares of the Company's common stock, representing $10.0 million of common stock based on the average closing price of the Company's common stock for the 45 consecutive trading days immediately preceding the date of the License Agreement, at an exercise price of $0.001 per share. Hinova is also eligible to receive up to $150.0 million contingent upon the achievement of specified development and regulatory milestone events, and up to $920.0 million contingent upon the achievement of specified commercial milestone events, as well as tiered royalty payments (at percentages ranging from the mid single-digits to the low double-digits, subject to customary reductions) on future net sales of products containing the Compound."
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "counterparty": "Flagship Pioneering Innovations VI, LLC",
+      "signingDate": "2021-08",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526210059/ck0002100782-20260331.htm",
+      "accession": "0001193125-26-210059",
+      "quote": "In August 2021, the Company entered into an agreement (the \"Flagship Agreement\"), with Flagship Pioneering Innovations VI, LLC (\"Flagship\"), pursuant to which it (i) irrevocably and unconditionally assigned to Flagship all of the Company's right, title and interest in and to certain foundational patent rights conceived prior to the Company's launch, which is defined as the closing of its Series B financing, and its improvements to such patent rights that cannot be practiced without infringing the foregoing patent rights (such patent rights and improvements, the \"Foundational IP\"), and (ii) obtained an exclusive, worldwide, royalty-bearing, sublicensable, transferable license from Flagship under such Foundational IP to develop, manufacture and commercialize any product or process or component thereof in the licensed field of human therapeutics and vaccines that would, absent the license granted to the Company by Flagship, infringe at least one valid claim of the Foundational IP. [...] The Company's only financial obligation to Flagship is to pay Flagship, on a licensed product-by-licensed product and jurisdiction-by-jurisdiction basis, royalties equal to a low single-digit percentage on net sales of licensed products by the Company or its sublicensees until the expiration of the last valid claim of any Foundational IP covering such licensed product in such jurisdiction."
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "counterparty": "Amgen Inc.",
+      "signingDate": "2021-12-24",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 50000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526210059/ck0002100782-20260331.htm",
+      "accession": "0001193125-26-210059",
+      "quote": "Agreement with Amgen Inc. (\"Amgen\") On December 24, 2021, the Company entered into a Collaboration and License Agreement, as amended by the First Amendment dated October 5, 2022 and the Second Amendment dated December 12, 2023 (as amended from time to time, the \"Amgen Collaboration Agreement\"), with Amgen to identify biologic proteins and antibodies directed against specified targets. The Amgen Collaboration Agreement initially covered five collaboration targets. In addition, Amgen has the option to nominate up to five additional collaboration targets, at additional cost, the first of which was exercised in December 2023 related to the sixth target. As consideration for the collaboration, the Company received a $ 50.0 million upfront payment. In connection with the Second Amendment, which added an additional collaboration target, the Company received an additional payment of $ 5.0 million. The Company is eligible to receive up to $ 370.0 million for each program upon the achievement of certain milestones, including $ 160.0 million in development and regulatory milestones and $ 210.0 million in commercial milestones per program. Amgen is also obligated to pay, on a licensed product-by-licensed product and on a country-by-country basis, tiered royalties ranging from a mid-single digit up to a low tens percentage on worldwide net sales of any licensed product, subject to customary reductions and offsets."
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "counterparty": "Novartis Pharma AG",
+      "signingDate": "2024-09-19",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 50000000,
+      "milestoneTotalUsd": 1000000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526210059/ck0002100782-20260331.htm",
+      "accession": "0001193125-26-210059",
+      "quote": "COLLABORATION AGREEMENTS Agreement with Novartis Pharma AG (\"Novartis\") On September 19, 2024, the Company entered into a Collaboration and License Agreement with Novartis (the \"Novartis Collaboration Agreement\") to discover, develop, manufacture and commercialize protein therapeutics using the Generate Platform. The collaboration covers multiple collaboration targets, conducted under applicable research plans during defined research terms. As consideration for the collaboration, the Company received a $ 50.0 million upfront payment. Novartis also purchased 1,265,822 shares of our Series C convertible preferred stock for $ 15.0 million. The Company is eligible to receive up to $ 1.0 billion across all programs upon the achievement of certain performance-based milestones, inclusive of $ 130.0 million in development and regulatory milestones and $ 210.0 million in commercial milestones associated with each research 8 Table of Contents program. Novartis is also obligated to pay, on a licensed product-by-licensed product and on a country-by-country basis, tiered royalties ranging from a mid-single digit to a low tens percentage on worldwide net sales of any licensed product, subject to specified reductions and offsets."
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "counterparty": "Zealand Pharma A/S",
+      "signingDate": "2026-10-08",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 30000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456890/ck0002100782-20260930.htm",
+      "accession": "0001193125-26-456890",
+      "quote": "On October 8, 2026, the Company entered into a collaboration and license agreement with Zealand to design and develop multispecific protein therapeutics for obesity and other metabolic diseases under two initial programs, with an option to add a third program. Generate will use the Generate Platform to conduct research through lead-candidate selection, after which Zealand will be responsible for clinical development, regulatory submissions and worldwide commercialization. The agreement provides for an upfront payment of $ 30 million, potential milestone payments of up to nearly $ 1.2 billion, including up to $ 35 million in early nonclinical milestones, and tiered royalties on worldwide net sales of commercialized products."
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "counterparty": "Novo Nordisk A/S",
+      "signingDate": "2019-11",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526234386/d845757d10q.htm",
+      "accession": "0001193125-26-234386",
+      "quote": "Agreement with Novo Nordisk In November 2019, the Company entered into a license agreement with Novo Nordisk A/S (\"Novo Nordisk\"), pursuant to which Novo Nordisk granted the Company an exclusive (even as to Novo Nordisk), worldwide and sublicensable license under specified patent rights, and a non-exclusive, worldwide and sublicensable license under specified know-how, to research, develop, make, have made, use, offer for sale, sell, import, export or otherwise exploit, or transfer possession of or title in, products (\"Novo Licensed Products\"), containing bispecific IgG antibodies targeting TLT-1 and Factor VII, including sutacimig, for the treatment of bleeding conditions, including hemophilia (the \"Novo Nordisk Agreement\"). [...] Under the terms of the Novo Nordisk Agreement, the Company has agreed to use commercially reasonable efforts to develop and commercialize a Novo Licensed Product. 1 6 Table of Contents The Company is obligated to pay to Novo Nordisk a one-time DKK 40 million milestone payment upon achievement by a Novo Licensed Product of a specified regulatory milestone event, and the Company is also obligated to pay Novo Nordisk tiered royalties, in the low single-digit percentages, on aggregate annual net sales of all Novo Licensed Products, on a Novo Licensed Product-by-Novo Licensed Product and country-by-country basis, until the later of the expiration of the last valid claim in the licensed patents"
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "counterparty": "Genmab A/S",
+      "signingDate": "2020-04",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526234386/d845757d10q.htm",
+      "accession": "0001193125-26-234386",
+      "quote": "Agreement with Genmab In April 2020, the Company entered into a license agreement with Genmab A/S (\"Genmab\"), pursuant to which Genmab granted the Company an exclusive (even as to Genmab and its affiliates), worldwide and sublicensable license under platform technology patent rights and know-how relating to Genmab's proprietary DuoBody ® platform to research, develop, make, have made, use, manufacture, import, export and commercialize products comprising bispecific IgG antibodies targeting TLT-1 and Factor VII (the \"TLT-1/Factor VII Antibody Products\"), including sutacimig, for the treatment of bleeding conditions, including hemophilia (the \"Genmab Agreement\"). [...] Under the Genmab Agreement, the Company is obligated to pay Genmab a percentage of all net profit (i.e., revenue and other proceeds less specified direct costs the Company incurs to conduct research, development, manufacture and commercialization of TLT-1/Factor VII Antibody Products) the Company or its affiliates receive with respect to any TLT-1/Factor VII Antibody Products, including (1) net profit from commercial sales of TLT-1/Factor VII Antibody Products and any revenue from third parties, other than Novo Nordisk, in respect of a sublicense or assignment with respect to TLT-1/Factor VII"
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "counterparty": "Gubra A/S",
+      "signingDate": "2023-11",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526344533/coag-20260630.htm",
+      "accession": "0001193125-26-344533",
+      "quote": "Agreement with Gubra In November 2023, the Company entered into a collaboration and development agreement with Gubra A/S, or Gubra, under which the Company and Gubra applied its streaMLine peptide discovery platform to identify peptide candidates in support of the Company's early-stage discovery and development activities. [...] Under the Gubra Agreement, Gubra granted to the Company a non-exclusive, royalty-free, worldwide and sublicensable license under Gubra's background intellectual property, as well as to any new intellectual property that was developed under the Gubra Agreement that related to Gubra's platform, processes or know how and that was [...] In consideration for Gubra's discovery and development services, the Company paid Gubra a one-time upfront low single digit million Euro payment. The Company is further obligated to pay Gubra a one-time middle single digit million Euro milestone payment upon achievement by a Gubra Collaboration Product of a specified regulatory milestone event, 18 and a low single-digit percentage royalty on net sales of any Gubra Collaboration Product, on a product-by-product and country-by-country basis,"
+    },
+    {
+      "issuerId": "LSH-2026Q2-96997",
+      "counterparty": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "signingDate": "2024-05",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 100000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526239417/ck0002096997-20260331.htm",
+      "accession": "0001193125-26-239417",
+      "quote": "Significant agreements Hengrui license and collaboration agreement In May 2024, the Company entered into a license and collaboration agreement (the \"Hengrui License Agreement\" ) with Jiangsu Hengrui Pharmaceuticals Co., Ltd. (\"Hengrui\"). Upon execution of the Hengrui License Agreement, the Company paid $ 100.0 million in cash as a non-refundable upfront payment and incurred a $ 10.0 million technology transfer fee, which was paid in December 2024. [...] Under the terms of the Hengrui License Agreement, the Company obtained the exclusive right to develop, manufacture and commercialize specified programs worldwide, excluding China, Hong Kong, Macau, and Taiwan (the \"Territory\"). [...] The Company is obligated to make clinical and regulatory milestone payments of up to an aggregate of $ 200.0 million. In addition, the Company is obligated to make commercial milestone payments of up to an aggregate of $ 5.7 billion. The Company is also obligated to make tiered royalty payments ranging from mid-single digit to low-tens based on a percentage of net sales by the Company."
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "counterparty": "Mayo Foundation for Medical Education and Research",
+      "signingDate": "2019-12-06",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "accession": "0001193125-26-343418",
+      "quote": "Patent license and know-how agreement with the Mayo Foundation for Medical Education and Research (\"Mayo\") On December 6, 2019, RSF entered into a license agreement with Mayo, as amended on May 20, 2021, August 23, 2023, March 10, 2024, June 6, 2024 and December 22, 2025 (collectively, the \"Mayo License\"), under which RSF received (i) a worldwide exclusive license with the right to sublicense (through multiple tiers) under certain Mayo patent rights, (ii) a nonexclusive license with the right to sublicense (through multiple tiers in connection with a sublicense of the Mayo patent rights or know-how) to use certain know-how and materials, and (iii) a nonexclusive worldwide license, with the right to sublicense (through multiple tiers), subject to approval from Mayo, to use certain Mayo data, in each case in (i) through (iii), to develop, make, have made, use, offer for sale, sell, and import certain licensed products, including Ataciguat, for the prevention, diagnosis, and/or treatment of any and all human diseases and conditions. The Company is obligated to pay Mayo up to $ 0.3 million in development and regulatory milestone payments and up to $ 1.3 million in commercial milestone payments (\"Mayo milestones\") for each licensed product. The Company is also obligated to pay Mayo royalties ranging from a mid-single digit to subteen percentage of worldwide annual net sales by the Company, its affiliates and sublicensees of licensed products."
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "counterparty": "Sanofi",
+      "signingDate": "2021-06-02",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": 14800000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "accession": "0001193125-26-343418",
+      "quote": "License agreement with Sanofi On June 2, 2021, RSF entered into a license agreement with Sanofi, as subsequently amended on March 18, 2022, January 9, 2023, and November 7, 2025 (collectively, the \"Sanofi License\"), under which RSF received a worldwide, exclusive, sublicensable (subject to certain conditions and restrictions), royalty-bearing license under certain Sanofi know-how to exploit Ataciguat and pharmaceutical products containing Ataciguat (\"Ataciguat Products\") for all human and mammalian therapeutic, prophylactic and diagnostic uses (the \"Sanofi License Field\"). If the Company succeeds in developing and commercializing Ataciguat Products, it will be obligated to pay Sanofi up to an aggregate of $ 14.8 million in potential commercial milestone payments (\"Sanofi milestones\"). The Company is also obligated to pay Sanofi tiered royalties ranging from low-single digit to mid-single digit percentages on worldwide annual net sales of Ataciguat Products by the Company or its affiliates and sublicensees."
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "counterparty": "Ionis Pharmaceuticals, Inc.",
+      "signingDate": "2024-06-07",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 20000000,
+      "milestoneTotalUsd": 375000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "accession": "0001193125-26-343418",
+      "quote": "License agreement with Ionis On June 7, 2024, the Company entered into a License Agreement (the \"Ionis License Agreement\") with Ionis Pharmaceuticals, Inc. (\"Ionis\"), pursuant to which the Company was granted an exclusive, worldwide, sublicensable (subject to certain conditions and restrictions), royalty-bearing license under certain Ionis intellectual property to develop and commercialize Tonlamarsen (formerly ION904) and products containing Tonlamarsen (the \"Licensed Ionis Products\") in the field of prophylactic or therapeutic use in humans (the \"Ionis Licensed Field\"). [...] As initial consideration for the Ionis License Agreement, the Company made an upfront payment of $ 20.0 million to Ionis. As additional consideration for the licenses and rights granted to us by Ionis, the Company is required to pay Ionis: (i) milestone payments in the event of successful achievement of specified development, regulatory and sales milestones of up to an aggregate of $ 375.0 million (up to $ 35.0 million in development and regulatory milestone payments and up to $ 340.0 million in sales milestone payments) (\"Ionis milestones\"); (ii) tiered royalties on net sales of Ionis Licensed Products by the Company, its affiliates and sublicensees with a rate based on net sales per calendar year, ranging from a subteen percentage to high teen percentage."
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "counterparty": "Bristol-Myers Squibb Company",
+      "signingDate": "2024-11",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "accession": "0001193125-26-343418",
+      "quote": "In November 2024, the Company entered into a License Agreement with MyoKardia, Inc. (\"MyoKardia\"), a wholly-owned subsidiary of Bristol-Myers Squibb Company (\"BMS Co.\"), related to Danicamtiv and other compounds (the \"Dani Agreement\"), and a separate License Agreement with BMS Co. related to KAR-141 (formerly known as BMS-986141) (\"Par4\") and other compounds (the \"Par4 Agreement\"). [...] (iii) up to $ 10.0 million in the aggregate in development and regulatory milestone payments across all Par4 Licensed Products and (iv) up to $ 265.0 million in sales milestone payments for each of the first two Par4 Licensed Products to achieve the applicable sales milestones ((iii) and (iv), collectively, \"Par4 milestones\"). The Company's tiered royalties range from a subteen to high teen percentage of annual net sales of the Par4 Licensed Products, subject to potential reductions following the expiration of valid patent claims, due to competition from generic products, for certain third-party license fees, and in the event of a limit on the maximum price as a result of the Inflation Reduction Act, subject to a customary reduction floor and potential carry-forward."
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "counterparty": "MyoKardia, Inc.",
+      "signingDate": "2024-11",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "accession": "0001193125-26-343418",
+      "quote": "In November 2024, the Company entered into a License Agreement with MyoKardia, Inc. (\"MyoKardia\"), a wholly-owned subsidiary of Bristol-Myers Squibb Company (\"BMS Co.\"), related to Danicamtiv and other compounds (the \"Dani Agreement\"), and a separate License Agreement with BMS Co. related to KAR-141 (formerly known as BMS-986141) (\"Par4\") and other compounds (the \"Par4 Agreement\"). [...] (iii) up to $ 42.5 million in the aggregate in development and regulatory milestone payments across all Dani Licensed Products and (iv) up to $ 265.0 million in sales milestone payments for each of the first two Dani Licensed Products to achieve the applicable sales milestones ((iii) and (iv), collectively, \"Dani milestones\"). The Company's tiered royalties range from a subteen to high teen percentage of annual net sales of the Dani Licensed Products, subject to potential reductions following the expiration of valid patent claims, due to competition from generic products, for certain third-party license fees, and in the event of a limit on the maximum price as a result of the Inflation Reduction Act of 2022 (the \"Inflation Reduction Act\"), subject to a customary reduction floor and potential carry forward."
+    },
+    {
+      "issuerId": "LSH-2026Q3-56611",
+      "counterparty": "Lieber Institute, Inc.",
+      "signingDate": "2020-07",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526381969/ltgo-20260630.htm",
+      "accession": "0001193125-26-381969",
+      "quote": "In July 2020, the Company entered into a License Agreement with Lieber Institute, Inc. (d/b/a: Lieber Institute for Brain Development), or LIBD, which was subsequently amended in August 2020 and January 2022. [...] The Company has agreed to pay LIBD up to an aggregate of $ 48.5 million upon the achievement of pre-specified development and regulatory milestones with respect to the first Sole Product, up to an aggregate of $ 23.75 million for each subsequent Sole Product, and up to an aggregate of $ 95.0 million upon the achievement of pre-specified sales milestones with respect to all Sole Products. For the first Joint Product, the Company has agreed to pay LIBD up to an aggregate of $ 4.0 million upon the achievement of pre-specified regulatory milestones, and up to an aggregate of $ 9.5 million upon the achievement of pre-specified sales milestones; the Company does no t have any milestone payment obligations for subsequent Joint Products. [...] The Company must also pay LIBD royalties on the net sales of Licensed Products."
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "counterparty": "Pfizer, Inc.",
+      "signingDate": "2022-12",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 1000000,
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526274290/odtx-20260331.htm",
+      "accession": "0001193125-26-274290",
+      "quote": "Collaboration and License Agreements Pfizer MTA 10 In December 2022, the Company entered into a material transfer and evaluation agreement (the \"Pfizer MTA\") with Pfizer, Inc. (\"Pfizer\") in which the Company granted to Pfizer a nonexclusive license to access the Company's intellectual property. [...] In 2023, Pfizer paid the Company a nonrefundable upfront payment of $ 1.0 million in exchange for the nonexclusive license as well as R&D services performed by the Company over the initial period and the First Pfizer Option was exercised."
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "counterparty": "Janssen Pharmaceutica NV",
+      "signingDate": "2024-03-29",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 6500000,
+      "milestoneTotalUsd": 839000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526274290/odtx-20260331.htm",
+      "accession": "0001193125-26-274290",
+      "quote": "Strategic Collaboration, Option, and License Agreement On March 29, 2024, the Company entered into a strategic collaboration, option and license agreement (the \"J&J Agreement\") with Janssen Pharmaceutica NV, a Johnson & Johnson company (\"J&J\") to jointly discover and optimize small-molecule medicines against select therapeutic targets using the Company's artificial intelligence and machine learning capability. [...] The Company also granted J&J an option to obtain an exclusive commercial license with respect to each program within a specified time period. [...] J&J paid the Company a nonrefundable upfront payment of $ 6.5 million in connection with the entry into the J&J Agreement and the Company is also eligible to receive reimbursement for additional R&D services conducted incremental to the initial R&D services. The Company will be eligible to receive, subject to the achievement of certain research, development, commercialization approval and sales milestones and the option exercise described below, additional milestone payments in an aggregate amount of approximately $ 839.0 million from J&J. The Company will also be eligible to receive low to mid-single digit percentage in tiered royalties based on the aggregate net sales of certain products that arise from the J&J Agreement, if approved (subject to certain deductions)."
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "counterparty": "President and Fellows of Harvard College",
+      "signingDate": "2017-08",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": 18300000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526349168/ck0001657677-20260630.htm",
+      "accession": "0001193125-26-349168",
+      "quote": "Commitments and Contingencies Harvard Agreement In August 2017, the Company entered into a license agreement, as amended (the \"Harvard Agreement\"), with the President and Fellows of Harvard College (\"Harvard\"), to obtain a worldwide, exclusive, royalty-bearing license to certain intellectual property which was developed by the Company's founder. Under the terms of the Harvard Agreement, the Company is required to make payments to Harvard upon the achievement of certain development, regulatory and sales milestones up to an aggregate of $ 18.3 million, as well as future royalty payments, based on a percentage of aggregate net sales ranging in the low single digits."
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "counterparty": "Regeneron Pharmaceuticals, Inc.",
+      "signingDate": "2026-05-15",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 50000000,
+      "milestoneTotalUsd": 2200000000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526349168/ck0001657677-20260630.htm",
+      "accession": "0001193125-26-349168",
+      "quote": "In May 2026, we entered into a license and collaboration agreement (the \"Regeneron Agreement\") with Regeneron Pharmaceuticals, Inc. (\"Regeneron\") to discover, develop, and commercialize Helicons, with a particular focus on Antibody-Helicon Conjugates (\"AHCs\"), directed to a set of specified targets. Under the terms of the Regeneron Agreement, Regeneron agreed to make a non-refundable upfront payment in the amount $50.0 million, which we received in June 2026, and a commitment to invest $75.0 million in our then next equity financing, subject to certain conditions. We are also eligible to receive milestone payments for development, regulatory and commercial milestones, as well as tiered royalties up to the low double-digits on future net sales of any approved medicines resulting from the collaboration. With five initial targets, the Regeneron Agreement provides the potential for up to approximately $2.2 billion in total milestone payments to us."
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "counterparty": "Not named in the filing read",
+      "signingDate": "Not stated in the filing read",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2030617/000182912625007334/picardmedical_10q.htm",
+      "accession": "0001829126-25-007334",
+      "quote": "Accrued clinical and manufacturing expenses represent royalties payable under a ten-year worldwide licensing agreement related to intellectual property covering the design and production of valves used in the SynCardia TAH and service costs on drivers returned, mostly from customers outside the U.S. The sums due to the vendor are secured by the license agreement, which is expired."
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "counterparty": "Rush University Medical Center",
+      "signingDate": "2016-04-08",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": 70000,
+      "milestoneTotalUsd": 150000,
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026033064/ea0281719-10k_polaryx.htm",
+      "accession": "0001213900-26-033064",
+      "quote": "On April 8, 2016, the Company entered into a license agreement with the Rush University Medical Center (\"Rush\") pursuant to which Rush granted the Company an exclusive license, with sublicensing rights, for the use of an invention/drug, made in the course of research at Rush, in the treatment of lysosomal storage diseases. [...] 2016 License Agreement with Rush University Medical Center In April 2016, we entered into a License Agreement with Rush, which was subsequently amended by the First Amendment in July 2019, the Second Amendment in September 2019, and the Third Amendment in December 2021 (as amended, the \"2016 Rush License Agreement\"). [...] As consideration for the license, we paid Rush an upfront payment of $70 thousand and issued common stock to Rush equal to 15% of our then-outstanding common stock. Pursuant to the 2016 Rush License Agreement, we are obligated to pay Rush (i) up to $150 thousand upon the achievement of specific milestones and (ii) an annual royalty equal to 3.5% of net sales."
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "counterparty": "Rush University Medical Center",
+      "signingDate": "2022-05",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026033064/ea0281719-10k_polaryx.htm",
+      "accession": "0001213900-26-033064",
+      "quote": "2022 License Agreement with Rush University Medical Center In May 2022, Somaryx Therapeutics Limited (\"Somaryx\"), an affiliate of Mstone, entered into a License Agreement with Rush (as amended, the \"2022 Rush License Agreement\"), which was subsequently novated to us by Somaryx in January 2025 and amended in February 2025. Under the 2022 Rush License Agreement, we received an exclusive, sublicensable license to certain of Rush's rights in certain technologies (the \"Patent Rights\") in the fields of composition and method of treating certain disorders (the \"Licensed Field\") to make, use, formulate, import, export, sell and offer to sell certain products within the Licensed Field, worldwide including a gene therapy to treat various lysosomal storage disorders. In consideration for the license, we issued 277,823 shares to Rush and 3,426,484 shares to Mstone. Pursuant to the 2022 Rush License Agreement, we are obligated to pay Rush (i) up to $75 thousand upon the achievement of specific milestones for an orphan indication, (ii) up to $650 thousand upon the achievement of specific milestones for a non-orphan indication, and (iii) an annual royalty equal to 1.75% of net sales."
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "counterparty": "Acuitas Therapeutics, Inc.",
+      "signingDate": "Not stated in the filing read",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "accession": "0001193125-26-380191",
+      "quote": "Acuitas Agreements The Company has a development and option agreement and a non-exclusive license agreement with Acuitas to develop products combining the Company's gene editing technology and Acuitas's LNP technology. Under the non-exclusive license agreement, the Company will be required to pay Acuitas up to $ 20.0 million in future development and regulatory milestone payments and up to $ 40.0 million in future commercial milestone payments per licensed product. The Company will also be obligated to pay Acuitas royalties at percentage rates in the low single digits on future net sales of licensed products by the Company and its sublicensees, subject to reduction under certain customary conditions."
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "counterparty": "Prevail",
+      "signingDate": "Not stated in the filing read",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "accession": "0001193125-26-380191",
+      "quote": "Prevail License Agreement Under the Prevail License Agreement, the Company is eligible to receive up to $ 110.0 million in research and development milestones and up to $ 1.1 billion in commercial milestones."
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "counterparty": "Regents of the University of California",
+      "signingDate": "Not stated in the filing read",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "accession": "0001193125-26-380191",
+      "quote": "Collaboration and License Agreements Regents Exclusive License Agreements Under the exclusive license agreement with the Regents of the University of California, (\"UCB Exclusive License Agreement\"), the Company is required to pay annual license maintenance fees as well as the following payments: future development and regulatory milestone payments totaling up to $ 27.7 million; future commercial milestone payments totaling up to $ 3.6 million; and royalties on future sales at percentage rates ranging from the low to mid-single digits."
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "counterparty": "Sanofi",
+      "signingDate": "Not stated in the filing read",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "accession": "0001193125-26-380191",
+      "quote": "Collaboration Revenue The following table summarizes the revenue recognized from collaboration partners (in thousands): Three Months Ended June 30, Six Months Ended June 30, 2026 2025 2026 2025 Prevail $ 1,918 $ 4,778 $ 4,151 $ 21,568 Sanofi - 120 - 455 Total Revenue $ 1,918 $ 4,898 $ 4,151 $ 22,023 Sanofi Agreements Sanofi 2022 License Agreement The Company recognized zero revenue under the Sanofi 2022 License Agreement for the three and six months ended June 30, 2026 and 2025. All performance obligations under this agreement were satisfied in prior periods. As of June 30, 2026 and December 31, 2025, no development, regulatory, or commercial milestones were achieved or considered probable."
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "counterparty": "Sanofi",
+      "signingDate": "Not stated in the filing read",
+      "direction": "out-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": false,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "accession": "0001193125-26-380191",
+      "quote": "Sanofi 2023 License Agreement The Company recognized zero in collaboration revenue under the Sanofi 2023 License Agreement for the three and six months ended June 30, 2026 and $ 0.1 million and $ 0.5 million for the three and six months ended June 30, 2025, respectively. As of June 30, 2026, $ 16.8 million was classified as current deferred revenue, and $ 11.7 million was classified as non-current deferred revenue. No milestones were met or were deemed probable in the three and six months ended June 30, 2026 and 2025. [...] On July 17, 2026, the Company entered into an amendment to the 2023 Sanofi License Agreement under which it extended the nomination period for Sanofi to select one additional target under the license and expanded the license to include the Company's ELXR Platform for that target."
+    },
+    {
+      "issuerId": "LSH-2026Q2-42347",
+      "counterparty": "Monash University",
+      "signingDate": "2017-08",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526260678/sptx-20260331.htm",
+      "accession": "0001193125-26-260678",
+      "quote": "LICENSE and collaboration AGREEMENT Monash License Agreement In April 2024, PureTech Health exclusively assigned to the Company, and the Company assumed all rights and obligations under a license agreement between PureTech Health and Monash University entered into in August 2017, or the Original License Agreement. In March 2025, the Company entered into an amended and restated license agreement with Monash University, which amended and restated the Original License Agreement, or the Monash License Agreement. Pursuant to the Monash License Agreement, Monash University grants the Company (i) a worldwide, exclusive, sublicensable license under certain Monash University intellectual property rights, including patent rights related to the Glyph platform, or the Licensed Patents, know-how, and intellectual property stemming from joint research and development activities, for the purpose of [...] As consideration for the licenses granted by Monash University, the Company is required to pay Monash University: (i) between 3 % and 5 % on net sales per calendar year (subject to certain reductions); [...] (v) milestone payments in the event of successful development milestones of up to $ 1.075 million per Licensed Product for the first three Licensed Products; and (vi) milestone payments in the event of successful commercial milestones of up to $ 7.25 million per Licensed Product for the first three Licensed Products."
+    },
+    {
+      "issuerId": "LSH-2026Q1-78922",
+      "counterparty": "Regents of the University of Colorado",
+      "signingDate": "2020-03",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000020/sgp-20251231.htm",
+      "accession": "0001778922-26-000020",
+      "quote": "Exclusive License Agreement with the Regents of the University of Colorado In March 2020, we entered into an Exclusive License Agreement with the Regents of the University of Colorado (CU), which was amended in December of 2020, May of 2023 and October of 2025 (the License Agreement), pursuant to which CU granted us an exclusive, worldwide, royalty-bearing, transferable license, with the right to grant sublicenses, under certain patents and patent applications co-owned by CU and us relating to an intraocular drug dispenser (the Licensed Patents) for us to make, have made, use, import, offer to sell, sell, render and practice all products covered by the Licensed Patents (the License and such products the Licensed Products) in all fields. [...] In consideration of the rights granted by the License Agreement, we issued CU shares of our common stock and agreed to pay CU an annual license fee of up to $50,000. We are also required to pay CU certain contingent milestone payments of up to $1.05 million for each of the first two Licensed Products that achieve certain development and commercialization milestones. We agreed to pay CU royalties in the low single digit percentage of net sales of Licensed Products, subject to customary reductions."
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "counterparty": "Not named in the filing read",
+      "signingDate": "2022-07",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm",
+      "accession": "0001827635-26-000013",
+      "quote": "In July 2022, the Company entered into a license agreement to which the Company was granted intellectual property rights in certain technology, to develop, manufacture and commercialize such technology related to the advancement of its VDMC asset. The Company is required to make development and regulatory milestone payments up to $ 3.3 million and commercial and sales milestone up to $ 16 million. The Company is also required to pay annual single-digit royalties on net product sales over the term of the License Agreement."
+    },
+    {
+      "issuerId": "LSH-2026Q3-03784",
+      "counterparty": "Kissei Pharmaceutical Co., Ltd.",
+      "signingDate": "2021-12",
+      "direction": "in-license",
+      "developmentStage": "Not stated in the filing read",
+      "upfrontUsd": "Not stated in the filing read",
+      "milestoneTotalUsd": "Not stated in the filing read",
+      "royaltyStated": true,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenx10q063026.htm",
+      "accession": "0001185185-26-004101",
+      "quote": "Kissei License Agreement and other agreements In December 2021, we and Kissei Pharmaceutical Co., Ltd. (\"Kissei\") entered into an exclusive license agreement (the \"Kissei License Agreement\") pursuant to which we have payment obligations that are contingent upon future events, such as the achievement of specified development and regulatory milestones, and in some cases, we are required to make royalty payments in connection with the sales of products developed under the agreement. [...] We are reliant on a license agreement with Kissei Pharmaceutical Co., Ltd. (\"Kissei\") pursuant to which we have been granted a royalty-bearing license for the exclusive global rights (excluding Korea, Taiwan, and Japan) under certain Kissei patent rights and know-how covering mizagliflozin in the treatment, palliation or prevention of human disease, including but not limited to PBH, constipation, irritable bowel syndrome and dumping syndrome."
+    }
+  ],
+  "filingsRead": [
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "8-K",
+      "filingDate": "2025-07-18",
+      "items": "1.01,8.01,9.01",
+      "accession": "0001378325-25-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832525000002/cv-20250715.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-Q",
+      "filingDate": "2025-08-14",
+      "accession": "0001378325-25-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832525000010/cv-20250630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-Q",
+      "filingDate": "2025-11-13",
+      "accession": "0001378325-25-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832525000040/cv-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "8-K",
+      "filingDate": "2026-03-13",
+      "items": "1.01,9.01",
+      "accession": "0001378325-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000002/cv-20260313.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "8-K",
+      "filingDate": "2026-03-20",
+      "items": "1.01,2.02,3.02,7.01,8.01,9.01",
+      "accession": "0001378325-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000004/cv-20260320.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-K",
+      "filingDate": "2026-03-26",
+      "accession": "0001378325-26-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000010/cv-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "accession": "0001378325-26-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000021/cv-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "items": "1.01,2.02,9.01",
+      "accession": "0001378325-26-000035",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000035/cv-20260813.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001378325-26-000036",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000036/cv-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "8-K",
+      "filingDate": "2026-09-18",
+      "items": "1.01,9.01",
+      "accession": "0001378325-26-000043",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000043/cv-20260917.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-78325",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001378325-26-000056",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378325/000137832526000056/cv-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-Q",
+      "filingDate": "2025-08-28",
+      "accession": "0000950170-25-111953",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000095017025111953/carl-20250630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "8-K",
+      "filingDate": "2025-10-30",
+      "items": "1.01,2.03,9.01",
+      "accession": "0001193125-25-258525",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000119312525258525/carl-20251029.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-Q",
+      "filingDate": "2025-11-06",
+      "accession": "0001193125-25-269545",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000119312525269545/carl-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-K",
+      "filingDate": "2026-02-25",
+      "accession": "0001193125-26-071551",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000119312526071551/carl-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-Q",
+      "filingDate": "2026-05-05",
+      "accession": "0001794546-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000179454626000011/carl-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "accession": "0001794546-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000179454626000016/carl-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-94546",
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "accession": "0001794546-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/000179454626000026/carl-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-Q",
+      "filingDate": "2025-09-09",
+      "accession": "0001699350-25-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935025000011/si-20250630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-Q",
+      "filingDate": "2025-11-12",
+      "accession": "0001699350-25-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935025000017/si-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-K",
+      "filingDate": "2026-03-10",
+      "accession": "0001699350-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000011/si-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "8-K",
+      "filingDate": "2026-04-14",
+      "items": "1.01",
+      "accession": "0001699350-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000016/si-20260413.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-Q",
+      "filingDate": "2026-05-13",
+      "accession": "0001699350-26-000035",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000035/si-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "8-K",
+      "filingDate": "2026-06-29",
+      "items": "1.01,1.02,2.03,7.01,9.01",
+      "accession": "0001699350-26-000044",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000044/si-20260626.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "accession": "0001699350-26-000052",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000052/si-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-99350",
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "accession": "0001699350-26-000064",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000064/si-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-Q",
+      "filingDate": "2025-09-19",
+      "accession": "0001464521-25-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452125000012/htfl-20250630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-Q",
+      "filingDate": "2025-11-12",
+      "accession": "0001464521-25-000019",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452125000019/htfl-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-K",
+      "filingDate": "2026-03-18",
+      "accession": "0001464521-26-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452126000042/htfl-20251231x10k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "accession": "0001464521-26-000071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452126000071/htfl-20260331x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001464521-26-000131",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452126000131/htfl-20260630x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-64521",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001464521-26-000173",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464521/000146452126000173/htfl-20260930x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-Q",
+      "filingDate": "2025-09-09",
+      "accession": "0001493152-25-012880",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315225012880/form10-q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-Q",
+      "filingDate": "2025-11-17",
+      "accession": "0001493152-25-023710",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315225023710/form10-q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "items": "1.01,5.02,9.01",
+      "accession": "0001493152-26-009155",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226009155/form8-k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001493152-26-013677",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226013677/form10-k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "accession": "0001493152-26-022892",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226022892/form10-q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-Q",
+      "filingDate": "2026-08-14",
+      "accession": "0001493152-26-038145",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226038145/form10-q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-25942",
+      "form": "10-Q",
+      "filingDate": "2026-11-13",
+      "accession": "0001493152-26-051628",
+      "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/form10-q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2025-09-04",
+      "items": "1.01,5.02,5.03,8.01,9.01",
+      "accession": "0001829126-25-007057",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912625007057/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-Q",
+      "filingDate": "2025-09-12",
+      "accession": "0001829126-25-007334",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912625007334/picardmedical_10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-Q",
+      "filingDate": "2025-11-14",
+      "accession": "0001437749-25-034982",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774925034982/pmi20250930_10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2025-11-26",
+      "items": "1.01,2.03,9.01",
+      "accession": "0001829126-25-009479",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912625009479/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2025-12-30",
+      "items": "1.01,2.03,3.02,7.01,9.01",
+      "accession": "0001829126-25-010336",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912625010336/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001437749-26-010133",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926010133/pmi20251231_10k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2026-04-13",
+      "items": "1.01,2.03,3.02,3.03,9.01",
+      "accession": "0001829126-26-003451",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912626003451/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "items": "1.01,3.02,9.01",
+      "accession": "0001829126-26-004529",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912626004529/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2026-05-11",
+      "items": "1.01,3.01,9.01",
+      "accession": "0001829126-26-004960",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000182912626004960/picardmedical_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-Q",
+      "filingDate": "2026-05-15",
+      "accession": "0001437749-26-017342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926017342/pmi20260331_10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-Q",
+      "filingDate": "2026-08-19",
+      "accession": "0001437749-26-028565",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926028565/pmi20260630_10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "8-K",
+      "filingDate": "2026-10-23",
+      "items": "1.01,3.02,9.01",
+      "accession": "0001437749-26-033423",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926033423/pmi20261022_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-30617",
+      "form": "10-Q",
+      "filingDate": "2026-11-16",
+      "accession": "0001437749-26-037258",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926037258/pmi20260930_10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "10-Q",
+      "filingDate": "2025-11-06",
+      "accession": "0001193125-25-268174",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312525268174/lbrx-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "8-K",
+      "filingDate": "2025-11-13",
+      "items": "1.01,9.01",
+      "accession": "0001193125-25-279074",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312525279074/d92825d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "8-K",
+      "filingDate": "2026-02-05",
+      "items": "1.01,3.02,7.01,8.01,9.01",
+      "accession": "0001193125-26-038539",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526038539/d943290d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "10-K",
+      "filingDate": "2026-03-26",
+      "accession": "0001193125-26-126368",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526126368/lbrx-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "10-Q",
+      "filingDate": "2026-05-12",
+      "accession": "0001193125-26-219607",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526219607/lbrx-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "8-K",
+      "filingDate": "2026-07-29",
+      "items": "1.01,3.02,7.01,9.01",
+      "accession": "0001193125-26-322208",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526322208/d156920d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001193125-26-343490",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526343490/lbrx-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q3-91082",
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "accession": "0001193125-26-449994",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526449994/lbrx-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "10-Q",
+      "filingDate": "2025-12-10",
+      "accession": "0001628280-25-056321",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000162828025056321/blln-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "10-K",
+      "filingDate": "2026-03-11",
+      "accession": "0002070849-26-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "accession": "0002070849-26-000031",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000031/blln-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "8-K",
+      "filingDate": "2026-06-16",
+      "items": "1.01,2.03,9.01",
+      "accession": "0002070849-26-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000040/blln-20260610.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "8-K",
+      "filingDate": "2026-06-29",
+      "items": "1.01,2.03,9.01",
+      "accession": "0002070849-26-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000042/blln-20260623.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "accession": "0002070849-26-000050",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000050/blln-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-70849",
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "accession": "0002070849-26-000082",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/blln-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "10-Q",
+      "filingDate": "2025-12-11",
+      "accession": "0001193125-25-315972",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312525315972/evmn-20250930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "8-K",
+      "filingDate": "2026-02-13",
+      "items": "1.01,3.02,7.01,9.01",
+      "accession": "0001193125-26-049888",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526049888/evmn-20260212.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "10-K",
+      "filingDate": "2026-03-05",
+      "accession": "0001193125-26-093932",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526093932/evmn-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "accession": "0001193125-26-211963",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526211963/evmn-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "accession": "0001193125-26-337984",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526337984/evmn-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "items": "1.01,3.02,7.01,8.01",
+      "accession": "0001193125-26-447608",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526447608/evmn-20261104.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-44725",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458385",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526458385/evmn-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "8-K",
+      "filingDate": "2025-12-04",
+      "items": "1.01,8.01,9.01",
+      "accession": "0001104659-25-118514",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465925118514/tm2514579d20_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "8-K",
+      "filingDate": "2026-02-19",
+      "items": "1.01,2.03,9.01",
+      "accession": "0001104659-26-017525",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926017525/tm266556d1_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "10-K",
+      "filingDate": "2026-03-25",
+      "accession": "0001104659-26-034593",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926034593/park-20251231x10k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "accession": "0001104659-26-061216",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926061216/park-20260331x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "8-K",
+      "filingDate": "2026-08-10",
+      "items": "1.01,3.02,7.01,9.01",
+      "accession": "0001104659-26-093050",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926093050/tm2622596d1_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001104659-26-095983",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926095983/park-20260630x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "items": "1.01,2.01,2.03,3.02,7.01,9.01",
+      "accession": "0001104659-26-124485",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926124485/tm2629264d1_8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-69604",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001104659-26-126266",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926126266/park-20260930x10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "8-K",
+      "filingDate": "2025-12-18",
+      "items": "1.01,2.03,9.01",
+      "accession": "0001193125-25-324774",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312525324774/d54354d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001193125-26-131907",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312526131907/lmri_10k_2025.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "10-Q",
+      "filingDate": "2026-05-12",
+      "accession": "0001193125-26-219480",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312526219480/lmri-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "8-K",
+      "filingDate": "2026-06-30",
+      "items": "1.01,2.03,9.01",
+      "accession": "0001193125-26-290788",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312526290788/d155301d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001193125-26-348902",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312526348902/lmri-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-71288",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-456953",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071288/000119312526456953/lmri-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "8-K",
+      "filingDate": "2025-12-22",
+      "items": "1.01,3.03,5.02,5.03,8.01,9.01",
+      "accession": "0001193125-25-328884",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312525328884/d933672d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "10-K",
+      "filingDate": "2026-02-25",
+      "accession": "0002046386-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "accession": "0002046386-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000026/mdln-20260328.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "8-K",
+      "filingDate": "2026-06-02",
+      "items": "1.01,2.03,8.01,9.01",
+      "accession": "0001193125-26-252557",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526252557/d50280d8k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "accession": "0002046386-26-000051",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000051/mdln-20260627.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "accession": "0002046386-26-000063",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000063/mdln-20260926.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2025Q4-46386",
+      "form": "8-K",
+      "filingDate": "2026-11-18",
+      "items": "1.01,8.01,9.01",
+      "accession": "0001193125-26-467193",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526467193/mdln-20261116.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001193125-26-131748",
+      "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526131748/aktis_12.31.25_10k.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "accession": "0001193125-26-216749",
+      "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526216749/ck0002035832-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001193125-26-349144",
+      "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526349144/ck0002035832-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-35832",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-457054",
+      "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "form": "10-K",
+      "filingDate": "2026-03-24",
+      "accession": "0001213900-26-033064",
+      "url": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026033064/ea0281719-10k_polaryx.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "form": "10-Q",
+      "filingDate": "2026-05-15",
+      "accession": "0001213900-26-056973",
+      "url": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026056973/ea0289299-10q_polaryx.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "form": "8-K",
+      "filingDate": "2026-05-28",
+      "items": "1.01,3.02,7.01,9.01",
+      "accession": "0001213900-26-062155",
+      "url": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026062155/ea0291692-8k_polaryx.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001213900-26-089118",
+      "url": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026089118/ea0301429-10q_polaryx.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-75320",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001213900-26-118950",
+      "url": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026118950/ea0311261-10q_polaryx.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001827635-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "form": "8-K",
+      "filingDate": "2026-05-01",
+      "items": "1.01,3.02,9.01",
+      "accession": "0001628280-26-029376",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827635/000162828026029376/mane-20260501.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "form": "10-Q",
+      "filingDate": "2026-05-12",
+      "accession": "0001827635-26-000019",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000019/mane-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001827635-26-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000030/mane-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-27635",
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "accession": "0001827635-26-000043",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "accession": "0001193125-26-130395",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "accession": "0001193125-26-216791",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526216791/eikn-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001193125-26-349185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526349185/eikn-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-61123",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-456835",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-78922",
+      "form": "10-K",
+      "filingDate": "2026-03-26",
+      "accession": "0001778922-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000020/sgp-20251231.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-78922",
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "accession": "0001778922-26-000035",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000035/sgp-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-78922",
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "accession": "0001778922-26-000045",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000045/sgp-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-78922",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001778922-26-000056",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "accession": "0001193125-26-210059",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526210059/ck0002100782-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "accession": "0001193125-26-336437",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526336437/ck0002100782-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-00782",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-456890",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526456890/ck0002100782-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-62583",
+      "form": "8-K",
+      "filingDate": "2026-03-09",
+      "items": "1.01,2.01,2.03,3.02,3.03,5.02,5.03,7.01,9.01",
+      "accession": "0001628280-26-016018",
+      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026016018/mmed-20260305.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-62583",
+      "form": "10-Q",
+      "filingDate": "2026-04-17",
+      "accession": "0001628280-26-025777",
+      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026025777/mdt-20260123.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-62583",
+      "form": "10-K",
+      "filingDate": "2026-06-29",
+      "accession": "0001628280-26-045915",
+      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026045915/mdt-20260424.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q1-62583",
+      "form": "10-Q",
+      "filingDate": "2026-09-08",
+      "accession": "0001628280-26-060926",
+      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026060926/mdt-20260731.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-04204",
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "accession": "0001193125-26-213424",
+      "url": "https://www.sec.gov/Archives/edgar/data/2104204/000119312526213424/ck0002104204-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-04204",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001193125-26-343003",
+      "url": "https://www.sec.gov/Archives/edgar/data/2104204/000119312526343003/ck0002104204-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-04204",
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "accession": "0001193125-26-445905",
+      "url": "https://www.sec.gov/Archives/edgar/data/2104204/000119312526445905/ck0002104204-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-96997",
+      "form": "10-Q",
+      "filingDate": "2026-05-26",
+      "accession": "0001193125-26-239417",
+      "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526239417/ck0002096997-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-96997",
+      "form": "10-Q",
+      "filingDate": "2026-08-12",
+      "accession": "0001193125-26-346958",
+      "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526346958/ck0002096997-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-96997",
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "accession": "0001193125-26-447257",
+      "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/ck0002096997-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-79272",
+      "form": "10-Q",
+      "filingDate": "2026-05-22",
+      "accession": "0001213900-26-060640",
+      "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026060640/ea0291215-10q_lakewood.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-79272",
+      "form": "10-Q",
+      "filingDate": "2026-08-14",
+      "accession": "0001213900-26-089380",
+      "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026089380/ea0299462-10q_lakewood.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-79272",
+      "form": "8-K",
+      "filingDate": "2026-11-10",
+      "items": "1.01,7.01,9.01",
+      "accession": "0001213900-26-118127",
+      "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026118127/ea0311576-8k_lakewood.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-79272",
+      "form": "10-Q",
+      "filingDate": "2026-11-16",
+      "accession": "0001213900-26-120790",
+      "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea0311193-10q_lakewood.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-40171",
+      "form": "10-Q",
+      "filingDate": "2026-06-03",
+      "accession": "0001193125-26-254623",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526254623/ck0001540171-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-40171",
+      "form": "8-K",
+      "filingDate": "2026-07-01",
+      "items": "1.01,9.01",
+      "accession": "0001193125-26-292834",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526292834/ck0001540171-20260629.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-40171",
+      "form": "10-Q",
+      "filingDate": "2026-08-12",
+      "accession": "0001193125-26-345820",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526345820/ck0001540171-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-40171",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-457071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526457071/ck0001540171-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "form": "10-Q",
+      "filingDate": "2026-05-21",
+      "accession": "0001193125-26-234386",
+      "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526234386/d845757d10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001193125-26-344533",
+      "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526344533/coag-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-14044",
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "accession": "0001193125-26-455376",
+      "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/coag-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-42347",
+      "form": "10-Q",
+      "filingDate": "2026-06-08",
+      "accession": "0001193125-26-260678",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526260678/sptx-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-42347",
+      "form": "10-Q",
+      "filingDate": "2026-08-03",
+      "accession": "0001193125-26-329537",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526329537/sptx-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-42347",
+      "form": "10-Q",
+      "filingDate": "2026-11-02",
+      "accession": "0001193125-26-442634",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-89993",
+      "form": "10-Q",
+      "filingDate": "2026-06-04",
+      "accession": "0001193125-26-257552",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526257552/mobi-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-89993",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001193125-26-344893",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526344893/mobi-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-89993",
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "accession": "0001193125-26-450041",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489993/000119312526450041/mobi-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "form": "8-K",
+      "filingDate": "2026-05-11",
+      "items": "1.01,3.02,5.03,9.01",
+      "accession": "0001193125-26-216899",
+      "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526216899/odtx-20260507.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "form": "10-Q",
+      "filingDate": "2026-06-17",
+      "accession": "0001193125-26-274290",
+      "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526274290/odtx-20260331.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "accession": "0001193125-26-335822",
+      "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526335822/odtx-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-82782",
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "accession": "0001193125-26-446208",
+      "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526446208/odtx-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-66836",
+      "form": "10-Q",
+      "filingDate": "2026-06-15",
+      "accession": "0001062993-26-003207",
+      "url": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326003207/form10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-66836",
+      "form": "10-Q",
+      "filingDate": "2026-09-14",
+      "accession": "0001062993-26-004935",
+      "url": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326004935/form10q.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "form": "8-K",
+      "filingDate": "2026-06-11",
+      "items": "1.01,3.02,5.03,9.01",
+      "accession": "0001193125-26-267550",
+      "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526267550/ck0001657677-20260609.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "accession": "0001193125-26-349168",
+      "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526349168/ck0001657677-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "items": "1.01",
+      "accession": "0001193125-26-449869",
+      "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526449869/ck0001657677-20261030.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-57677",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458388",
+      "url": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526458388/ck0001657677-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "accession": "0001193125-26-343418",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526343418/ck0002123613-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q2-23613",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-456903",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "form": "10-Q",
+      "filingDate": "2026-09-02",
+      "accession": "0001193125-26-380191",
+      "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526380191/sctx-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-53921",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458503",
+      "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "form": "10-Q",
+      "filingDate": "2026-09-08",
+      "accession": "0001193125-26-385356",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526385356/apmd-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "form": "10-Q",
+      "filingDate": "2026-11-16",
+      "accession": "0001193125-26-462185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-45648",
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "items": "1.01,5.02",
+      "accession": "0001193125-26-472366",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526472366/apmd-20261117.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-58707",
+      "form": "10-Q",
+      "filingDate": "2026-09-02",
+      "accession": "0001193125-26-380228",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526380228/atto-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-58707",
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "accession": "0001193125-26-453622",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526453622/atto-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-31524",
+      "form": "10-Q",
+      "filingDate": "2026-09-08",
+      "accession": "0001628280-26-060905",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026060905/bhb-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-31524",
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "accession": "0001628280-26-072709",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-39970",
+      "form": "10-Q",
+      "filingDate": "2026-09-18",
+      "accession": "0001193125-26-395043",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526395043/blsm-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-39970",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458561",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526458561/blsm-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-56611",
+      "form": "10-Q",
+      "filingDate": "2026-09-03",
+      "accession": "0001193125-26-381969",
+      "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526381969/ltgo-20260630.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-56611",
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "accession": "0001193125-26-448582",
+      "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-03784",
+      "form": "10-Q",
+      "filingDate": "2026-09-17",
+      "accession": "0001185185-26-004101",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenx10q063026.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-03784",
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "accession": "0001185185-26-005245",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526005245/vogenx10q093026.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-88082",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458476",
+      "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm",
+      "read": "read"
+    },
+    {
+      "issuerId": "LSH-2026Q3-02369",
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "accession": "0001193125-26-458444",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526458444/adrx-20260930.htm",
+      "read": "read"
+    }
+  ],
+  "readingNotes": [
+    "LSH-2025Q3-25942 Curanex Pharmaceuticals Inc: 0 agreements recorded; no licensing or collaboration agreement found in the 7 filings read; excluded: Asset Purchase Agreement and Plan of Reorganization with Duraviva (June 17, 2024; related-party purchase of IP assets that were all or substantially all of Duraviva's assets, an assignment rather than a license), Duraviva lease assignment (lease), March 2026 8-K CEO and COO employment agreements (employment); unreadable: none",
+    "LSH-2025Q3-30617 Picard Medical, Inc.: 1 agreement recorded (ten-year worldwide valve intellectual property licensing agreement, read from the first 10-Q, which states royalties payable but does not name the licensor or date; the later 10-K of 2026-03-30 names it as a July 2013 License Agreement with Medtronic that expired in July 2023, not combined per the rubric); excluded: Non-Exclusive License Agreement with Medtronic, Inc. dated July 27, 2023 (appears only in the 10-K exhibit index with no terms described), Freedom Driver development and manufacturing agreement with Tianjin Yue'an Medical Technology Co., Ltd. (development and manufacturing services), SynCardia Beijing exclusive distribution and registration services agreements (distribution and services), underwriting, notes, securities purchase and warrant exchange agreements (securities and loans); unreadable: none",
+    "LSH-2025Q3-64521 Heartflow, Inc.: no individually identifiable licensing agreement recorded in the 6 filings read; excluded: \"various exclusive technology licensing agreements and other software licensing agreements\" disclosed only in aggregate (no licensor, date or per-agreement terms, so one record per agreement cannot be made), non-exclusive out-licenses of some patents to \"a small number of licensees\" outside CCTA (no licensee or terms named), open source licenses (software); unreadable: none",
+    "LSH-2025Q3-78325 CapsoVision, Inc: no licensing or collaboration agreement found in the 11 filings read; excluded: Canon Inc. development agreement of July 15, 2025 (filed as a Sample Purchase Agreement; development fee for CMOS image sensor samples, amended March 9, 2026; no license of an asset described), exclusive distribution agreements (distribution), securities purchase and at-the-market sales agreements (securities); unreadable: none",
+    "LSH-2025Q3-91082 LB PHARMACEUTICALS INC: 0 agreements recorded; no licensing or collaboration agreement found in the 8 filings read; excluded: Amended and Restated Royalty Agreements with investors and insiders (royalty participation, no license of an asset), One Penn Plaza lease amendment 8-K (lease), February 2026 and July 2026 securities purchase and registration rights agreements 8-Ks (equity), separation agreements (separation); unreadable: none",
+    "LSH-2025Q3-94546 CARLSMED, INC.: no licensing or collaboration agreement found in the 7 filings read; excluded: software license agreements for computer code used in the aprevo development process (internal-use software, no licensor named), Customers Bank loan agreement amendment (loan); unreadable: none",
+    "LSH-2025Q3-99350 SHOULDER INNOVATIONS, INC.: 0 agreements recorded; excluded: related-party software license agreement with Genesis Software Innovations, LLC (October 22, 2020, amended and restated June 10, 2025; a license to surgery planning software, not a product licensing or collaboration agreement; first recorded on 2026-12-08 and removed on review the same day); unreadable: none",
+    "LSH-2025Q4-44725 Evommune, Inc.: 5 agreements recorded (Dermira, Maruho Japan, Maruho Greater Asia, AprilBio from the first 10-Q; Hinova from the 8-K of 2026-11-04); excluded: none; unreadable: none",
+    "LSH-2025Q4-46386 Medline Inc.: no licensing or collaboration agreement found in the 7 filings read; excluded: IPO-related limited partnership, registration rights and similar agreements, senior secured notes indenture (debt), share and unit repurchase agreement (securities); unreadable: none",
+    "LSH-2025Q4-69604 Park Dental Partners, Inc.: no licensing or collaboration agreement found in the 8 filings read; excluded: underwriting agreement, U.S. Bank credit agreement amendments (loan), Ryan & Associates transaction agreement (acquisition), third-party licensed software (internal-use software); unreadable: none",
+    "LSH-2025Q4-70849 BillionToOne, Inc.: no licensing or collaboration agreement recorded in the 7 filings read; excluded: Development and Commercialization Agreement with Janssen Biotech, Inc. (Johnson & Johnson) dated July 11, 2025 for a nipocalimab companion diagnostic (development and regulatory work paid by upfront and milestone fees capped at $13 million; no license of an asset described), UNITY clinical trial assay services agreement and its amendment (clinical trial services), Whipple Road lease (lease); unreadable: none",
+    "LSH-2025Q4-71288 Lumexa Imaging Holdings, Inc.: no licensing or collaboration agreement found in the 6 filings read; excluded: Barclays credit agreement amendments (loan), AHI franchise arrangements under which franchise centers pay royalty, billing and management fees for use of the AHI name and services (franchise and services, no license of a drug, device or technology asset); unreadable: none",
+    "LSH-2026Q1-00782 Generate Biomedicines, Inc.: 4 agreements recorded (Novartis, Amgen, Flagship Agreement, Zealand); excluded: MD Anderson and Roswell Park co-development agreements (cost and profit sharing, no license grant or direction described), Prior PMCo Agreement (license to PMCo, a consolidated VIE under common Flagship control, terminated Feb 2026; intra-group, excluded as unsure), PMCo Stock Purchase Agreement (acquisition of a company), Anthropic, PBC collaboration (AI workflow evaluation, no license of an asset), Flagship management service agreement and Cellarity vivarium agreement (services/space), finance lease and CRO agreement; unreadable: none",
+    "LSH-2026Q1-27635 Veradermics, Inc: 1 agreement recorded (July 2022 VDMC license agreement, licensor not named), read from the 10-K filed 2026-03-30; excluded: TI Master Services Agreement and TI Collaboration Agreement (CRO services, no license), ChemWerth Development and Manufacturing Agreement (CMO), commercial supply agreement (supply), Green Line talent search agreements (services), May 2026 8-K securities purchase agreement (equity), lease; unreadable: none",
+    "LSH-2026Q1-35832 Aktis Oncology, Inc.: 4 agreements recorded (IPI, TRIUMF, University of Minnesota, Eli Lilly), all read from the 10-K filed 2026-03-30; the Eli Lilly milestone total is read from the business section sentence \"up to an additional $1.2 billion\", the notes give only components; excluded: Blaze Bioscience Discovery, License and Option Agreement (filing says the parties grant to each other exclusive and non-exclusive licenses, rights flow both ways), Royalty Transfer Agreement with MPM Oncology Charitable Foundation and UBS Optimus Foundation (royalty transfer, no license), Series A-1 stock purchase with Eli Lilly (equity), leases, employment agreements; unreadable: none",
+    "LSH-2026Q1-61123 Eikon Therapeutics, Inc.: 2 agreements recorded (Seven and Eight Collaboration Agreement, SW License Agreement), read from the 10-K filed 2026-03-30; excluded: Impact Agreement with Impact Therapeutics (Shanghai) Inc. (filing says Eikon received an exclusive license and also granted Impact co-exclusive and exclusive licenses under Eikon IP, rights flow both ways), Catalyst4 and TCG Collaboration Agreement (research funding with a payback obligation, no license of an asset stated), MSD Clinical Trial Collaboration and Supply Agreements (clinical supply), leases, employment agreements, Series D purchase and exchange agreements (equity); unreadable: none",
+    "LSH-2026Q1-62583 MiniMed Group, Inc.: no licensing or collaboration agreement recorded in the 4 filings read; excluded: MGH-MM and MPLC-MHSS Intellectual Property Cross-License Agreements with Medtronic dated March 1, 2026 (cross-licenses, rights flow both ways), Transitional Trademark Cross-License Agreement (cross-license of trademarks), separation, tax matters, employee matters, transition services, lease, master services and transition manufacturing and supply agreements (separation, services, supply), Blackstone co-development agreements (R&D funding repaid through royalties; the filing states Blackstone obtains no license), Abbott integration, supply and distribution agreement (supply and distribution); unreadable: none",
+    "LSH-2026Q1-75320 Polaryx Therapeutics, Inc.: 2 agreements recorded (2016 Rush License Agreement, 2022 Rush License Agreement), read from the 10-K filed 2026-03-24; excluded: Rush Master Services Agreement (services), Mstone Services Agreement and Letter Agreement (services), Forest Hills loan (loan), May 2026 8-K securities purchase agreement (equity); the January 2025 Share Placement Agreement for the exclusive gene therapy patent license is the share consideration of the 2022 Rush License Agreement, not a separate record; unreadable: none",
+    "LSH-2026Q1-78922 SpyGlass Pharma, Inc.: 1 agreement recorded (University of Colorado Exclusive License Agreement), read from the 10-K filed 2026-03-26; excluded: CU Medicine services agreement (services), October 2026 Stock Purchase Agreement with Santen for Advanced Vision Science, Inc. (acquisition of a company) and the related AVS and Santen cross license agreements (non-exclusive licenses both ways, and made by the acquired subsidiary at closing) and supply and distribution agreement (supply), preferred stock purchase agreements (equity), leases, offer letters and consulting agreement (employment); unreadable: none",
+    "LSH-2026Q2-04204 Alamar Biosciences, Inc.: no licensing or collaboration agreement recorded in the 3 filings read; excluded: ADDF Agreement for Biotechnology Funding of December 2024 (grant funding of up to $ 10.0 million repaid by royalty and sales milestones; no license of an asset described), Abcam Research Use Only Affinity Reagent Supply Agreement (supply agreement, although the risk factors say antibodies and antigens are licensed), related-party Attovia \"Licensing revenue\" of $ 250 thousand in 2025 (a revenue line only, no agreement described), restated commercial supply agreement (supply); unreadable: none",
+    "LSH-2026Q2-14044 Hemab Therapeutics Holdings, Inc.: 3 agreements recorded (Novo Nordisk, Genmab, Gubra; Gubra first described in the 10-Q filed 2026-08-11); excluded: indemnification and employment agreements; unreadable: none",
+    "LSH-2026Q2-23613 Kardigan, Inc.: 5 agreements recorded (Sanofi and Mayo licenses held through acquired subsidiary RSF, Ionis, MyoKardia Dani Agreement, BMS Par4 Agreement); excluded: acquisitions of Prolaio, Inc., PhysIQ and RSF (acquisitions of companies, including their milestone earnouts), Series A and Series B preferred stock purchase agreements, Subscription Agreements with MyoKardia and BMS Co. (equity consideration for the licenses), bonus integration agreements (employment); unreadable: none. Dani and Par4 upfront consideration was preferred stock with no cash upfront written; their milestones are per product components, so not stated; Mayo milestones are per licensed product, so not stated",
+    "LSH-2026Q2-40171 Avalyn Pharma Inc.: 1 agreement recorded (PARI License Agreement); excluded: Banc of California loan and security agreement (loan), Series D preferred stock purchase agreement (equity), CRISPR Therapeutics sublease amendment (8-K Item 1.01, lease), confidential settlement agreement with royalty obligations to an unnamed third party (settlement, no license described); unreadable: none",
+    "LSH-2026Q2-42347 Seaport Therapeutics, Inc.: 1 agreement recorded (Monash License Agreement, original Aug 2017 PureTech/Monash license assigned to Seaport Apr 2024, amended and restated Mar 2025); excluded: Asset Transfer Agreement with PureTech Health LLC and PureTech LYT (assignment of Glyph assets for stock, not a license), ARPA-H GLIDE Award Agreement (government research award), preferred stock purchase agreements, leases; unreadable: none",
+    "LSH-2026Q2-57677 Parabilis Medicines, Inc.: 2 agreements recorded (Harvard license, Regeneron license and collaboration); excluded: ARTBIO research collaboration agreement (cost and profit sharing co-development with no license of an asset described; terminated May 2026), Altos Labs research collaboration and option agreement of August 2026 (single performance obligation of nonclinical R&D services; Altos holds only an option to negotiate a license in good faith), Revolution Medicines Clinical Collaboration Agreement of November 2026 (clinical trial supply and cost sharing, no license), Regeneron Stock Purchase Agreement in the June 2026 8-K (equity), Third Amendment of Lease in the November 2026 8-K (lease), Silicon Valley Bank loan, Series F preferred stock purchase, advisory and indemnification agreements; unreadable: none. The Regeneron milestone total is read from the MD&A sentence \"up to approximately $2.2 billion in total milestone payments\"; the notes to the financial statements give only components.",
+    "LSH-2026Q2-66836 Conexeu Sciences Inc.: no licensing or collaboration agreement found in the 2 filings read; excluded: Patent Assignment Agreement with the University of British Columbia of November 20, 2023 (outright assignment and purchase of patents, completed April 7, 2025, not a license; excluded as unsure), related loan agreement with UBC (loan), consulting agreement for a Head of Business Development and Licensing (services); unreadable: none",
+    "LSH-2026Q2-79272 Lakewood-Amedex Biotherapeutics Inc.: no licensing or collaboration agreement found in the 4 filings read; excluded: PERI Clinical Research Organization Agreement (CRO), Series C securities purchase agreement, registration rights agreement, Oct 2026 letter agreement and Nov 2026 Share Redemption Agreement with Shakawe Capital LLC (8-K Item 1.01, securities), employment agreements, lease; unreadable: none",
+    "LSH-2026Q2-82782 Odyssey Therapeutics, Inc.: 2 agreements recorded (Pfizer MTA, J&J Agreement); excluded: Terray Agreement (50/50 cost and profit sharing co-development, filing does not describe which party licenses what), IFM Discovery and Rahko purchase agreements (acquisitions of companies), TPG share purchase agreement (8-K Item 1.01, equity), preferred stock purchase agreements, leases; unreadable: none",
+    "LSH-2026Q2-89993 Mobia Medical, Inc.: no licensing or collaboration agreement recorded in the 3 filings read; excluded: Integer and Greatbatch Ltd. IPG supply agreements (supply), in-licensed intellectual property referred to only in risk factors with no licensor, agreement or terms named, loan and security agreement (loan); unreadable: none",
+    "LSH-2026Q2-96997 Kailera Therapeutics, Inc.: 1 agreement recorded (Hengrui License Agreement); excluded: office leases, lock-up agreements; unreadable: none",
+    "LSH-2026Q3-02369 ADARx Pharmaceuticals, Inc.: 1 agreement recorded (AbbVie Collaboration and License Option Agreement, May 2025, out-license by option); milestone total recorded as not stated because the filing gives development and commercial milestones up to $3.5 billion and sales milestones up to $3.95 billion separately with no written total, and option extension and option exercise payments are also stated separately; excluded: none; unreadable: none",
+    "LSH-2026Q3-03784 Vogenx, Inc.: 1 agreement recorded (Kissei License Agreement, December 2021, mizagliflozin); the first 10-Q states no dollar amounts and refers to the IPO prospectus; excluded: clinical site, vendor and supply contracts (services and supply); unreadable: none",
+    "LSH-2026Q3-31524 Braveheart Bio, Inc.: 1 agreement recorded (Hengrui Exclusive License Agreement); excluded: drug supply purchases from Hengrui (supply), Series A preferred stock sales and common and restricted stock purchase agreements (equity), lease of January 2026; unreadable: none. Hengrui milestones are components (up to $23.0 million and up to $1.0 billion) without a written total, so not stated",
+    "LSH-2026Q3-39970 BlossomHill Therapeutics, Inc.: no licensing or collaboration agreement found in the 2 filings read (the 10-Q states \"we do not currently hold any in-licenses and our intellectual property portfolio is wholly owned by us\"); excluded: none; unreadable: none",
+    "LSH-2026Q3-45648 Apnimed, Inc.: 3 agreements recorded (BWH Exclusive Patent License Agreement, Desitin asset purchase and license agreement, Shionogi Joint Ownership Agreement); excluded: SASS joint venture formation with its limited liability agreement, exclusive license contributed to SASS and MSA (joint venture equity contribution, partner-owned JV; unsure, so excluded), SASS CAI and Selective NRI/CAI Contribution Agreement (Apnimed and Shionogi jointly contributed IP to the JV), ROFN Agreement with Shionogi (right of first negotiation only, terminated April 2026) and Common Stock Purchase Agreement, Membership Interest and Asset Purchase Agreement for the SASS Disposition (sale of a JV interest), HCR Credit Agreement and Security Agreement (loan), convertible notes, office lease, EVERSANA Master Services Agreement in the November 2026 8-K (services), Retirement Agreement in that 8-K (separation); unreadable: none",
+    "LSH-2026Q3-53921 Scribe Therapeutics, Inc.: 5 agreements recorded (UCB Exclusive License Agreement with the Regents, Acuitas agreements, Sanofi 2022 License Agreement, Sanofi 2023 License Agreement with its July 2026 amendment, Prevail License Agreement); excluded: CIRM Notices of Award (government grants, not licenses), Lilly convertible note and Aventis stock purchase agreement (securities), indemnification and lock-up agreements; unreadable: none. No signing dates are written in the first 10-Q (the second 10-Q exhibit list dates a Genzyme license to June 19, 2023, not used under the first-filing rule). Acuitas development and option agreement and non-exclusive license agreement recorded as one arrangement ('Acuitas Agreements')",
+    "LSH-2026Q3-56611 Latigo Biotherapeutics, Inc.: 1 agreement recorded (Lieber Institute License Agreement, July 2020, amended August 2020 and January 2022); upfront recorded as not stated because consideration was 434,840 shares of Series A preferred stock, not a dollar payment; milestones given only as components per sole or joint product with no written total; excluded: none; unreadable: none",
+    "LSH-2026Q3-58707 Attovia Therapeutics, Inc.: 2 agreements recorded (Alamar Platform License Agreement, EndPath License Agreement); excluded: Alamar lease agreement (lease), Alamar Services Agreement and research services agreement (services), Series B preferred stock purchase agreement, indemnification and lock-up agreements; unreadable: none. Both upfronts were shares (common stock to Alamar, EndPath common stock received), so not stated; Alamar milestones are per product and EndPath milestones are components without a written total",
+    "LSH-2026Q3-88082 Electra Therapeutics, Inc.: 1 agreement recorded (mouse platform agreement granting non-exclusive licenses to use transgenic mice and exploit resulting antibody products; the counterparty is not named, the access fee has no dollar amount and milestones are written only as \"up to the low double-digit millions of dollars per distinct Antibody Product\"); excluded: WuXi Biologics agreements (clinical development and manufacturing services), a \"non-exclusive license\" and master services and manufacturing agreements mentioned only in one risk factor sentence with no counterparty or terms; unreadable: none"
+  ]
+}

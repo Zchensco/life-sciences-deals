@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Life Sciences & Healthcare IPO Index dataset"
+version: "2026-12-08"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://lifesciencesdeals.org/"
+authors:
+  - name: "Life Sciences & Healthcare IPO Index"
+keywords:
+  - "IPO"
+  - "biotech"
+  - "life sciences"
+  - "SEC EDGAR"
+  - "424B4"
+  - "healthcare"
