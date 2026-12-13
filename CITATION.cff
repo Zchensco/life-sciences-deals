@@ -4,6 +4,7 @@ type: dataset
 title: "Life Sciences & Healthcare IPO Index dataset"
 version: "2026-12-08"
 date-released: "2026-12-13"
+doi: 10.5281/zenodo.25145494
 license: CC-BY-4.0
 url: "https://lifesciencesdeals.org/"
 authors:

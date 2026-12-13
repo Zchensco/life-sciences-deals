@@ -17,6 +17,10 @@ configs:
 
 # Life Sciences & Healthcare IPO Index dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25145494.svg)](https://doi.org/10.5281/zenodo.25145494)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25145494 (all versions: https://doi.org/10.5281/zenodo.25145493).
+
 US life sciences and healthcare IPOs since July 2025 traced through SEC EDGAR: every registration, amendment and pricing filing per issuer, plus offering size, lead program stage and headquarters state read from each final prospectus with the quote that supports it.
 
 Source site: https://lifesciencesdeals.org/ (the method, the reading rules and the update log are published there). Version 2026-12-08.
