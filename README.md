@@ -17,25 +17,24 @@ configs:
 
 # Life Sciences & Healthcare IPO Index dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25145494.svg)](https://doi.org/10.5281/zenodo.25145494)
+Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.25145493.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25145494 (all versions: https://doi.org/10.5281/zenodo.25145493).
+39 US life sciences and healthcare IPOs and direct listings with final prospectuses filed between 3 July 2025 and 28 September 2026, traced through 410 SEC EDGAR filing records, with offering size and lead program stage read from the prospectus. Also licensing terms disclosed by the same companies, and sale process facts and contingent value right terms from US life sciences acquisitions.
 
-US life sciences and healthcare IPOs since July 2025 traced through SEC EDGAR: every registration, amendment and pricing filing per issuer, plus offering size, lead program stage and headquarters state read from each final prospectus with the quote that supports it.
-
-Source site: https://lifesciencesdeals.org/ (the method, the reading rules and the update log are published there). Version 2026-12-08.
+Source site: https://lifesciencesdeals.org/ (the method, the reading rules and the update log are published there). Files as published on the site in December 2026; the filing ledger is version 1.2.0.
 
 ## Files
 
 - `data/ipo-evidence-ledger.csv`: One row per issuer and filing: form, date, accession number, EDGAR links and what was read from it. 410 rows. Columns: issuerId, company, cik, sector, form, eventDate, accession, secUrl, documentUrl, evidenceExtracted, verified, status.
-- `data/ipo-evidence-ledger.json`: The same ledger with issuer level fields.
-- `data/ipo-offering-stage.json`: Per issuer: shares offered, price, gross proceeds, lead program stage and headquarters state, each with the verbatim prospectus quote and EDGAR source.
-- `data/licensing-deal-terms.json`: Licensing and collaboration agreements of the IPO cohort read from 8-K, 10-K and 10-Q filings: upfront and milestone terms, each with its quote and the list of filings read.
-- `data/ma-process.json`: Sale process facts in US life sciences acquisitions read from the Background section of SEC merger filings (version 0.1.0), with quotes.
+- `data/ipo-evidence-ledger.json`: The same filings with issuer level fields and the evidence signals found in each final prospectus (ledger version 1.2.0). It corrects counts that version 1.1.0 got wrong; signalCorrections lists the issuers added, with the prospectus quote, and the issuers dropped, with the reason.
+- `data/ipo-offering-stage.json`: Per issuer: shares offered, price, gross proceeds, lead program stage and headquarters state, with prospectus quotes and EDGAR links (version 1.1.0).
+- `data/licensing-deal-terms.json`: Licensing and collaboration agreements of the IPO cohort read from 8-K, 10-K and 10-Q filings: upfront and milestone amounts where the filing states them and whether it states a royalty, each agreement with its quote, and the list of filings read (version 1.0.0).
+- `data/ma-process.json`: Sale process facts in 70 US life sciences acquisitions read from the Background section of SEC merger filings (version 0.1.0), with quotes.
+- `data/cvr-terms.json`: Terms of 25 contingent value rights in US life sciences acquisitions, read from SEC filings on 2026-12-23, with quotes.
 
 ## How it was collected
 
-The issuer list was fixed from SEC EDGAR before any prospectus was read. Every filing is linked to its EDGAR record, and every offering size and stage reading carries the verbatim prospectus sentence it comes from, checked against the cached filing text by a script. Nothing in the data is a score, a ranking or a forecast.
+Every row of the ledger links to its filing on SEC EDGAR. In the licensing file each agreement carries the passage its values were read from. In the sale process file each value read from a filing carries its passage, and a value the filing does not give is recorded as not stated. The offering and contingent value right files give supporting passages for each record. Each JSON file states its version or reading date. Nothing in the data is a score, a ranking or a forecast.
 
 ## Licence
 
@@ -43,4 +42,4 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). Please credit Life S
 
 ## Citation
 
-Life Sciences & Healthcare IPO Index (2026). Life Sciences & Healthcare IPO Index dataset, version 2026-12-08. https://lifesciencesdeals.org/
+Life Sciences & Healthcare IPO Index (2026). Life Sciences & Healthcare IPO Index dataset, December 2026 files, ledger version 1.2.0. https://lifesciencesdeals.org/

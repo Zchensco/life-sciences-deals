@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Offering size and lead-program stage at IPO, read from final prospectuses",
   "readOn": "2026-12-05",
   "cohort": {
@@ -11,11 +11,11 @@
   "fields": {
     "sharesOffered": "Shares the issuer sold in the base offering, as stated on the cover of the final prospectus (424B4). Excludes the underwriters' option to purchase additional shares.",
     "pricePerShare": "Initial public offering price per share on the 424B4 cover, in US dollars.",
-    "grossProceeds": "Total in the public offering price row of the 424B4 cover table: the base offering size before underwriting discounts and expenses, excluding the underwriters' option. Null for direct listings, where the company sold no shares.",
+    "grossProceeds": "Total in the public offering price row of the 424B4 cover table: the base offering size before underwriting discounts and expenses, excluding the underwriters' option. Null for direct listings, which had no underwritten offering.",
     "leadProgram": "The product candidate the prospectus summary calls its lead or most advanced. Where it names more than one lead, the most advanced of them. For device and diagnostics issuers, the marketed product or the device candidate; for services issuers, the business line.",
     "stageCategory": "Highest clinical phase for which the prospectus says a trial of the lead program has started or been completed, whoever sponsors it. Planned trials do not count. Categories: Preclinical; No trial started; Phase 1; Phase 1/2; Phase 2; Phase 2/3; Phase 3; Marketing application submitted; Not stated in the filing read; Commercial (device or diagnostics with a marketed product); Not applicable (services).",
     "stageQuote": "A short passage from the same 424B4 that supports the stage, copied word for word apart from spacing artefacts of the HTML rendering.",
-    "hqState": "State of the issuer's business address in the SEC EDGAR header of the cited 424B4 filing (BUSINESS ADDRESS, STATE), as filed at pricing. A US state is shown by its two-letter code; an address outside the United States is shown as Outside US with EDGAR's location code. It records where the company said its business address was, not where it was incorporated or where its research takes place.",
+    "hqState": "State of the issuer's business address in the SEC EDGAR header of the cited 424B4 filing (BUSINESS ADDRESS, STATE), as filed at pricing. The data file records a US state by its two-letter code and an address outside the United States as Outside US with EDGAR's location code. It records where the company said its business address was, not where it was incorporated or where its research takes place.",
     "hqStateSource": "URL of the EDGAR header page for the 424B4 accession, from which hqState was read."
   },
   "issuers": [
@@ -495,10 +495,10 @@
       "pricePerShare": null,
       "grossProceeds": null,
       "offeringQuote": "Unlike an initial public offering, the resale by the Registered Stockholders is not underwritten on a firm commitment basis by any investment bank.",
-      "leadProgram": "Nu-3 gel",
-      "stageCategory": "Phase 1/2",
-      "stageLabel": "Phase 1/2a study completed 2016 to 2017; Phase 2a planned",
-      "stageQuote": "In 2016 to 2017, an exploratory Phase 1/2a study",
+      "leadProgram": "Nu-3",
+      "stageCategory": "Phase 2",
+      "stageLabel": "Phase 2 study started in March 2022 and halted; Phase 2a planned",
+      "stageQuote": "A Phase 2 study in complicated DFU was initiated in March of 2022 but was halted after the FDA requested an additional wound toxicology study in large animals.",
       "hqState": "FL",
       "hqStateSource": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026047113/0001213900-26-047113-index-headers.html"
     },
@@ -806,10 +806,10 @@
       "sharesQuote": "We are offering 19,200,000 shares of our common stock to be sold in this offering.",
       "totalQuote": "$ 18.00 $ 345,600,000",
       "leadProgram": "LTG-001",
-      "stageCategory": "Not stated in the filing read",
-      "stageLabel": "Randomized efficacy trial completed; Phase 3 planned",
-      "stageQuote": "We recently received positive data for LTG-001 in our randomized, placebo and comparator-controlled trial in 343 patients undergoing abdominoplasty.",
-      "note": "The filing read does not give a phase number for the abdominoplasty trial, so no phase is assigned.",
+      "stageCategory": "Phase 2",
+      "stageLabel": "Phase 2 dental pain trial completed; Phase 3 planned",
+      "stageQuote": "We conducted a Phase 2 dose ranging clinical trial assessing LTG-001 in a proof-of-concept surgical model.",
+      "note": "The prospectus gives no phase number for the later abdominoplasty trial of LTG-001, so the stage rests on the dental pain trial.",
       "hqState": "CA",
       "hqStateSource": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/0001193125-26-340329-index-headers.html"
     },
@@ -884,6 +884,10 @@
     {
       "date": "2026-12-05",
       "note": "hqState and hqStateSource defined before any EDGAR header was read, so state agencies can cite counts for their own state. The 39-issuer cohort is unchanged."
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Version 1.1.0. Latigo Biotherapeutics moves from \"Not stated in the filing read\" to Phase 2: the first reading looked only at the abdominoplasty trial and missed the completed Phase 2 dental pain trial of LTG-001 described in the same prospectus. Lakewood-Amedex Biotherapeutics moves from Phase 1/2 to Phase 2: the first reading missed a Phase 2 study of Nu-3 that started in March 2022 and was halted. The other 24 biotech prospectuses were searched again for any trial above the recorded phase and none moved. Two field definitions were reworded without changing what they measure."
     }
   ]
 }

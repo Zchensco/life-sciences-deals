@@ -1,0 +1,1647 @@
+{
+  "title": "Contingent value rights in US life sciences acquisitions, terms as filed",
+  "readOn": "2026-12-23",
+  "cohort": {
+    "rule": "The 25 of the 70 acquisitions in data/ma-process.json (US life sciences targets, announced 1 July 2025 to 30 November 2026) whose merger proxy or Schedule 14D-9 gives target holders a contingent value right.",
+    "statusCheckedOn": "2026-12-23",
+    "selection": "The list was fixed by data/ma-process.json before this file was started. The fields were chosen after several of the filings had been read, so the counts describe these 25 cases and test nothing."
+  },
+  "fields": {
+    "structure": "per-share milestones: a stated dollar amount per CVR for each milestone. shared milestone pool: a stated total divided among the CVRs outstanding. share of proceeds: a percentage of what the buyer receives for assets it did not want, usually with leftover cash. litigation proceeds: a percentage of a lawsuit recovery.",
+    "cashPerShareUsd": "Cash paid per common share at closing, after any amendment found.",
+    "cvrMaxPerShareUsd": "The most one CVR can pay, only where the terms state amounts per CVR. For Lisata Therapeutics it is the sum of the two stated payments.",
+    "cvrMaxTotalUsd": "The most all CVRs together can pay, only where the terms state a shared total.",
+    "paysOn": "Our short description of the payment events. The filing wording governs.",
+    "lastDateToEarn": "The last date on which a payment event can still count, as the filing states it.",
+    "transferable": "false where the filing calls the right non-transferable or non-tradeable, or bars transfer apart from listed exceptions.",
+    "status": "closed: a Form 8-K reports completion of the deal. pending: no completion report found by statusCheckedOn. terminated: the offer ended without a purchase.",
+    "passages": "Text copied from SEC filings and checked word for word against them."
+  },
+  "context": [
+    {
+      "topic": "Celgene CVR lapsed",
+      "quote": "Since the FDA's approval of liso-cel did not occur by December 31, 2020, one of the three required milestones for payment of the Bristol-Myers Squibb Contingent Value Right (\"CVR\") was not met. As a result, on January 1, 2021, the Contingent Value Rights Agreement, dated as of November 20, 2019 (the \"CVR Agreement\"), pursuant to which the CVRs were issued, terminated automatically in accordance with its terms and the CVRs are no longer eligible for payment under the CVR Agreement. The CVRs will no longer trade on the NYSE.",
+      "form": "8-K",
+      "filed": "2021-01-04",
+      "accession": "0001140361-21-000023",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000114036121000023/brhc10018575_8k.htm"
+    },
+    {
+      "topic": "Celgene CVR terms",
+      "quote": "Each CVR right entitled the shareholder to receive a one-time potential payment of $9.00 in cash only upon FDA approval of all three of the following milestones: (i) ozanimod by December 31, 2020, (ii) liso-cel (JCAR017) by December 31, 2020, and (iii) ide-cel (bb2121) by March 31, 2021",
+      "form": "10-K",
+      "filed": "2021-02-10",
+      "accession": "0000014272-21-000066",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427221000066/bmy-20201231.htm"
+    },
+    {
+      "topic": "liso-cel approved later",
+      "quote": "In February 2021, the FDA approved Breyanzi (lisocabtagene maraleucel; liso-cel)",
+      "form": "10-K",
+      "filed": "2021-02-10",
+      "accession": "0000014272-21-000066",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427221000066/bmy-20201231.htm"
+    },
+    {
+      "topic": "AtaiBeckley negotiation, target draft",
+      "quote": "returned a revised CVR agreement to representatives of Ropes reflecting (i) an objective standard for \"commercially reasonable efforts\", (ii) insertion of an anti-frustration covenant, (iii) elimination of a \"milestone offset amount\" concept that would have permitted Lilly to deduct one hundred percent of any reasonably useful or necessary third-party intellectual property licensing costs from CVR milestone payments",
+      "form": "DEFM14A",
+      "filed": "2026-08-10",
+      "accession": "0001140361-26-031922",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126031922/ny20078129x2_defm14a.htm"
+    },
+    {
+      "topic": "AtaiBeckley negotiation, later draft",
+      "quote": "sent a further revised draft of the CVR agreement to Ropes, revising its prior draft to (i) accept a subjective commercially reasonable efforts, (ii) remove the requested anti-frustration covenant, (iii) provide a more buyer-favorable set of information rights, (iv) remove change of control acceleration",
+      "form": "DEFM14A",
+      "filed": "2026-08-10",
+      "accession": "0001140361-26-031922",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126031922/ny20078129x2_defm14a.htm"
+    },
+    {
+      "topic": "register",
+      "quote": "The rights agent will keep an up-to-date register for the purpose of identifying the holders of the CVRs and registering CVRs and permitted transfers thereof",
+      "form": "DEFM14A",
+      "filed": "2025-08-28",
+      "accession": "0001104659-25-084674",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925084674/tm2521046-2_defm14a.htm"
+    },
+    {
+      "topic": "no votes, dividends or interest",
+      "quote": "The CVRs will not have voting or dividend rights, and interest will not accrue on any amounts payable on the CVRs to any CVR holder",
+      "form": "DEFM14A",
+      "filed": "2025-12-23",
+      "accession": "0001140361-25-046571",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+    },
+    {
+      "topic": "transfer exceptions",
+      "quote": "upon death of a CVR holder by will or intestacy; • by instrument to an inter vivos or testamentary trust in which the CVR is to be passed to beneficiaries of the CVR holder upon the death of the CVR holder; • pursuant to a court order (including in connection with bankruptcy or liquidation)",
+      "form": "DEFM14A",
+      "filed": "2025-12-23",
+      "accession": "0001140361-25-046571",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+    },
+    {
+      "topic": "federal income tax",
+      "quote": "There is no authority directly addressing whether contingent payment rights with characteristics similar to the rights under a CVR should be treated as \"open transactions\" or \"closed transactions,\" and such question is inherently factual in nature",
+      "form": "DEFM14A",
+      "filed": "2025-11-07",
+      "accession": "0001140361-25-041102",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125041102/ny20057319x2_defm14a.htm"
+    },
+    {
+      "topic": "federal income tax, buyer position",
+      "quote": "Parent intends to treat a stockholder's receipt of a CVR pursuant to the Merger as the receipt of additional consideration paid in the Merger",
+      "form": "DEFM14A",
+      "filed": "2025-11-07",
+      "accession": "0001140361-25-041102",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125041102/ny20057319x2_defm14a.htm"
+    }
+  ],
+  "records": [
+    {
+      "target": "89bio, Inc.",
+      "acquirer": "Roche Holdings, Inc.",
+      "signingDate": "2025-09-17",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 14.5,
+      "cvrMaxPerShareUsd": 6,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "First commercial sale for stage 4 MASH, $2.00; worldwide net sales of $3 billion in a calendar year, $1.50; of $4 billion, $2.50",
+      "lastDateToEarn": "31 December 2035",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "$14.50 per Share, in cash, without interest (the \" Closing Amount \") less any required withholding taxes, plus (ii) one non-tradeable contingent value right (each, a \" CVR \") per Share, representing the right to receive certain contingent payments of up to an aggregate amount of $6.00 per Share in cash",
+          "form": "8-K",
+          "filed": "2025-10-30",
+          "accession": "0001193125-25-257616",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525257616/d48446d8k.htm"
+        },
+        {
+          "supports": "terms and last date",
+          "quote": "(iii) $2.50 per Share in cash, upon worldwide Net Sales of at least $4 billion of a CVR Product in a single calendar year (\"Milestone 3\" and together with Milestone 1 and Milestone 2, each, a \"Milestone\"), if Milestone 3 is achieved on or before December 31, 2035",
+          "form": "SC 14D9",
+          "filed": "2025-10-01",
+          "accession": "0001193125-25-226874",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226874/d947997dsc14d9.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "Parent is not obligated to use, and is not obligated to obligate its licensees to use, Commercially Reasonable Efforts with respect to the achievement of Milestone 2 or Milestone 3",
+          "form": "SC 14D9",
+          "filed": "2025-10-01",
+          "accession": "0001193125-25-226874",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226874/d947997dsc14d9.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "by (i) Roche Holdings, Inc., a Delaware corporation",
+          "form": "SC 14D9",
+          "filed": "2025-10-01",
+          "accession": "0001193125-25-226874",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226874/d947997dsc14d9.htm"
+        },
+        {
+          "supports": "efforts, first sale",
+          "quote": "to achieve a First Commercial Sale in the United States of a CVR Product for the treatment of Stage 4 MASH",
+          "form": "SC 14D9",
+          "filed": "2025-10-01",
+          "accession": "0001193125-25-226874",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525226874/d947997dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Also on October 30, 2025, following consummation of the Offer, Merger Sub merged with and into the Company (the \" Merger \")",
+          "form": "8-K",
+          "filed": "2025-10-30",
+          "accession": "0001193125-25-257616",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1785173/000119312525257616/d48446d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Adverum Biotechnologies, Inc.",
+      "acquirer": "Eli Lilly and Company",
+      "signingDate": "2025-10-24",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 3.56,
+      "cvrMaxPerShareUsd": 8.91,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "US approval of Ixo-vec for wet age-related macular degeneration, $1.78; annual worldwide net sales above $1.0 billion, $7.13; both can be cut by an intellectual property offset",
+      "lastDateToEarn": "Tenth anniversary of closing",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "(ii) one non-tradable contingent value right (each, a \"CVR\"), which represents the contractual right to receive up to two contingent cash payments of up to an aggregate of $8.91 per CVR",
+          "form": "8-K",
+          "filed": "2025-12-09",
+          "accession": "0001193125-25-312722",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501756/000119312525312722/d96637d8k.htm"
+        },
+        {
+          "supports": "cash",
+          "quote": "$3.56 per Share, net to the stockholder in cash, without interest (the",
+          "form": "SC 14D9",
+          "filed": "2025-11-07",
+          "accession": "0001193125-25-272604",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501756/000119312525272604/d91171dsc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "the First Milestone Payment is an amount equal to $1.78 per CVR minus any Milestone Offset Amount, if any, in cash, without interest, payable if regulatory approval is received in the United States for the Ixo-vec Product for the treatment of wet age-related macular degeneration prior to the earlier of (i) 12:00 a.m. New York City Time on the date that is the seventh anniversary of the Closing Date, and (ii) the termination of the CVR Agreement; and (ii) the Second Milestone Payment is an amount equal to $7.13 per CVR minus any Milestone Offset Amount, if any and to the extent not deducted from the First Milestone Payment, in cash, without interest, payable if and when annual worldwide net sales of the Ixo-vec Product sold by Parent or its affiliates or licensees first exceed $1.0 billion prior to the tenth anniversary of the Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-11-07",
+          "accession": "0001193125-25-272604",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501756/000119312525272604/d91171dsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "first exceed $1.0 billion prior to the tenth anniversary of the Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-11-07",
+          "accession": "0001193125-25-272604",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501756/000119312525272604/d91171dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "on December 9, 2025, Purchaser was merged with and into the Company",
+          "form": "8-K",
+          "filed": "2025-12-09",
+          "accession": "0001193125-25-312722",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501756/000119312525312722/d96637d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Akero Therapeutics, Inc.",
+      "acquirer": "Novo Nordisk A/S",
+      "signingDate": "2025-10-09",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 54,
+      "cvrMaxPerShareUsd": 6,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "FDA approval of efruxifermin for compensated cirrhosis caused by MASH, $6.00",
+      "lastDateToEarn": "Before 30 June 2031",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "cash in an amount equal to $54.00, without interest thereon and subject to any applicable tax withholdings (the \" Closing Consideration \") and (ii) one contractual contingent value right (a \" CVR \") representing the right to receive $6.00 in cash",
+          "form": "8-K",
+          "filed": "2025-12-09",
+          "accession": "0001140361-25-044946",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125044946/ef20060786_8k.htm"
+        },
+        {
+          "supports": "terms and transfer",
+          "quote": "each CVR represents a non-transferable contractual contingent right to receive $6.00, without interest and subject to applicable tax withholding (which we refer to as the \"Approval Milestone Payment\") upon receipt by Parent or one of its affiliates or assignees, prior to June 30, 2031",
+          "form": "DEFM14A",
+          "filed": "2025-11-07",
+          "accession": "0001140361-25-041102",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125041102/ny20057319x2_defm14a.htm"
+        },
+        {
+          "supports": "indication",
+          "quote": "for the treatment of patients with compensated cirrhosis (consistent with stage F4c fibrosis) due to metabolic dysfunction-associated steatohepatitis",
+          "form": "DEFM14A",
+          "filed": "2025-11-07",
+          "accession": "0001140361-25-041102",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125041102/ny20057319x2_defm14a.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "dated October 9, 2025, with Novo Nordisk A/S",
+          "form": "8-K",
+          "filed": "2025-12-09",
+          "accession": "0001140361-25-044946",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125044946/ef20060786_8k.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "On December 9, 2025, Merger Sub completed its Merger with and into the Company",
+          "form": "8-K",
+          "filed": "2025-12-09",
+          "accession": "0001140361-25-044946",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1744659/000114036125044946/ef20060786_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Apellis Pharmaceuticals, Inc.",
+      "acquirer": "Biogen Inc.",
+      "signingDate": "2026-03-31",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 41,
+      "cvrMaxPerShareUsd": 4,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "SYFOVRE annual net sales of $1.5 billion, $2.00; of $2.0 billion, $2.00, or $4.00 if the first test was missed and this one is met in 2031",
+      "lastDateToEarn": "31 December 2031",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "transfer and maximum",
+          "quote": "one contractual, non-transferable contingent value right per Share (each, a \"CVR\"), representing the right to receive potential payments of up to an aggregate of $4.00 in cash",
+          "form": "8-K",
+          "filed": "2026-05-14",
+          "accession": "0001193125-26-222923",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526222923/d23709d8k.htm"
+        },
+        {
+          "supports": "cash",
+          "quote": "$41.00 per Share, net to the seller in cash, without interest and subject",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001193125-26-153887",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526153887/d143771dsc14d9.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "Biogen (directly or through its successors and assigns) is obligated to use certain specified Commercially Diligent Efforts (as defined in the CVR agreement) to achieve each milestone",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001193125-26-153887",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526153887/d143771dsc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "$2.00 per CVR, upon the achievement of Annual Net Sales, as defined in the CVR agreement, of at least $1,500,000,000 attributable to SYFOVRE (pegcetacoplan) and related products in the aggregate during the 2027, 2028, 2029 or 2030 calendar years (the \"net sales milestone 1\"); and  $2.00 per CVR, upon the achievement of Annual Net Sales, as defined in the CVR agreement, of at least $2,000,000,000 attributable to SYFOVRE (pegcetacoplan) and related products in the aggregate during the 2027, 2028, 2029, 2030 or 2031 calendar years (the \"net sales milestone 2\"), provided that if the net sales milestone 1 is not met prior to December 31, 2030 but the net sales milestone 2 is achieved during the 2031 calendar year, then the net sales milestone 2 will be worth $4.00 per CVR",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001193125-26-153887",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526153887/d143771dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Completion of Acquisition or Disposition of Assets",
+          "form": "8-K",
+          "filed": "2026-05-14",
+          "accession": "0001193125-26-222923",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492422/000119312526222923/d23709d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Applied Therapeutics, Inc.",
+      "acquirer": "Cycle Group Holdings Limited",
+      "signingDate": "2025-12-11",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 0.088,
+      "cvrMaxPerShareUsd": 0.4,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "FDA approval of govorestat for a galactosemia indication, $0.10; for CMT-SORD, an inherited nerve disease, $0.10; net sales of $200 million over four quarters, $0.20; plus a share of closing cash between $500,000 and $1.5 million",
+      "lastDateToEarn": "Eighth anniversary of closing for the approvals; no date is given for the sales payment",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "$0.088 per Share, net to the seller in cash, without interest (the \"Closing Amount\") plus (ii) one non-tradeable contingent value right per Share (each, a \"CVR\"), which represents the contractual right to receive up to four contingent cash payments up to an aggregate of (x) $0.40 per CVR",
+          "form": "8-K",
+          "filed": "2026-02-03",
+          "accession": "0001193125-26-034559",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697532/000119312526034559/d93556d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "the First Milestone Payment is an amount equal to $0.10 per CVR in cash, without interest, payable if the United States Food and Drug Administration, or any successor thereto (\" FDA \"), approves of a New Drug Application (as more fully described in Section 505(b) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. § 355(b)) and 21 CFR § 314.50) (\" NDA \") for any CVR Product for any galactosemia indication",
+          "form": "SC 14D9",
+          "filed": "2025-12-29",
+          "accession": "0001193125-25-335440",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697532/000119312525335440/d84762dsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "the eighth (8th) anniversary of the Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-12-29",
+          "accession": "0001193125-25-335440",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697532/000119312525335440/d84762dsc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "the Third Milestone Payment is an amount equal to $0.20 per CVR in cash, without interest, payable if Net Sales (as defined in the CVR Agreement) of any CVR Product equals or exceeds $200,000,000 in any four (4) fiscal quarter period",
+          "form": "SC 14D9",
+          "filed": "2025-12-29",
+          "accession": "0001193125-25-335440",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697532/000119312525335440/d84762dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "On February 3, 2026, the Merger was completed",
+          "form": "8-K",
+          "filed": "2026-02-03",
+          "accession": "0001193125-26-034559",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697532/000119312526034559/d93556d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Arcellx, Inc.",
+      "acquirer": "Gilead Sciences, Inc.",
+      "signingDate": "2026-02-22",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 115,
+      "cvrMaxPerShareUsd": 5,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Cumulative worldwide sales of anito-cel above $6.0 billion, $5.00",
+      "lastDateToEarn": "31 December 2029",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$115.00 per Share",
+          "form": "SC 14D9",
+          "filed": "2026-03-06",
+          "accession": "0001104659-26-024793",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1786205/000110465926024793/tm267961-2_sc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "the right to receive one contingent payment of $5.00 per CVR in cash, without interest, and subject to any withholding tax, payable on March 31, 2030, subject to cumulative worldwide Sales (as defined in the CVR Agreement (as defined below)) of the Company's anitocabtagene autoleucel (anito-cel) product exceeding $6.0 billion on or prior to December 31, 2029",
+          "form": "8-K",
+          "filed": "2026-04-28",
+          "accession": "0001104659-26-050318",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1786205/000110465926050318/tm2612746d7_8k.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "not transferable except under certain limited circumstances",
+          "form": "SC 14D9",
+          "filed": "2026-03-06",
+          "accession": "0001104659-26-024793",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1786205/000110465926024793/tm267961-2_sc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "on April 28, 2026, Purchaser merged with and into the Company",
+          "form": "8-K",
+          "filed": "2026-04-28",
+          "accession": "0001104659-26-050318",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1786205/000110465926050318/tm2612746d7_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "AtaiBeckley Inc.",
+      "acquirer": "Eli Lilly and Company",
+      "signingDate": "2026-07-15",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 6.75,
+      "cvrMaxPerShareUsd": 2.5,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Start of a phase 3 trial of VLS-01, $1.00; US approval and DEA rescheduling of BPL-003, $0.50; US approval and DEA rescheduling of VLS-01, $1.00",
+      "lastDateToEarn": "Seventh anniversary of closing",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "(i) $6.75 (the \" Closing Amount \") per share in cash, without interest, plus (ii) one contingent value right per share (each, a \" CVR \" and collectively, the \" CVRs \"), representing the right to receive up to an aggregate of $2.50 in cash per CVR",
+          "form": "8-K",
+          "filed": "2026-09-11",
+          "accession": "0001140361-26-036283",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126036283/ef20081247_8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "up to $1.00 per share upon initiation of a Phase 3 clinical trial of VLS-01 prior to the 4 th anniversary of the Closing Date, (ii) up to $0.50 per share upon U.S. regulatory approval and DEA rescheduling of BPL-003 prior to the 5 th anniversary of the Closing Date and (iii) up to $1.00 per share upon U.S. regulatory approval and DEA rescheduling of VLS-01 prior to the 7 th anniversary of the Closing Date. The CVRs are not transferable (except in limited circumstances)",
+          "form": "8-K",
+          "filed": "2026-09-11",
+          "accession": "0001140361-26-036283",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126036283/ef20081247_8k.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Merger Sub merged with and into the Company (the \" Merger \"), with the Company surviving",
+          "form": "8-K",
+          "filed": "2026-09-11",
+          "accession": "0001140361-26-036283",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126036283/ef20081247_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "CARGO Therapeutics, Inc.",
+      "acquirer": "Concentra Biosciences, LLC",
+      "signingDate": "2025-07-07",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 4.379,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "80% of net proceeds from selling or licensing the legacy cell therapies; all closing net cash above $217.5 million",
+      "lastDateToEarn": "Second anniversary of closing for asset deals",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "(i) $4.379 in cash per Share (the \"Cash Amount\"); plus (ii) one non-transferable contingent value right per Share",
+          "form": "8-K",
+          "filed": "2025-08-19",
+          "accession": "0001193125-25-183141",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525183141/d58314d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "80% of the Net Proceeds (as defined in the CVR Agreement), if any, from the sale, transfer, license or other disposition by Parent or any of its affiliates, including CARGO after the Merger",
+          "form": "SC 14D9",
+          "filed": "2025-07-23",
+          "accession": "0001193125-25-163464",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525163464/d78481dsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "ending on the second anniversary following the Merger Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-07-23",
+          "accession": "0001193125-25-163464",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525163464/d78481dsc14d9.htm"
+        },
+        {
+          "supports": "net cash",
+          "quote": "100% of the amount by which the Closing Net Cash, as finally determined pursuant to the Merger Agreement, exceeds $217,500,000",
+          "form": "SC 14D9",
+          "filed": "2025-07-23",
+          "accession": "0001193125-25-163464",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525163464/d78481dsc14d9.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "use commercially reasonable efforts to spend up to $250,000 to, among other things, during the Disposition CVR Period (i) enter into one or more Disposition Agreements",
+          "form": "SC 14D9",
+          "filed": "2025-07-23",
+          "accession": "0001193125-25-163464",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525163464/d78481dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "The Merger was completed",
+          "form": "8-K",
+          "filed": "2025-08-19",
+          "accession": "0001193125-25-183141",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966494/000119312525183141/d58314d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "DURECT Corporation",
+      "acquirer": "Bausch Health Americas, Inc.",
+      "signingDate": "2025-07-28",
+      "structure": "shared milestone pool",
+      "cashPerShareUsd": 1.75,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": 350000000,
+      "paysOn": "Worldwide net sales of larsucosterol of $500 million in a calendar year, $100 million shared; of $1 billion, $250 million shared",
+      "lastDateToEarn": "Tenth anniversary of the first US commercial sale, or 31 December 2045 if that comes first",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$1.75 per Share, net to the seller of such Share in cash, without interest",
+          "form": "SC 14D9",
+          "filed": "2025-08-12",
+          "accession": "0001193125-25-178502",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525178502/d37019dsc14d9.htm"
+        },
+        {
+          "supports": "maximum, transfer and last date",
+          "quote": "one non-tradeable contingent value right per Company Share (each, a \" CVR \"), representing the contractual right to receive the pro rata portion of two potential additional net sales milestone payments of up to $350 million in the aggregate ( minus any amount assigned to option holders under the Retention Plan (as defined below), if such net sales milestones are achieved before the earlier of the 10 year anniversary of the first commercial sale in the United States and December 31, 2045",
+          "form": "8-K",
+          "filed": "2025-09-11",
+          "accession": "0001193125-25-200904",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525200904/d55215d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "$100,000,000 in the aggregate, minus any amount actually paid to holders of Company Options under the Retention Plan in respect of the applicable Milestone, payable upon the achievement of aggregate worldwide annual net sales of the Product of at least $500,000,000 in any one calendar year",
+          "form": "SC 14D9",
+          "filed": "2025-08-12",
+          "accession": "0001193125-25-178502",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525178502/d37019dsc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "$250,000,000 in the aggregate, minus any amount actually paid to holders of Company Options under the Retention Plan in respect of the applicable Milestone, payable upon the achievement of aggregate worldwide annual net sales of the Product of at least $1,000,000,000 in any one calendar year",
+          "form": "SC 14D9",
+          "filed": "2025-08-12",
+          "accession": "0001193125-25-178502",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525178502/d37019dsc14d9.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "Parent will have sole discretion and decision making authority over whether to continue to invest, how much to invest in the Product",
+          "form": "SC 14D9",
+          "filed": "2025-08-12",
+          "accession": "0001193125-25-178502",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525178502/d37019dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Merger Sub was merged with and into the Company, the separate existence of Merger Sub ceased",
+          "form": "8-K",
+          "filed": "2025-09-11",
+          "accession": "0001193125-25-200904",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1082038/000119312525200904/d55215d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Esperion Therapeutics, Inc.",
+      "acquirer": "Essence Parent Inc. (affiliate of ArchiMed)",
+      "signingDate": "2026-05-01",
+      "structure": "shared milestone pool",
+      "cashPerShareUsd": 3.16,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": 100000000,
+      "paysOn": "US net sales of bempedoic acid products above $300 million in 2027, up to $40 million shared; of bumetanide products of $160 million in a calendar year, $60 million shared",
+      "lastDateToEarn": "31 December 2030",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "an amount in cash equal to $3.16 per share, without interest (the \"Per Share Cash Consideration\"), plus (B) one CVR per share, representing the right to participate in contingent payments in cash, without interest, upon the achievement of certain milestones as set forth in the CVR Agreement (the Per Share Cash Consideration together with the CVR, the \"Merger Consideration\"). Each CVR will entitle the holder to its pro rata share, in cash, of contingent payments of up to an additional $100 million in the aggregate",
+          "form": "8-K",
+          "filed": "2026-07-13",
+          "accession": "0001104659-26-082926",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926082926/tm2620034d3_8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "an aggregate contingent cash payment of up to $40,000,000, if annual net sales (as defined in the CVR agreement) of certain products containing bempedoic acid (including NEXLETOL and NEXLIZET) in the United States during the period from January 1, 2027 through December 31, 2027 exceed $300,000,000",
+          "form": "DEFM14A",
+          "filed": "2026-06-08",
+          "accession": "0001104659-26-071107",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926071107/tm2615754-2_defm14a.htm"
+        },
+        {
+          "supports": "terms and last date",
+          "quote": "an aggregate contingent cash payment of $60,000,000, if annual net sales (as defined in the CVR agreement) of certain products containing bumetanide (including ENBUMYST) in the United States equal or exceed $160,000,000 in any single calendar year during the period commencing on the effective time and ending on December 31, 2030",
+          "form": "DEFM14A",
+          "filed": "2026-06-08",
+          "accession": "0001104659-26-071107",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926071107/tm2615754-2_defm14a.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "is not transferable, except in the limited circumstances specified in the CVR Agreement",
+          "form": "8-K",
+          "filed": "2026-07-13",
+          "accession": "0001104659-26-082926",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926082926/tm2620034d3_8k.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "and an affiliate of ArchiMed SAS",
+          "form": "DEFM14A",
+          "filed": "2026-06-08",
+          "accession": "0001104659-26-071107",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926071107/tm2615754-2_defm14a.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "the Merger was consummated",
+          "form": "8-K",
+          "filed": "2026-07-13",
+          "accession": "0001104659-26-082926",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434868/000110465926082926/tm2620034d3_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Generation Bio Co.",
+      "acquirer": "XOMA Royalty Corporation",
+      "signingDate": "2025-12-15",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 4.2913,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Net cash above $28.97 million; money recovered on a lease; 70% falling to 30% of net proceeds from selling legacy assets within five years; 90% falling to 50% of Moderna collaboration proceeds",
+      "lastDateToEarn": "Tenth anniversary of closing",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$4.2913 per Share to the stockholders in cash, without interest and less",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "one non-tradeable contingent value right per Company Share",
+          "form": "8-K",
+          "filed": "2026-02-09",
+          "accession": "0001104659-26-012121",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926012121/gbio-20260206x8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "starting at 70% of net proceeds for transactions in years 1-2 following the Merger Closing, 60% in years 3-4 following the Merger Closing, 50% in years 5-6 following the Merger Closing, and 30% in years 7-10 following the Merger Closing",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "starting at 90% in years 1-3 following the Merger Closing, 80% in years 4-5 following the Merger Closing, 70% in years 6-7 following the Merger Closing, and 50% in years 8-10 following the Merger Closing",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "net cash",
+          "quote": "exceeds $28.97 million (the \" Signing Net Cash \"), CVR Holders will receive their pro rata share of such excess",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "following the tenth anniversary of the Merger Closing (the",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "deadline for asset deals",
+          "quote": "sells, licenses, or otherwise monetizes certain legacy intellectual property assets within five (5) years after the Merger Closing",
+          "form": "SC 14D9",
+          "filed": "2026-01-09",
+          "accession": "0001104659-26-002517",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926002517/gbio-20260109xsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Merger Sub was merged with and into the Company, the separate existence of Merger Sub ceased",
+          "form": "8-K",
+          "filed": "2026-02-09",
+          "accession": "0001104659-26-012121",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1733294/000110465926012121/gbio-20260206x8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "HilleVax, Inc.",
+      "acquirer": "XOMA Royalty Corporation",
+      "signingDate": "2025-08-04",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 1.95,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "90% of net proceeds from selling, licensing or financing the norovirus vaccine programs; lease savings; closing net cash above the level at signing",
+      "lastDateToEarn": "Second anniversary of closing for asset deals",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "(i) $1.95 in cash per Share, payable without interest (the \"Cash Amount\"), plus (ii) one non-transferable contractual contingent value right",
+          "form": "8-K",
+          "filed": "2025-09-17",
+          "accession": "0001193125-25-205570",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888012/000119312525205570/d91297d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "90% of the net proceeds with respect to any financing arrangement for, or the sale, transfer, license or other disposition by Parent or any of its affiliates, including the Company (after the Merger), of all or any part of any and all remaining norovirus vaccine programs of the Company (such programs, \"Legacy Assets\" and such transaction, a \"Legacy Assets Transaction\") if such Legacy Assets Transaction occurs within two years following the closing of the Merger",
+          "form": "SC 14D9",
+          "filed": "2025-08-18",
+          "accession": "0001193125-25-182307",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888012/000119312525182307/d82697dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Merger Sub was merged with and into the Company, the separate existence of Merger Sub ceased",
+          "form": "8-K",
+          "filed": "2025-09-17",
+          "accession": "0001193125-25-205570",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1888012/000119312525205570/d91297d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Hologic, Inc.",
+      "acquirer": "Hopper Parent Inc.",
+      "signingDate": "2025-10-21",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 76,
+      "cvrMaxPerShareUsd": 3,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Breast Health revenue in fiscal 2026 above $1.557 billion, $0.50 to $1.50; in fiscal 2027 above $1.651 billion, $0.50 to $1.50",
+      "lastDateToEarn": "25 September 2027",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "(x) $76.00 per share in cash, without interest (the \"cash consideration\") and (y) one contingent value right (each, a \"CVR\"), which represents the right to receive up to $3.00 in cash",
+          "form": "DEFM14A",
+          "filed": "2025-12-23",
+          "accession": "0001140361-25-046571",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "an amount between $0.50 and $1.50, determined by linear interpolation, based on the amount by which the revenue (as defined for the purposes of the CVR agreement below) of the Breast Health business (as defined below) in respect of the period commencing on September 28, 2025 and ending on September 26, 2026 (such period, the \"2026 milestone period\") exceeds $1,556,844,377 (the \"2026 milestone\") but is less than $1,571,844,377",
+          "form": "DEFM14A",
+          "filed": "2025-12-23",
+          "accession": "0001140361-25-046571",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+        },
+        {
+          "supports": "terms and last date",
+          "quote": "based on the amount by which the revenue of the Breast Health business in respect of the period commencing on September 27, 2026 and ending on September 25, 2027 (such period, the \"2027 milestone period\", and together with the 2026 milestone period, the \"milestone periods\") exceeds $1,651,256,283 (the \"2027 milestone\")",
+          "form": "DEFM14A",
+          "filed": "2025-12-23",
+          "accession": "0001140361-25-046571",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "The CVRs may not be sold, assigned, transferred, pledged, encumbered or in any other manner transferred or disposed of, in whole or in part, other than under the following specified circumstances",
+          "form": "DEFM14A",
+          "filed": "2025-12-23",
+          "accession": "0001140361-25-046571",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "will cause their respective subsidiaries to use commercially diligent efforts to achieve each milestone",
+          "form": "DEFM14A",
+          "filed": "2025-12-23",
+          "accession": "0001140361-25-046571",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000114036125046571/ny20058411x2_defm14a.htm"
+        },
+        {
+          "supports": "issued at closing",
+          "quote": "$76.00 per Share in cash, without interest and (ii) one (1) CVR",
+          "form": "8-K",
+          "filed": "2026-04-07",
+          "accession": "0001193125-26-144632",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000119312526144632/d135035d8k.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "Parent and Merger Sub are affiliates of investment funds managed by Blackstone Inc.",
+          "form": "8-K",
+          "filed": "2026-04-07",
+          "accession": "0001193125-26-144632",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000119312526144632/d135035d8k.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "is being filed in connection with the completion of the previously announced Merger",
+          "form": "8-K",
+          "filed": "2026-04-07",
+          "accession": "0001193125-26-144632",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/859737/000119312526144632/d135035d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "IGM Biosciences, Inc.",
+      "acquirer": "Concentra Biosciences, LLC",
+      "signingDate": "2025-07-01",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 1.247,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "80% of net proceeds from selling or licensing the antibody programs; all closing net cash above $82 million",
+      "lastDateToEarn": "First anniversary of closing for asset deals",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "(i) $1.247 in cash per Share (the \"Cash Amount\"); plus (ii) one non-transferable contractual contingent value right per Share",
+          "form": "8-K",
+          "filed": "2025-08-14",
+          "accession": "0001193125-25-180763",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1496323/000119312525180763/d82965d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "80% of the Net Proceeds (as defined in the CVR Agreement), if any, from the sale, transfer, license or other disposition or grant of rights (each, a \"Disposition\")",
+          "form": "SC 14D9",
+          "filed": "2025-07-16",
+          "accession": "0001193125-25-159860",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1496323/000119312525159860/d29794dsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "ending on the first (1st) anniversary following the Merger Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-07-16",
+          "accession": "0001193125-25-159860",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1496323/000119312525159860/d29794dsc14d9.htm"
+        },
+        {
+          "supports": "net cash",
+          "quote": "100% of the amount by which the Closing Net Cash as finally determined pursuant to Section 2.01(c) of the Merger Agreement exceeds $82,000,000",
+          "form": "SC 14D9",
+          "filed": "2025-07-16",
+          "accession": "0001193125-25-159860",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1496323/000119312525159860/d29794dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "The Merger was completed",
+          "form": "8-K",
+          "filed": "2025-08-14",
+          "accession": "0001193125-25-180763",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1496323/000119312525180763/d82965d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "iTeos Therapeutics, Inc.",
+      "acquirer": "Concentra Biosciences, LLC",
+      "signingDate": "2025-07-18",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 10.047,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "80% of net proceeds from selling or licensing the pipeline; all closing net cash above $475.0 million",
+      "lastDateToEarn": "Six months after closing for asset deals; their proceeds count for eight more years",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "(i) $10.047 in cash per Share (the \"Cash Amount\"); plus (ii) one non-transferable contractual contingent value right per Share",
+          "form": "8-K",
+          "filed": "2025-08-29",
+          "accession": "0001193125-25-192031",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525192031/d938711d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "80% of the Net Proceeds (as defined in the CVR Agreement), if any, from the sale, transfer, license or other disposition (each, a \"Disposition\")",
+          "form": "SC 14D9",
+          "filed": "2025-08-01",
+          "accession": "0001193125-25-170952",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525170952/d854787dsc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "ending on the six (6) month anniversary following the Merger Closing Date",
+          "form": "SC 14D9",
+          "filed": "2025-08-01",
+          "accession": "0001193125-25-170952",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525170952/d854787dsc14d9.htm"
+        },
+        {
+          "supports": "net cash",
+          "quote": "100% of the amount by which the Closing Net Cash, as finally determined pursuant to the Merger Agreement, exceeds $475.0 million",
+          "form": "SC 14D9",
+          "filed": "2025-08-01",
+          "accession": "0001193125-25-170952",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525170952/d854787dsc14d9.htm"
+        },
+        {
+          "supports": "last date for proceeds",
+          "quote": "provided the proceeds from such Disposition are paid to or received by Parent or any of its affiliates prior to the eight (8) year anniversary following the end of the Disposition Period",
+          "form": "SC 14D9",
+          "filed": "2025-08-01",
+          "accession": "0001193125-25-170952",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525170952/d854787dsc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "The Merger was completed",
+          "form": "8-K",
+          "filed": "2025-08-29",
+          "accession": "0001193125-25-192031",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1808865/000119312525192031/d938711d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Kezar Life Sciences, Inc.",
+      "acquirer": "Aurinia Pharmaceuticals Inc.",
+      "signingDate": "2026-03-30",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 6.955,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Net cash above $50 million; 90% of net proceeds from the Everest Medicines collaboration; 100% of net proceeds from an asset sale to Enodia Therapeutics; then either five development and sales milestones plus a 3% royalty on the legacy drug, or 90% of net proceeds from selling it",
+      "lastDateToEarn": "Tenth anniversary of closing",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$6.955 per Share, payable in cash, without interest (such amount, or any",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "terms and transfer",
+          "quote": "Each CVR represents a non-tradable contractual contingent right to receive certain contingent cash payments",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "net cash",
+          "quote": "exceeds $50 million, holders of CVRs will be entitled to receive their pro rata share of such excess Closing Net Cash",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "royalty",
+          "quote": "royalty payments in the amount of 3% of aggregate Legacy Asset Net Sales",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "during the 10-year period following the closing of the Merger, CVR holders will be entitled to receive, without duplication, a pro rata share of cash payments",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "Aurinia Pharmaceuticals Inc., a company amalgamated under the laws of the Province of Alberta",
+          "form": "8-K",
+          "filed": "2026-05-11",
+          "accession": "0001140361-26-020407",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126020407/ef20072746_8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "If Parent receives proceeds in respect of the existing Collaboration and License Agreement, dated September 20, 2023, by and between the Company and Everest Medicines II (HK) Limited, as amended (the “Everest Collaboration”), holders of CVRs will be entitled to receive their pro rata share of 90% of Net Proceeds",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "by and between the Company and Enodia Therapeutics SAS (the “Enodia Asset Purchase Agreement”), holders of CVRs will be entitled to receive their pro rata share of 100% of Net Proceeds",
+          "form": "SC 14D9",
+          "filed": "2026-04-14",
+          "accession": "0001140361-26-014485",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126014485/ny20070329x1_sc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "The Merger was completed",
+          "form": "8-K",
+          "filed": "2026-05-11",
+          "accession": "0001140361-26-020407",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645666/000114036126020407/ef20072746_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Lantheus Holdings, Inc.",
+      "acquirer": "Curium US Holdings LLC",
+      "signingDate": "2026-08-03",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 102.5,
+      "cvrMaxPerShareUsd": 12,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Eight sales tests: prostate cancer products in 2030 (five steps from $950 million to $1.75 billion), neurology products in 2028 to 2030 (two steps), DEFINITY in 2030 (one step)",
+      "lastDateToEarn": "31 December 2030",
+      "transferable": false,
+      "status": "pending",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "(x) $102.50 per share in cash, without interest (the \"per share cash consideration\") and (y) one contractual contingent value right (each, a \"CVR\"), which represents the right to receive up to $12.00 in cash",
+          "form": "DEFM14A",
+          "filed": "2026-09-08",
+          "accession": "0001193125-26-384284",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "$1.00 in cash per CVR, without interest, if aggregate adjusted sales of all prostate cancer products are at least $950,000,000 in the calendar year ending December 31, 2030",
+          "form": "DEFM14A",
+          "filed": "2026-09-08",
+          "accession": "0001193125-26-384284",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "The CVRs may not be sold, assigned, transferred, pledged, encumbered or in any other manner transferred or disposed of, in whole or in part, other than under the following specified circumstances",
+          "form": "DEFM14A",
+          "filed": "2026-09-08",
+          "accession": "0001193125-26-384284",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "On October 21, 2026, the Company and Parent each received a request for additional information and documentary materials (each, a \"Second Request\") from the Federal Trade Commission (\"FTC\")",
+          "form": "8-K",
+          "filed": "2026-10-22",
+          "accession": "0001193125-26-428324",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526428324/d19181d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Lifecore Biomedical, Inc.",
+      "acquirer": "Lifecore Inc. (affiliate of Webster Equity Partners)",
+      "signingDate": "2026-09-27",
+      "structure": "shared milestone pool",
+      "cashPerShareUsd": 6.28,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": 160000000,
+      "paysOn": "Revenue tests for 2028 (up to $30 million shared) and 2029 (up to $45 million shared); EBITDA of $120 million in 2030 ($85 million shared)",
+      "lastDateToEarn": "31 December 2030",
+      "transferable": false,
+      "status": "pending",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$6.28 per share in cash, without interest plus one (1) contingent value right per share",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "maximum",
+          "quote": "The maximum aggregate amount payable to all holders under the CVR agreement, prior to giving effect to any litigation adjustment, is $160,000,000",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "means an amount equal to $85,000,000 if, during 2030, consolidated EBITDA is at least $120,000,000",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "The CVRs may not be sold, assigned, transferred, pledged, encumbered or in any other manner transferred or disposed of, in whole or in part, other than under the following specified circumstances",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "Parent and Merger Sub are affiliates of Webster Equity Partners",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "why a CVR",
+          "quote": "structure as a means to bridge the valuation gap with Webster/MedEquity",
+          "form": "DEFM14A",
+          "filed": "2026-11-13",
+          "accession": "0001140361-26-043742",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/ny20082863x2_defm14a.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "the special meeting of the Company's stockholders scheduled to be held on December 23, 2026",
+          "form": "8-K",
+          "filed": "2026-12-16",
+          "accession": "0001140361-26-048243",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/ef20087781_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Lisata Therapeutics, Inc.",
+      "acquirer": "Kuva Labs Inc.",
+      "signingDate": "2026-03-06",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 4,
+      "cvrMaxPerShareUsd": 3,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "A phase 2a trial finishing enrollment, reaching 90% or being ended, $1.25; a marketing application filed or accepted for certepetide, $1.75",
+      "lastDateToEarn": "Seventh anniversary of closing",
+      "transferable": false,
+      "status": "terminated",
+      "passages": [
+        {
+          "supports": "terms and transfer",
+          "quote": "one (1) non-tradeable contingent value right (each, a \" CVR \"), which represents the contractual right to receive one (1) contingent cash payment equal to $1.25 per CVR upon the achievement of the First Milestone (as defined below) and one (1) contingent cash payment equal to $1.75 per CVR upon the achievement of the Second Milestone",
+          "form": "SC 14D9",
+          "filed": "2026-06-10",
+          "accession": "0001140361-26-024737",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126024737/ny20069664x1_sc14d9.htm"
+        },
+        {
+          "supports": "cash",
+          "quote": "a price per Common Share of $4.00 in cash",
+          "form": "SC 14D9",
+          "filed": "2026-06-10",
+          "accession": "0001140361-26-024737",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126024737/ny20069664x1_sc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "Each Milestone Payment will only be due once, if at all, subject to the achievement of the applicable Milestone prior to the termination of the CVR Agreement",
+          "form": "SC 14D9",
+          "filed": "2026-06-10",
+          "accession": "0001140361-26-024737",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126024737/ny20069664x1_sc14d9.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "(ii) the delivery of a joint notice of termination of the parties or (iii) the seventh (7th) anniversary of the Closing Date",
+          "form": "SC 14D9",
+          "filed": "2026-06-10",
+          "accession": "0001140361-26-024737",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126024737/ny20069664x1_sc14d9.htm"
+        },
+        {
+          "supports": "offer terminated",
+          "quote": "On July 23, 2026, the Purchaser terminated the Offer. The Offer was terminated because of the failure of the Purchaser to satisfy certain conditions of the Offer, specifically, the inability of the Purchaser to obtain the financing",
+          "form": "SC TO-T/A",
+          "filed": "2026-07-28",
+          "accession": "0001140361-26-029893",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126029893/ny20077391x3_sctota.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "On July 23, 2026, the Purchaser terminated the Offer",
+          "form": "SC TO-T/A",
+          "filed": "2026-07-28",
+          "accession": "0001140361-26-029893",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320017/000114036126029893/ny20077391x3_sctota.htm"
+        }
+      ]
+    },
+    {
+      "target": "Mersana Therapeutics, Inc.",
+      "acquirer": "Day One Biopharmaceuticals, Inc.",
+      "signingDate": "2025-11-12",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 25,
+      "cvrMaxPerShareUsd": 30.25,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Eight payments for the cancer drug Emi-Le, from $1.00 for breakthrough therapy designation to $9.00 for FDA approval and $6.00 for $300 million of annual net sales; $1.25 if a partner pays an $8.0 million development milestone",
+      "lastDateToEarn": "31 December 2037",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash",
+          "quote": "$25.00 per Share, net to the stockholder in cash, without interest and",
+          "form": "SC 14D9",
+          "filed": "2025-12-05",
+          "accession": "0001104659-25-118903",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465925118903/tm2532730d1_sc14d9.htm"
+        },
+        {
+          "supports": "maximum and transfer",
+          "quote": "one non-tradeable contingent value right per Share (each, a \"CVR\" and collectively, the \"CVRs\"), which represents the right to receive certain contingent milestone payments of up to an aggregate of $30.25 per share in cash",
+          "form": "8-K",
+          "filed": "2026-01-06",
+          "accession": "0001104659-26-001125",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465926001125/tm261736d24_8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "$9.00 per CVR, without interest and less any applicable tax withholding, payable upon the occurrence of Regulatory Approval (as defined below in Item 3) by the FDA for Emi-Le indicated for use in ACC-1 on or before December 31, 2030",
+          "form": "SC 14D9",
+          "filed": "2025-12-05",
+          "accession": "0001104659-25-118903",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465925118903/tm2532730d1_sc14d9.htm"
+        },
+        {
+          "supports": "terms and last date",
+          "quote": "$6.00 per CVR, without interest and less any applicable tax withholding, payable upon the achievement of the first time that cumulative Net Sales of Emi-Le in any calendar year ending on or before December 31, 2037 is equal to or exceeds $300.0 million",
+          "form": "SC 14D9",
+          "filed": "2025-12-05",
+          "accession": "0001104659-25-118903",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465925118903/tm2532730d1_sc14d9.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "of the $8.0 million milestone payment payable upon achievement of a specified development milestone",
+          "form": "SC 14D9",
+          "filed": "2025-12-05",
+          "accession": "0001104659-25-118903",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465925118903/tm2532730d1_sc14d9.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "on January 6, 2026, Purchaser was merged with and into the Company",
+          "form": "8-K",
+          "filed": "2026-01-06",
+          "accession": "0001104659-26-001125",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1442836/000110465926001125/tm261736d24_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Metsera, Inc.",
+      "acquirer": "Pfizer Inc.",
+      "signingDate": "2025-09-21",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 65.6,
+      "cvrMaxPerShareUsd": 20.65,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Start of a phase 3 trial of a monthly drug combination, $4.60; FDA approval of the monthly single drug, $6.40; FDA approval of the combination, $9.65",
+      "lastDateToEarn": "31 December 2031",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash after amendment",
+          "quote": "from $47.50 to $65.60 in cash per share",
+          "form": "8-K",
+          "filed": "2025-11-10",
+          "accession": "0001193125-25-273292",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525273292/d50740d8k.htm"
+        },
+        {
+          "supports": "maximum after amendment and transfer",
+          "quote": "decrease the maximum amount payable under the non-transferable contingent value right (\"CVR\") from up to $22.50 to up to $20.65 per share",
+          "form": "8-K",
+          "filed": "2025-11-10",
+          "accession": "0001193125-25-273292",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525273292/d50740d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "From $10.50 to $9.65 per CVR in cash, without interest and less any applicable withholding taxes, payable upon the occurrence of the receipt from the FDA by Parent or any of its subsidiaries of approval of the Combination Product by the FDA for chronic weight management, on or prior to December 31, 2031",
+          "form": "8-K",
+          "filed": "2025-11-10",
+          "accession": "0001193125-25-273292",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525273292/d50740d8k.htm"
+        },
+        {
+          "supports": "efforts",
+          "quote": "require Parent, with respect to each Milestone (as defined in the CVR Agreement), to use Commercially Reasonable Efforts (as defined in the CVR Agreement) to achieve such Milestone",
+          "form": "8-K",
+          "filed": "2025-11-10",
+          "accession": "0001193125-25-273292",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525273292/d50740d8k.htm"
+        },
+        {
+          "supports": "issued at closing",
+          "quote": "(A) $65.60 (the \"Closing Amount\") in cash, without interest and subject to any required withholding of taxes, plus (B) one contractual contingent value right",
+          "form": "8-K",
+          "filed": "2025-11-13",
+          "accession": "0001193125-25-280387",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525280387/d161976d8k.htm"
+        },
+        {
+          "supports": "buyer",
+          "quote": "On November 13, 2025, Pfizer Inc., a Delaware corporation",
+          "form": "8-K",
+          "filed": "2025-11-13",
+          "accession": "0001193125-25-280387",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525280387/d161976d8k.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "completed its previously announced acquisition of Metsera, Inc.",
+          "form": "8-K",
+          "filed": "2025-11-13",
+          "accession": "0001193125-25-280387",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2040807/000119312525280387/d161976d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Monogram Technologies Inc.",
+      "acquirer": "Zimmer Biomet Holdings, Inc.",
+      "signingDate": "2025-07-11",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 4.04,
+      "cvrMaxPerShareUsd": 12.37,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "A robot demonstration, $1.04; an FDA clearance, $1.08; revenue of $156 million in 2028, up to $3.41, $381 million in 2029, up to $3.41, and $609 million in 2030, up to $3.43",
+      "lastDateToEarn": "31 December 2030",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "cash and amounts",
+          "quote": "$1.04 per CVR for the First Milestone, $1.08 per CVR for the Second Milestone, up to $3.41 per CVR for the Third Milestone, up to $3.41 per CVR for the Fourth Milestone and up to $3.43 per CVR for the Fifth Milestone",
+          "form": "DEFM14A",
+          "filed": "2025-08-28",
+          "accession": "0001104659-25-084674",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925084674/tm2521046-2_defm14a.htm"
+        },
+        {
+          "supports": "maximum",
+          "quote": "$4.04 per share in cash at closing and up to $12.37 per share in a series of non-tradeable CVRs",
+          "form": "DEFM14A",
+          "filed": "2025-08-28",
+          "accession": "0001104659-25-084674",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925084674/tm2521046-2_defm14a.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "The achievement of Gross Revenue between January 1, 2030 and December 31, 2030 that is at least equal to $609,000,000",
+          "form": "DEFM14A",
+          "filed": "2025-08-28",
+          "accession": "0001104659-25-084674",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925084674/tm2521046-2_defm14a.htm"
+        },
+        {
+          "supports": "issued at closing",
+          "quote": "$4.04 per share (the \" Cash Amount \") without interest and subject to applicable withholding taxes, plus (ii) one contractual contingent value right",
+          "form": "8-K",
+          "filed": "2025-10-07",
+          "accession": "0001104659-25-097530",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925097530/tm2527971d1_8k.htm"
+        },
+        {
+          "supports": "transfer",
+          "quote": "The CVRs are not transferable except under certain limited circumstances",
+          "form": "8-K",
+          "filed": "2025-10-07",
+          "accession": "0001104659-25-097530",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925097530/tm2527971d1_8k.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "completed the previously announced merger",
+          "form": "8-K",
+          "filed": "2025-10-07",
+          "accession": "0001104659-25-097530",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925097530/tm2527971d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "scPharmaceuticals Inc.",
+      "acquirer": "MannKind Corporation",
+      "signingDate": "2025-08-24",
+      "structure": "per-share milestones",
+      "cashPerShareUsd": 5.35,
+      "cvrMaxPerShareUsd": 1,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "Regulatory approval of an injection version of FUROSCIX, $0.75 falling to $0.25 the later it comes; worldwide net sales of $110 million to $120 million in 12 months ending by 31 December 2026, $0.10 to $0.25",
+      "lastDateToEarn": "30 June 2027",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "$5.35 in cash (the \" Cash Amount \"), without interest, subject to any applicable withholding taxes and (ii) one non-tradable contingent value right (each, a \" CVR \") per Share, which represents the right to receive certain contingent payments of up to an aggregate amount of $1.00 per CVR",
+          "form": "8-K",
+          "filed": "2025-10-07",
+          "accession": "0001193125-25-232754",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604950/000119312525232754/d20686d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "with respect to Milestone 1, (i) $0.75 without interest, if Milestone 1 is achieved by September 30, 2026, (ii) $0.50 without interest, if Milestone 1 is achieved by December 31, 2026, and (iii) $0.25 without interest, if Milestone 1 is achieved by June 30, 2027",
+          "form": "SC TO-T/A, exhibit (d)(5)",
+          "filed": "2025-09-29",
+          "accession": "0001193125-25-223172",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604950/000119312525223172/d34139dex99d5.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "a payment per CVR calculated on a straight-line basis between $0.10 and $0.25, such that the payment per CVR increases proportionally as worldwide Net Sales increase from $110,000,000 to $120,000,000",
+          "form": "SC TO-T/A, exhibit (d)(5)",
+          "filed": "2025-09-29",
+          "accession": "0001193125-25-223172",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604950/000119312525223172/d34139dex99d5.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Purchaser was merged with and into the Company, the separate existence of Purchaser ceased",
+          "form": "8-K",
+          "filed": "2025-10-07",
+          "accession": "0001193125-25-232754",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604950/000119312525232754/d20686d8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "Theravance Biopharma, Inc.",
+      "acquirer": "Zymeworks Inc.",
+      "signingDate": "2026-06-28",
+      "structure": "share of proceeds",
+      "cashPerShareUsd": 17,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "80% of net proceeds from licensing or selling ampreloxetine; $50 million shared at first commercial sale in the US, UK, Spain, France, Germany or Italy; 10% of net sales",
+      "lastDateToEarn": "Tenth anniversary of closing for asset deals; royalties can run later",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price and transfer",
+          "quote": "the right to receive $17.00 in cash, without interest and less any applicable withholding taxes, plus one non-tradable contingent value right",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "a pro rata share of 80% of the net proceeds received by Parent or its affiliates (including the Surviving Company), if any, from any license, divestiture or other monetization transaction of ampreloxetine executed within the ten-year period following the Effective Time",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "a pro rata share of $50 million in cash upon the first commercial sale",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "royalty",
+          "quote": "a pro rata share of 10% of the net sales",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "holder rights",
+          "quote": "As a holder of a CVR, you will have no greater rights against Parent than those accorded to general, unsecured creditors",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "issued at closing",
+          "quote": "$17.00 in cash, without interest (the \" Per Share Cash Consideration \"), and (ii) one contingent value right",
+          "form": "8-K",
+          "filed": "2026-09-23",
+          "accession": "0001104659-26-109979",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926109979/tm2625984d1_8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "in the U.S., UK, Spain, France, Germany or Italy on or prior to the CVR License Expiration Date",
+          "form": "DEFM14A",
+          "filed": "2026-08-21",
+          "accession": "0001104659-26-099364",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926099364/tm2621435-2_defm14a.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "Merger Sub merged with and into the Company (the \" Merger \"), with the Company surviving",
+          "form": "8-K",
+          "filed": "2026-09-23",
+          "accession": "0001104659-26-109979",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583107/000110465926109979/tm2625984d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "target": "XOMA Royalty Corporation",
+      "acquirer": "Ligand Pharmaceuticals Incorporated",
+      "signingDate": "2026-04-27",
+      "structure": "litigation proceeds",
+      "cashPerShareUsd": 39,
+      "cvrMaxPerShareUsd": null,
+      "cvrMaxTotalUsd": null,
+      "paysOn": "75% of any distribution from a lawsuit against Janssen Biotech, after costs, litigation funding and taxes; a board decides whether, when and how much to distribute",
+      "lastDateToEarn": "When the lawsuit is finally resolved and its payouts are distributed",
+      "transferable": false,
+      "status": "closed",
+      "passages": [
+        {
+          "supports": "price",
+          "quote": "(i) $39.00 per Share in cash, without interest, and subject to deduction for any required withholding tax, plus (ii) an amount of contingent value rights",
+          "form": "8-K",
+          "filed": "2026-07-14",
+          "accession": "0001193125-26-302648",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526302648/d165297d8k.htm"
+        },
+        {
+          "supports": "terms",
+          "quote": "with 75% of the distribution paid to the CVR Trust and 25% paid to HoldCo",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "distribution",
+          "quote": "The XOMA Royalty LLC board of directors will determine, in its sole discretion, whether, when and in what amount XOMA Royalty LLC makes any distributions",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "transfer and value",
+          "quote": "The CVRs are highly contingent, non-transferable except in limited circumstances, will not be listed or traded, may have no value",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "last date",
+          "quote": "The CVR Agreement will terminate on the date on which the Manager certifies to the Rights Agent that: (i) final resolution of the Janssen Litigation has occurred",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "amendment",
+          "quote": "The Acting Holder(s) may consent to certain amendments to the CVR Agreement and such consent may bind all CVR holders",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "amendment",
+          "quote": "the registered holder or holders of more than 40% of the total number of CVRs then registered on the CVR Register",
+          "form": "DEFM14A",
+          "filed": "2026-06-10",
+          "accession": "0001193125-26-266069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526266069/d137792ddefm14a.htm"
+        },
+        {
+          "supports": "status",
+          "quote": "on July 14, 2026, the Company effected the Holding Company Reorganization (as defined below), and Merger Sub merged with and into HoldCo (the \" Merger \"), with HoldCo surviving the Merger as a wholly owned subsidiary of Parent (the \" Closing \")",
+          "form": "8-K",
+          "filed": "2026-07-14",
+          "accession": "0001193125-26-302648",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/791908/000119312526302648/d165297d8k.htm"
+        }
+      ]
+    }
+  ]
+}

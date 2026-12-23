@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Life Sciences IPO Evidence History source ledger",
   "dataCollected": "2026-10",
-  "firstPublished": "2026-10",
+  "firstPublished": "2026-09",
   "eventWindow": {
     "from": "2025-07-01",
     "to": "latest EDGAR index available when collected, 1 October 2026"
@@ -48,6 +48,638 @@
       "Research Alliance Corp III: blank check company (SPAC) despite a pharmaceutical SIC code"
     ]
   },
+  "signalsRead": "2026-12",
+  "dictionary": [
+    {
+      "theme": "clinical",
+      "signal": "phase-1",
+      "label": "Phase 1",
+      "pattern": "\\bPhase (?:1|I)(?![\\w/])"
+    },
+    {
+      "theme": "clinical",
+      "signal": "phase-2",
+      "label": "Phase 2",
+      "pattern": "\\bPhase (?:2|II)(?![\\w/])"
+    },
+    {
+      "theme": "clinical",
+      "signal": "phase-3",
+      "label": "Phase 3",
+      "pattern": "\\bPhase (?:3|III)(?![\\w/])"
+    },
+    {
+      "theme": "clinical",
+      "signal": "pivotal",
+      "label": "Pivotal study",
+      "pattern": "\\bpivotal (?:Phase (?:\\d|I+)[ab]? |topline |clinical )?(?:trials?|stud(?:y|ies)|clinical|development (?:plan|program))"
+    },
+    {
+      "theme": "clinical",
+      "signal": "topline",
+      "label": "Topline data",
+      "pattern": "\\btop-?line,?\\W{0,2} (?:(?:or|and) preliminary )?(?:data|results)"
+    },
+    {
+      "theme": "clinical",
+      "signal": "clinical-hold",
+      "label": "Clinical hold",
+      "pattern": "\\bclinical hold"
+    },
+    {
+      "theme": "clinical",
+      "signal": "clinical-validation",
+      "label": "Clinical validation",
+      "pattern": "\\bclinical (?:validation|validity|utility)"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "ind",
+      "label": "IND",
+      "pattern": "\\binvestigational new drug\\b|\\bIND\\b"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "nda-bla",
+      "label": "NDA or BLA",
+      "pattern": "\\bnew drug application|\\bbiologics license application|\\bBLA\\b"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "expedited",
+      "label": "Expedited designation",
+      "pattern": "\\bBreakthrough Therapy|\\bFast Track|\\bOrphan Drug|\\bRMAT\\b"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "510k",
+      "label": "510(k)",
+      "pattern": "\\b510\\(k\\)"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "pma-denovo",
+      "label": "PMA or De Novo",
+      "pattern": "\\bpremarket approval|\\bde novo (?:classification|request|pathway|clearance|authorization|submission)",
+      "abbreviation": "\\bPMA\\b",
+      "notWhen": "\\bphorbol\\b"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "breakthrough-device",
+      "label": "Breakthrough Device",
+      "pattern": "\\bBreakthrough Device"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "clia-ldt",
+      "label": "CLIA or LDT",
+      "pattern": "\\bCLIA\\b|\\blaboratory[- ]developed tests?"
+    },
+    {
+      "theme": "regulatory",
+      "signal": "eu-mdr",
+      "label": "CE mark or EU MDR/IVDR",
+      "pattern": "\\bCE[- ]mark|\\bCE Certificates? of Conformity|\\bEU MDR\\b|\\bIVDR\\b|\\bMedical Devices Regulation(?!s)|\\b(?:EU|European(?: Union)?)(?:.s)? Medical Device Regulation|\\b2017\\/74[56]\\b"
+    },
+    {
+      "theme": "quality",
+      "signal": "cgmp",
+      "label": "cGMP",
+      "pattern": "\\bc?GMPs?\\b|\\bgood manufacturing practice"
+    },
+    {
+      "theme": "quality",
+      "signal": "cdmo",
+      "label": "Contract manufacturer",
+      "pattern": "\\bCDMOs?\\b|\\bcontract (?:development and )?manufactur",
+      "abbreviation": "\\bCMOs?\\b",
+      "notWhen": "\\bChief Medical Officer\\W{1,6}CMO\\b|\\bsemiconductor \\(\\W?CMOS\\b"
+    },
+    {
+      "theme": "quality",
+      "signal": "qsr",
+      "label": "QSR, QMSR or ISO 13485",
+      "pattern": "\\bQuality System Regulation|\\bQuality System, or QS, regulation|\\bQuality Management System Regulation|\\bQMSR\\b|\\bISO 13485"
+    },
+    {
+      "theme": "quality",
+      "signal": "inspection",
+      "label": "Form 483 or warning letter",
+      "pattern": "\\bForm (?:FDA )?483|\\bwarning letters?"
+    },
+    {
+      "theme": "quality",
+      "signal": "recall",
+      "label": "Recall",
+      "pattern": "\\brecalls?\\b(?! patient)"
+    },
+    {
+      "theme": "commercial",
+      "signal": "reimbursement",
+      "label": "Reimbursement",
+      "pattern": "\\breimbursement"
+    },
+    {
+      "theme": "commercial",
+      "signal": "coding",
+      "label": "CPT or HCPCS coding",
+      "pattern": "\\bHCPCS\\b",
+      "abbreviation": "\\bCPT\\b",
+      "notWhen": "\\bcold pressor test\\b"
+    },
+    {
+      "theme": "commercial",
+      "signal": "medicare",
+      "label": "Medicare or Medicaid",
+      "pattern": "\\bMedicare\\b|\\bMedicaid\\b"
+    },
+    {
+      "theme": "commercial",
+      "signal": "payer",
+      "label": "Payers",
+      "pattern": "\\bpayors?\\b|\\bpayers?\\b"
+    },
+    {
+      "theme": "commercial",
+      "signal": "value-based",
+      "label": "Value-based care",
+      "pattern": "\\bvalue-based"
+    },
+    {
+      "theme": "commercial",
+      "signal": "sales-force",
+      "label": "Sales force",
+      "pattern": "\\bsales (?:force|representatives)"
+    },
+    {
+      "theme": "compliance",
+      "signal": "hipaa",
+      "label": "HIPAA",
+      "pattern": "\\bHIPAA\\b"
+    },
+    {
+      "theme": "compliance",
+      "signal": "anti-kickback",
+      "label": "Anti-Kickback Statute",
+      "pattern": "\\banti-kickback"
+    },
+    {
+      "theme": "compliance",
+      "signal": "stark",
+      "label": "Stark Law",
+      "pattern": "\\bStark Law|\\bphysician self-referral"
+    },
+    {
+      "theme": "compliance",
+      "signal": "cpom",
+      "label": "Corporate practice of medicine or dentistry",
+      "pattern": "\\bcorporate practice of (?:medicine|dentistry)"
+    },
+    {
+      "theme": "compliance",
+      "signal": "con",
+      "label": "Certificate of need",
+      "pattern": "\\bcertificates? of need"
+    },
+    {
+      "theme": "financial",
+      "signal": "going-concern",
+      "label": "Auditor going-concern paragraph",
+      "pattern": "\\bexplanatory paragraph[^.]{0,250}going concern|going concern[^.]{0,120}explanatory paragraph|\\bprepared assuming that the Company will continue as a going concern\\. As (?:more fully )?(?:discussed|described) in Note"
+    },
+    {
+      "theme": "financial",
+      "signal": "material-weakness",
+      "label": "Material weakness identified",
+      "pattern": "\\b(?:we|management|our auditors?)(?: have| had)?(?: previously)? identified (?:a |two |three |certain )?material weakness|\\bmaterial weakness(?:es)? in (?:our )?internal control over financial reporting (?:was|were) identified"
+    },
+    {
+      "theme": "financial",
+      "signal": "egc",
+      "label": "Emerging growth company",
+      "pattern": "\\bemerging growth company"
+    },
+    {
+      "theme": "financial",
+      "signal": "runway",
+      "label": "Cash runway statement",
+      "pattern": "(?:(?<!\\bnot )(?<!\\bnot be )(?<!\\bnot expected to be )\\bsufficient(?: capital)?(?: for us)? to (?:fund|meet|sustain|allow|enable)|(?<!\\bnot )\\b(?:enable|allow) (?:us|it|the Company) to fund|\\bare expected to fund our operations|\\bwill fund our (?:ongoing|current)|\\badequate liquidity to meet)[^.;]{0,190}?\\b(?:into|through|until|beyond|during|for)\\b[^.;]{0,45}?\\b(?:20\\d\\d|(?:twelve|eighteen|twenty-four|12|18|24|30|36)[- ]months?|(?:one|next) year)\\b"
+    },
+    {
+      "theme": "financial",
+      "signal": "dual-class",
+      "label": "Two common stock classes, or controlled company",
+      "pattern": "\\bcontrolled company|\\bwill have (?:two|three) (?:classes|series) of common stock|\\bdual[- ]class (?:capital )?structure"
+    }
+  ],
+  "signalCorrections": {
+    "from": "1.1.0",
+    "to": "1.2.0",
+    "signals": [
+      {
+        "signal": "pivotal",
+        "label": "Pivotal study",
+        "was": "\"pivotal trial\", \"pivotal study\" or \"pivotal clinical\"",
+        "now": "also \"pivotal studies\", \"pivotal Phase 3 trials\" and a pivotal development plan",
+        "added": [
+          {
+            "cik": 2046386,
+            "company": "Medline Inc.",
+            "quote": "satisfactory completion of FDA inspection of select clinical trial sites involved in conducting pivotal studies that generated the data in support of the NDA",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2046386/000119312525323742/d77351d424b4.htm"
+          },
+          {
+            "cik": 2079272,
+            "company": "Lakewood-Amedex Biotherapeutics Inc.",
+            "quote": "The Phase 2b study is designed to determine the optimal dosing regimen and support the design of pivotal Phase 3 trials for future regulatory approval and commercialization.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026047113/ea0248668-15.htm"
+          },
+          {
+            "cik": 2088082,
+            "company": "Electra Therapeutics, Inc.",
+            "quote": "Following the positive results from our Phase 1b trial and feedback from the FDA on a pivotal development plan, we initiated a registrational program for ipsoprubart in sHLH consisting of: SURPASS, our global Phase 2/3 registrational trial, and COMPASS, our natural history study designed to provide an external control comparator for SURPASS.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "topline",
+        "label": "Topline data",
+        "was": "\"topline\" or \"top-line\" followed directly by \"data\" or \"results\"",
+        "now": "also lists such as \"interim, top-line, or preliminary data\"",
+        "added": [
+          {
+            "cik": 1378325,
+            "company": "CapsoVision, Inc",
+            "quote": "As a result, the interim, top-line, or preliminary results that we report may differ from future results of the same trial, or different conclusions or considerations may qualify such results, once additional data have been received and fully evaluated.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1378325/000119312525155088/d916440d424b4.htm"
+          },
+          {
+            "cik": 1794546,
+            "company": "CARLSMED, INC.",
+            "quote": "As a result, interim, top-line, and preliminary data should be viewed with caution until the final data are available.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1794546/000095017025098125/carl_-_424b4_-_july_2025.htm"
+          },
+          {
+            "cik": 1464521,
+            "company": "Heartflow, Inc.",
+            "quote": "Interim, top-line or preliminary data also remain subject to audit and verification procedures that may result in the final data being materially different from the interim, top-line or preliminary data we previously announced.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1464521/000162828025039265/heartflowinc-424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "pma-denovo",
+        "label": "PMA or De Novo",
+        "was": "the letters \"PMA\" in any context, \"premarket approval\", or a De Novo regulatory term",
+        "now": "the same, except that the letters \"PMA\" are not counted in a filing that uses them for a laboratory reagent",
+        "added": [],
+        "dropped": [
+          {
+            "cik": 1882782,
+            "company": "Odyssey Therapeutics, Inc.",
+            "reason": "\"PMA\" appears only as the name of a laboratory reagent, phorbol 12-myristate 13-acetate",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526214819/odyssey__form_424b4.htm"
+          }
+        ]
+      },
+      {
+        "signal": "eu-mdr",
+        "label": "CE mark or EU MDR/IVDR",
+        "was": "CE marks, \"EU MDR\", \"IVDR\", or \"Medical Device Regulation\" in any context but not \"Medical Devices Regulation\"",
+        "now": "CE marks or certificates, and the EU regulation under either spelling",
+        "added": [
+          {
+            "cik": 2075320,
+            "company": "Polaryx Therapeutics, Inc.",
+            "quote": "Notably, the Regulations do not include any of the revisions that have been made by the EU Medical Devices Regulation (EU) 2017/745, which has gained full application in all EU Member States since May 26, 2021 but is not applicable in the UK as “retained law.”",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026010761/ea0251239-09.htm"
+          },
+          {
+            "cik": 2096997,
+            "company": "Kailera Therapeutics, Inc.",
+            "quote": "In such a case, the marketing authorization application must include—where available—the results of the assessment of the conformity of the device part with the EU Medical Devices Regulation contained in the manufacturer’s EU declaration of conformity of the device or the relevant certificate issued by a notified body.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
+          }
+        ],
+        "dropped": [
+          {
+            "cik": 1778922,
+            "company": "SpyGlass Pharma, Inc.",
+            "reason": "the only match was a heading about US rules, \"FDA Medical Device Regulation\"",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1778922/000162828026006068/spyglass-424b4.htm"
+          }
+        ]
+      },
+      {
+        "signal": "qsr",
+        "label": "QSR, QMSR or ISO 13485",
+        "was": "\"Quality System Regulation\", \"QMSR\" or \"ISO 13485\"",
+        "now": "also \"the Quality System, or QS, regulations\"",
+        "added": [
+          {
+            "cik": 1540171,
+            "company": "Avalyn Pharma Inc.",
+            "quote": "In addition, under FDA regulations, combination products are subject to current GMP requirements applicable to both drugs and devices, including the Quality System, or QS, regulations applicable to medical devices.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "recall",
+        "label": "Recall",
+        "was": "the word \"recall\" in any context",
+        "now": "the same, leaving out dental recall visits",
+        "added": [],
+        "dropped": [
+          {
+            "cik": 2069604,
+            "company": "Park Dental Partners, Inc.",
+            "reason": "the only match was \"recall patient count\", which counts dental patients, not product recalls",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2069604/000110465925118023/tm2514579-16_424b4.htm"
+          }
+        ]
+      },
+      {
+        "signal": "coding",
+        "label": "CPT or HCPCS coding",
+        "was": "the letters \"CPT\" or \"HCPCS\" in any context",
+        "now": "the same, except that the letters \"CPT\" are not counted in a filing that uses them for a pain test",
+        "added": [],
+        "dropped": [
+          {
+            "cik": 2056611,
+            "company": "Latigo Biotherapeutics, Inc.",
+            "reason": "\"CPT\" stands for cold pressor test, a pain test, not a billing code",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm"
+          }
+        ]
+      },
+      {
+        "signal": "anti-kickback",
+        "label": "Anti-Kickback Statute",
+        "was": "\"Anti-Kickback\", read from text in which a typesetting tag had split the word in two filings",
+        "now": "the same words, read from text with that tag removed cleanly",
+        "added": [
+          {
+            "cik": 2075320,
+            "company": "Polaryx Therapeutics, Inc.",
+            "quote": "Such laws include, without limitation: the federal Anti-Kickback Statute (“AKS”); the federal False Claims Act (“FCA”); the Health Insurance Portability and Accountability Act of 1996 (“HIPAA”) and similar foreign, federal and state fraud, abuse and transparency laws.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026010761/ea0251239-09.htm"
+          },
+          {
+            "cik": 2079272,
+            "company": "Lakewood-Amedex Biotherapeutics Inc.",
+            "quote": "Many U.S. states have adopted laws similar to the federal Anti-Kickback Statute and False Claims Act, and may apply to our business practices, including, but not limited to, research, distribution, sales, or marketing arrangements and claims involving healthcare items or services reimbursed by non-governmental payors, including private insurers.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026047113/ea0248668-15.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "cpom",
+        "label": "Corporate practice of medicine or dentistry",
+        "was": "\"corporate practice of medicine\"",
+        "now": "also \"corporate practice of dentistry\"",
+        "added": [
+          {
+            "cik": 2069604,
+            "company": "Park Dental Partners, Inc.",
+            "quote": "Corporate Practice of Dentistry and Fee Splitting: Every state has a law prohibiting non-dentists from engaging in the practice of dentistry.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2069604/000110465925118023/tm2514579-16_424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "going-concern",
+        "label": "Auditor going-concern paragraph",
+        "was": "the words \"explanatory paragraph\" next to \"going concern\"",
+        "now": "those words, or the going-concern paragraph in the auditor's own report",
+        "added": [
+          {
+            "cik": 2075320,
+            "company": "Polaryx Therapeutics, Inc.",
+            "quote": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company incurred net losses of $30.4 million and $3.8 million and used cash in operating activities of $2.6 million and $0.2 million, during the years ended December 31, 2024 and December 31, 2023, respectively and has stated that substantial doubt exists about the Company’s ability to continue as a going concern.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026010761/ea0251239-09.htm"
+          },
+          {
+            "cik": 1882782,
+            "company": "Odyssey Therapeutics, Inc.",
+            "quote": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company’s recurring losses from operations incurred since inception, expectation of continuing operating losses for the foreseeable future, and the need to raise additional capital to finance its future operations, raise substantial doubt about its ability to continue as a going concern.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526214819/odyssey__form_424b4.htm"
+          },
+          {
+            "cik": 1853921,
+            "company": "Scribe Therapeutics, Inc.",
+            "quote": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has incurred recurring losses since inception that raise substantial doubt about its ability to continue as a going concern.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526316503/d21355d424b4.htm"
+          },
+          {
+            "cik": 1745648,
+            "company": "Apnimed, Inc.",
+            "quote": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has an accumulated deficit, has incurred recurring losses from operations, has a history of cash used in operations, and lacks sufficient liquidity to sustain operations that raise substantial doubt about its ability to continue as a going concern.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "material-weakness",
+        "label": "Material weakness identified",
+        "was": "the issuer saying \"we identified\" or \"we have identified\" a material weakness",
+        "now": "the same, plus weaknesses \"previously identified\" or said to have been identified in earlier periods, even if since remediated",
+        "added": [
+          {
+            "cik": 1464521,
+            "company": "Heartflow, Inc.",
+            "quote": "In connection with the preparation of our consolidated financial statements, material weaknesses in our internal control over financial reporting were identified as of and prior to December 31, 2023, which were remediated in connection with the preparation of our consolidated financial statements as of and for the year ended December 31, 2024.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1464521/000162828025039265/heartflowinc-424b4.htm"
+          },
+          {
+            "cik": 2075320,
+            "company": "Polaryx Therapeutics, Inc.",
+            "quote": "We previously identified a material weakness in our information technology general controls that has since been remediated.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2075320/000121390026010761/ea0251239-09.htm"
+          },
+          {
+            "cik": 1882782,
+            "company": "Odyssey Therapeutics, Inc.",
+            "quote": "We previously identified a material weakness in our internal control over financial reporting for the years ended December 31, 2023 and 2022.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526214819/odyssey__form_424b4.htm"
+          },
+          {
+            "cik": 2066836,
+            "company": "Conexeu Sciences Inc.",
+            "quote": "During the periods presented in our financial statements included elsewhere in this prospectus material weaknesses in internal control over financial reporting was identified in connection with complex debt and equity transactions.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326002473/form424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "runway",
+        "label": "Cash runway statement",
+        "was": "the exact words \"sufficient to fund our operations\" or \"sufficient to fund our operating expenses\"",
+        "now": "any statement that the issuer's cash will cover its needs for a stated period",
+        "added": [
+          {
+            "cik": 1794546,
+            "company": "CARLSMED, INC.",
+            "quote": "Based on our current operating plan, we believe that the net proceeds from this offering, together with our existing cash and cash equivalents, the expected cash generated from sales of our aprevo interbody implants, and amounts currently available for future borrowings under our Customers Loan Agreement will be sufficient to fund our planned operating expenses and capital expenditure requirements for at least the next 12 months.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1794546/000095017025098125/carl_-_424b4_-_july_2025.htm"
+          },
+          {
+            "cik": 1699350,
+            "company": "SHOULDER INNOVATIONS, INC.",
+            "quote": "Based on our current operating plan, we believe that the estimated net proceeds from this offering, together with the expected cash generated from the sale of our systems, our existing cash, cash equivalents and marketable securities and amounts under our Trinity Loan Agreement and the 2025 Convertible Notes, will be sufficient to fund our planned operating expenses and capital expenditure requirements for at least the next 12 months.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1699350/000162828025037109/shoulderinnovation-final42.htm"
+          },
+          {
+            "cik": 1464521,
+            "company": "Heartflow, Inc.",
+            "quote": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the estimated net proceeds from this offering, will be sufficient to fund our planned operations for at least the next twelve months.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1464521/000162828025039265/heartflowinc-424b4.htm"
+          },
+          {
+            "cik": 2069604,
+            "company": "Park Dental Partners, Inc.",
+            "quote": "We believe that our existing cash and our expected cash flows from operations will be sufficient to meet our cash needs for at least the next 12 months.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2069604/000110465925118023/tm2514579-16_424b4.htm"
+          },
+          {
+            "cik": 2071288,
+            "company": "Lumexa Imaging Holdings, Inc.",
+            "quote": "We expect our existing capital resources, anticipated cash from operations and our borrowing capacity under the expected Amended Revolving Credit Facility will be sufficient to sustain our operations for the next twelve months and the foreseeable future.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2071288/000119312525316455/d217676d424b4.htm"
+          },
+          {
+            "cik": 2046386,
+            "company": "Medline Inc.",
+            "quote": "We believe that our cash and cash equivalents on hand, cash flows from operations, and borrowing availability under our Revolving Credit Facility will fund our ongoing working capital, investing and financing requirements sufficiently for at least the next year and the foreseeable future thereafter.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2046386/000119312525323742/d77351d424b4.htm"
+          },
+          {
+            "cik": 2062583,
+            "company": "MiniMed Group, Inc.",
+            "quote": "We believe the net proceeds from this offering, together with our existing cash and cash equivalents, funds provided by operating activities, and funds available under the Revolving Credit Facility, taken as a whole, will provide adequate liquidity to meet all of our obligations for at least 12 months from the date of the Separation.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026015648/minimedgroupinc424b4.htm"
+          },
+          {
+            "cik": 2104204,
+            "company": "Alamar Biosciences, Inc.",
+            "quote": "Management believes that our cash and cash equivalents at December 31, 2025 and the $56.5 million gross proceeds from the convertible notes issued in January 2026 will be sufficient to fund our current operating plans and meet our anticipated obligations for at least the next 12 months.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2104204/000119312526161647/d39680d424b4.htm"
+          },
+          {
+            "cik": 2079272,
+            "company": "Lakewood-Amedex Biotherapeutics Inc.",
+            "quote": "Based on our current operating plan, these capital resources, together with expected net proceeds from our ongoing private placement memorandum (PPM) offering, are expected to fund our operations for at least 12 months from the date of listing.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026047113/ea0248668-15.htm"
+          },
+          {
+            "cik": 2058707,
+            "company": "Attovia Therapeutics, Inc.",
+            "quote": "Based on our current operating plan, we believe that the net proceeds from this offering, together with our existing cash, cash equivalents and marketable securities will be sufficient for us to fund our operations into 2029.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2058707/000119312526334997/d40469d424b4.htm"
+          },
+          {
+            "cik": 1839970,
+            "company": "BlossomHill Therapeutics, Inc.",
+            "quote": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the estimated net proceeds from this offering, will be sufficient to fund our projected operating expenses and capital expenditures into the first quarter of 2028.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526340215/d98958d424b4.htm"
+          },
+          {
+            "cik": 2056611,
+            "company": "Latigo Biotherapeutics, Inc.",
+            "quote": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the net proceeds from this offering, will be sufficient to fund our projected operating expenses and capital expenditure requirements through the end of 2028.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38775d424b4.htm"
+          },
+          {
+            "cik": 1802369,
+            "company": "ADARx Pharmaceuticals, Inc.",
+            "quote": "Based on our current operating plans, we believe that the net proceeds from this offering and concurrent private placement, along with our existing cash, cash equivalents, and short-term investments as of the date of this prospectus, will be sufficient to fund our projected operating expenses and capital expenditure requirements into 2030.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+          }
+        ],
+        "dropped": []
+      },
+      {
+        "signal": "dual-class",
+        "label": "Two common stock classes, or controlled company",
+        "was": "\"controlled company\", or any mention of \"Class B common stock\"",
+        "now": "a statement that the issuer will have two or three classes or series of common stock, a dual-class structure, or controlled-company status",
+        "added": [
+          {
+            "cik": 2035832,
+            "company": "Aktis Oncology, Inc.",
+            "quote": "Following the completion of this offering, we will have two classes of common stock: common stock and Class A common stock.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526009078/d875386d424b4.htm"
+          },
+          {
+            "cik": 1540171,
+            "company": "Avalyn Pharma Inc.",
+            "quote": "We will have two series of common stock authorized immediately following this offering: voting common stock and non-voting common stock.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1540171/000119312526197686/424b4.htm"
+          },
+          {
+            "cik": 2042347,
+            "company": "Seaport Therapeutics, Inc.",
+            "quote": "We will have two series of common stock authorized immediately following this offering: voting common stock and non-voting common stock.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526201758/d73463d424b4.htm"
+          },
+          {
+            "cik": 1657677,
+            "company": "Parabilis Medicines, Inc.",
+            "quote": "Following this offering, we will have two classes of common stock: the voting common stock offered hereby and non-voting common stock.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1657677/000119312526265983/pbls_424b4.htm"
+          },
+          {
+            "cik": 2123613,
+            "company": "Kardigan, Inc.",
+            "quote": "We will have two series of common stock authorized immediately following this offering: voting common stock and non-voting common stock.",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/d107928d424b4.htm"
+          }
+        ],
+        "dropped": [
+          {
+            "cik": 1691082,
+            "company": "LB PHARMACEUTICALS INC",
+            "reason": "\"Class B common stock\" appears only in the name of a set of warrants",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1691082/000119312525201757/d12080d424b4.htm"
+          },
+          {
+            "cik": 2069604,
+            "company": "Park Dental Partners, Inc.",
+            "reason": "the authorized Class B shares were eliminated and none were outstanding",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2069604/000110465925118023/tm2514579-16_424b4.htm"
+          },
+          {
+            "cik": 2104204,
+            "company": "Alamar Biosciences, Inc.",
+            "reason": "Class B common stock is redesignated as common stock in the offering",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/2104204/000119312526161647/d39680d424b4.htm"
+          },
+          {
+            "cik": 1882782,
+            "company": "Odyssey Therapeutics, Inc.",
+            "reason": "the only match describes shares of an investor's parent company",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526214819/odyssey__form_424b4.htm"
+          },
+          {
+            "cik": 1745648,
+            "company": "Apnimed, Inc.",
+            "reason": "Class B common stock converts into common stock when the offering closes",
+            "prospectusUrl": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
+          }
+        ]
+      }
+    ]
+  },
   "issuers": [
     {
       "id": "LSH-2025Q3-78325",
@@ -58,7 +690,7 @@
       "sic": 3845,
       "sicDescription": "Electromedical & Electrotherapeutic Apparatus",
       "sectorBasis": "SEC SIC 3845 (Electromedical & Electrotherapeutic Apparatus); prospectus business description read and consistent",
-      "profile": "Commercial-stage capsule endoscopy imaging with AI-assisted reading",
+      "profile": "Commercial-stage capsule endoscopy with imaging and AI technologies",
       "offeringType": "underwritten IPO",
       "stateOfIncorporation": "DE",
       "exchanges": [
@@ -81,7 +713,8 @@
       "issuerResponses": 4,
       "themes": {
         "clinical": {
-          "pivotal": 44
+          "pivotal": 45,
+          "topline": 2
         },
         "regulatory": {
           "510k": 145,
@@ -91,7 +724,7 @@
         },
         "quality": {
           "cgmp": 2,
-          "cdmo": 16,
+          "cdmo": 5,
           "qsr": 2,
           "inspection": 2,
           "recall": 13
@@ -108,12 +741,18 @@
           "anti-kickback": 7
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
           "material-weakness": 4,
           "egc": 21,
-          "runway": 4
+          "runway": 2
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered recurring losses, negative cash outflows from operations, and had a stockholders’ deficit as of December 31, 2024. These matters raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our operating plan, we expect the proceeds from this offering, together with existing cash balances, will be sufficient to fund our operations for at least the next 12 months.",
+        "material-weakness": "We identified two material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -150,18 +789,19 @@
       "issuerResponses": 5,
       "themes": {
         "clinical": {
+          "topline": 7,
           "clinical-hold": 1
         },
         "regulatory": {
           "510k": 66,
           "pma-denovo": 46,
           "breakthrough-device": 15,
-          "eu-mdr": 1
+          "eu-mdr": 4
         },
         "quality": {
           "cgmp": 6,
           "cdmo": 62,
-          "qsr": 7,
+          "qsr": 8,
           "inspection": 6,
           "recall": 34
         },
@@ -177,9 +817,14 @@
           "cpom": 2
         },
         "financial": {
-          "egc": 23
+          "egc": 23,
+          "runway": 4
         }
       },
+      "quotes": {
+        "runway": "Based on our current operating plan, we believe that the net proceeds from this offering, together with our existing cash and cash equivalents, the expected cash generated from sales of our aprevo interbody implants, and amounts currently available for future borrowings under our Customers Loan Agreement will be sufficient to fund our planned operating expenses and capital expenditure requirements for at least the next 12 months."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -222,12 +867,12 @@
         "regulatory": {
           "510k": 57,
           "pma-denovo": 65,
-          "eu-mdr": 2
+          "eu-mdr": 7
         },
         "quality": {
           "cgmp": 6,
           "cdmo": 9,
-          "qsr": 14,
+          "qsr": 15,
           "inspection": 7,
           "recall": 36
         },
@@ -244,9 +889,14 @@
           "anti-kickback": 11
         },
         "financial": {
-          "egc": 30
+          "egc": 30,
+          "runway": 2
         }
       },
+      "quotes": {
+        "runway": "Based on our current operating plan, we believe that the estimated net proceeds from this offering, together with the expected cash generated from the sale of our systems, our existing cash, cash equivalents and marketable securities and amounts under our Trinity Loan Agreement and the 2025 Convertible Notes, will be sufficient to fund our planned operating expenses and capital expenditure requirements for at least the next 12 months."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -283,6 +933,7 @@
       "issuerResponses": 3,
       "themes": {
         "clinical": {
+          "topline": 6,
           "clinical-hold": 1,
           "clinical-validation": 27
         },
@@ -290,11 +941,11 @@
           "510k": 30,
           "pma-denovo": 48,
           "breakthrough-device": 4,
-          "eu-mdr": 16
+          "eu-mdr": 32
         },
         "quality": {
           "cgmp": 2,
-          "qsr": 10,
+          "qsr": 11,
           "inspection": 4,
           "recall": 17
         },
@@ -312,9 +963,16 @@
           "cpom": 1
         },
         "financial": {
-          "egc": 21
+          "material-weakness": 1,
+          "egc": 21,
+          "runway": 4
         }
       },
+      "quotes": {
+        "runway": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the estimated net proceeds from this offering, will be sufficient to fund our planned operations for at least the next twelve months.",
+        "material-weakness": "In connection with the preparation of our consolidated financial statements, material weaknesses in our internal control over financial reporting were identified as of and prior to December 31, 2023, which were remediated in connection with the preparation of our consolidated financial statements as of and for the year ended December 31, 2024."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -371,10 +1029,14 @@
         "compliance": {},
         "financial": {
           "egc": 16,
-          "runway": 1,
+          "runway": 4,
           "dual-class": 15
         }
       },
+      "quotes": {
+        "runway": "Given our current cash position and anticipated IPO proceeds, we believe we have sufficient capital to fund operations through at least the next twelve months."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -413,7 +1075,7 @@
         "clinical": {},
         "regulatory": {
           "pma-denovo": 110,
-          "eu-mdr": 74
+          "eu-mdr": 72
         },
         "quality": {
           "cgmp": 4,
@@ -433,11 +1095,15 @@
           "anti-kickback": 3
         },
         "financial": {
-          "going-concern": 2,
+          "going-concern": 3,
           "egc": 22,
           "dual-class": 18
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has suffered recurring losses from operations and has a net capital deficiency that raises substantial doubt about its ability to continue as a going concern."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -478,7 +1144,7 @@
           "phase-2": 105,
           "phase-3": 51,
           "pivotal": 12,
-          "topline": 10,
+          "topline": 17,
           "clinical-hold": 4,
           "clinical-validation": 1
         },
@@ -504,13 +1170,18 @@
           "anti-kickback": 13
         },
         "financial": {
-          "going-concern": 2,
+          "going-concern": 3,
           "material-weakness": 1,
           "egc": 33,
-          "runway": 1,
-          "dual-class": 6
+          "runway": 4
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has not generated revenues, has suffered recurring losses from operations, has a net capital deficiency, and has an accumulated deficit that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current plans, we believe that our existing cash and cash equivalents, together with the net proceeds from this offering, will be sufficient to meet our anticipated operating and capital expenditure requirements through the first quarter of 2028.",
+        "material-weakness": "We have identified material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -578,10 +1249,15 @@
         "financial": {
           "material-weakness": 4,
           "egc": 22,
-          "runway": 1,
-          "dual-class": 76
+          "runway": 2,
+          "dual-class": 9
         }
       },
+      "quotes": {
+        "runway": "We believe that our current cash and cash equivalents will be sufficient to fund our operations for at least the next 12 months.",
+        "material-weakness": "We have identified material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -621,7 +1297,7 @@
           "phase-1": 40,
           "phase-2": 78,
           "phase-3": 11,
-          "topline": 8,
+          "topline": 11,
           "clinical-hold": 3,
           "clinical-validation": 1
         },
@@ -647,11 +1323,16 @@
           "anti-kickback": 4
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
           "egc": 11,
-          "runway": 4
+          "runway": 6
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has incurred recurring losses from operations and expects such losses to continue in the future. These factors raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current plans, we believe such existing cash, cash equivalents and short-term investments, together with the net proceeds from this offering, will be sufficient to fund our operating expenses and capital expenditure requirements into the second half of 2028."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -665,7 +1346,7 @@
       "sic": 8090,
       "sicDescription": "Services-Misc Health & Allied Services, NEC",
       "sectorBasis": "SEC SIC 8090 (Services-Misc Health & Allied Services, NEC); prospectus business description read and consistent",
-      "profile": "Dental support organization providing business services to affiliated practices",
+      "profile": "Dental resource organization providing business support services to affiliated practices",
       "offeringType": "underwritten IPO",
       "stateOfIncorporation": "MN",
       "exchanges": [
@@ -689,9 +1370,7 @@
       "themes": {
         "clinical": {},
         "regulatory": {},
-        "quality": {
-          "recall": 1
-        },
+        "quality": {},
         "commercial": {
           "reimbursement": 33,
           "medicare": 36,
@@ -700,13 +1379,18 @@
         "compliance": {
           "hipaa": 8,
           "anti-kickback": 4,
-          "stark": 1
+          "stark": 1,
+          "cpom": 3
         },
         "financial": {
           "egc": 17,
-          "dual-class": 9
+          "runway": 2
         }
       },
+      "quotes": {
+        "runway": "We believe that our existing cash and our expected cash flows from operations will be sufficient to meet our cash needs for at least the next 12 months."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -762,9 +1446,15 @@
         },
         "financial": {
           "material-weakness": 1,
-          "egc": 18
+          "egc": 18,
+          "runway": 1
         }
       },
+      "quotes": {
+        "runway": "We expect our existing capital resources, anticipated cash from operations and our borrowing capacity under the expected Amended Revolving Credit Facility will be sufficient to sustain our operations for the next twelve months and the foreseeable future.",
+        "material-weakness": "We have identified material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -800,13 +1490,15 @@
       "staffCommentLetters": 2,
       "issuerResponses": 2,
       "themes": {
-        "clinical": {},
+        "clinical": {
+          "pivotal": 1
+        },
         "regulatory": {
           "ind": 3,
           "nda-bla": 1,
           "510k": 25,
           "pma-denovo": 10,
-          "eu-mdr": 6
+          "eu-mdr": 5
         },
         "quality": {
           "cgmp": 1,
@@ -828,9 +1520,14 @@
           "stark": 6
         },
         "financial": {
-          "dual-class": 137
+          "runway": 1,
+          "dual-class": 3
         }
       },
+      "quotes": {
+        "runway": "We believe that our cash and cash equivalents on hand, cash flows from operations, and borrowing availability under our Revolving Credit Facility will fund our ongoing working capital, investing and financing requirements sufficiently for at least the next year and the foreseeable future thereafter."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -870,8 +1567,8 @@
           "phase-1": 5,
           "phase-2": 6,
           "phase-3": 4,
-          "pivotal": 5,
-          "topline": 4,
+          "pivotal": 7,
+          "topline": 8,
           "clinical-hold": 7,
           "clinical-validation": 9
         },
@@ -898,9 +1595,14 @@
         },
         "financial": {
           "egc": 31,
-          "runway": 4
+          "runway": 4,
+          "dual-class": 2
         }
       },
+      "quotes": {
+        "runway": "Based upon our current operating plans, we believe that the estimated net proceeds from this offering, together with our existing cash, cash equivalents and marketable securities, will be sufficient to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -950,7 +1652,8 @@
         "regulatory": {
           "ind": 63,
           "nda-bla": 49,
-          "expedited": 97
+          "expedited": 97,
+          "eu-mdr": 2
         },
         "quality": {
           "cgmp": 27,
@@ -965,13 +1668,22 @@
           "sales-force": 3
         },
         "compliance": {
-          "hipaa": 14
+          "hipaa": 14,
+          "anti-kickback": 1
         },
         "financial": {
+          "going-concern": 1,
+          "material-weakness": 3,
           "egc": 24,
-          "runway": 1
+          "runway": 3
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company incurred net losses of $30.4 million and $3.8 million and used cash in operating activities of $2.6 million and $0.2 million, during the years ended December 31, 2024 and December 31, 2023, respectively and has stated that substantial doubt exists about the Company’s ability to continue as a going concern.",
+        "runway": "We believe that our existing capital will enable us to fund our operations through the third quarter of 2026.",
+        "material-weakness": "We previously identified a material weakness in our information technology general controls that has since been remediated."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1013,8 +1725,8 @@
           "phase-1": 13,
           "phase-2": 38,
           "phase-3": 26,
-          "pivotal": 1,
-          "topline": 12,
+          "pivotal": 2,
+          "topline": 16,
           "clinical-hold": 4
         },
         "regulatory": {
@@ -1043,6 +1755,10 @@
           "runway": 3
         }
       },
+      "quotes": {
+        "runway": "Based upon our current operating plan, we believe that the anticipated net proceeds from this offering, together with our existing cash and cash equivalents, will be sufficient to fund our operating expenses and capital expenditure requirements into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -1082,8 +1798,8 @@
           "phase-1": 24,
           "phase-2": 45,
           "phase-3": 11,
-          "pivotal": 14,
-          "topline": 2,
+          "pivotal": 16,
+          "topline": 5,
           "clinical-hold": 13
         },
         "regulatory": {
@@ -1113,6 +1829,11 @@
           "runway": 3
         }
       },
+      "quotes": {
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering, together with our existing cash, cash equivalents, and short-term investments, will be sufficient to fund our operations into the second half of 2027.",
+        "material-weakness": "We identified a material weakness in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1155,7 +1876,7 @@
           "phase-2": 2,
           "phase-3": 44,
           "pivotal": 1,
-          "topline": 3,
+          "topline": 6,
           "clinical-hold": 4,
           "clinical-validation": 1
         },
@@ -1164,13 +1885,12 @@
           "nda-bla": 7,
           "expedited": 12,
           "510k": 2,
-          "pma-denovo": 5,
-          "eu-mdr": 1
+          "pma-denovo": 5
         },
         "quality": {
           "cgmp": 21,
           "cdmo": 31,
-          "qsr": 4,
+          "qsr": 5,
           "inspection": 5,
           "recall": 9
         },
@@ -1191,6 +1911,11 @@
           "runway": 4
         }
       },
+      "quotes": {
+        "runway": "We believe that the estimated net proceeds from this offering, together with our existing cash and cash equivalents and short-term investments, will be sufficient to fund our operating expenses and capital expenditure requirements through 2028.",
+        "material-weakness": "We have identified a material weakness in our internal control over financial reporting which, if not remediated, could cause us to fail to timely and accurately report our financial results or prevent fraud, result in restatements of our financial statements and could subject our stock to delisting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -1230,8 +1955,8 @@
           "phase-1": 57,
           "phase-2": 14,
           "phase-3": 61,
-          "pivotal": 5,
-          "topline": 3,
+          "pivotal": 11,
+          "topline": 7,
           "clinical-hold": 6
         },
         "regulatory": {
@@ -1257,11 +1982,16 @@
           "anti-kickback": 9
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
           "egc": 24,
-          "runway": 4
+          "runway": 3
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has suffered recurring losses from operations and has stated that substantial doubt exists about the Company’s ability to continue as a going concern.",
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering together with our existing cash, cash equivalents and marketable securities, will be sufficient to fund our operations into the first half of 2028."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1301,12 +2031,12 @@
       "themes": {
         "clinical": {
           "pivotal": 3,
-          "topline": 2
+          "topline": 12
         },
         "regulatory": {
           "510k": 24,
           "pma-denovo": 23,
-          "eu-mdr": 65
+          "eu-mdr": 57
         },
         "quality": {
           "cgmp": 1,
@@ -1328,9 +2058,14 @@
           "anti-kickback": 2
         },
         "financial": {
+          "runway": 1,
           "dual-class": 23
         }
       },
+      "quotes": {
+        "runway": "We believe the net proceeds from this offering, together with our existing cash and cash equivalents, funds provided by operating activities, and funds available under the Revolving Credit Facility, taken as a whole, will provide adequate liquidity to meet all of our obligations for at least 12 months from the date of the Separation."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1375,12 +2110,12 @@
           "510k": 16,
           "pma-denovo": 26,
           "clia-ldt": 6,
-          "eu-mdr": 19
+          "eu-mdr": 22
         },
         "quality": {
           "cgmp": 1,
           "cdmo": 7,
-          "qsr": 10,
+          "qsr": 12,
           "inspection": 5,
           "recall": 8
         },
@@ -1396,9 +2131,13 @@
         },
         "financial": {
           "egc": 29,
-          "dual-class": 105
+          "runway": 3
         }
       },
+      "quotes": {
+        "runway": "Management believes that our cash and cash equivalents at December 31, 2025 and the $56.5 million gross proceeds from the convertible notes issued in January 2026 will be sufficient to fund our current operating plans and meet our anticipated obligations for at least the next 12 months."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1441,13 +2180,14 @@
           "phase-2": 55,
           "phase-3": 90,
           "pivotal": 1,
-          "topline": 25,
+          "topline": 35,
           "clinical-hold": 12
         },
         "regulatory": {
           "ind": 19,
           "nda-bla": 29,
-          "expedited": 9
+          "expedited": 9,
+          "eu-mdr": 2
         },
         "quality": {
           "cgmp": 22,
@@ -1467,9 +2207,13 @@
         },
         "financial": {
           "egc": 36,
-          "runway": 3
+          "runway": 5
         }
       },
+      "quotes": {
+        "runway": "We believe that the cash, cash equivalents and marketable securities on hand as of December 31, 2025, and the anticipated net proceeds from this offering, will be sufficient to fund our operating expenses and capital expenditure requirements into the second quarter of 2028."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1511,7 +2255,8 @@
           "phase-1": 5,
           "phase-2": 6,
           "phase-3": 8,
-          "topline": 1,
+          "pivotal": 1,
+          "topline": 2,
           "clinical-hold": 6
         },
         "regulatory": {
@@ -1532,14 +2277,22 @@
           "sales-force": 3
         },
         "compliance": {
-          "hipaa": 20
+          "hipaa": 20,
+          "anti-kickback": 6
         },
         "financial": {
           "going-concern": 7,
           "material-weakness": 1,
-          "egc": 23
+          "egc": 23,
+          "runway": 1
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As more fully described in Note 1, the Company has a significant working capital deficiency, has incurred significant losses and needs to raise additional funds to meet its obligations and sustain its operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern.",
+        "runway": "Based on our current operating plan, these capital resources, together with expected net proceeds from our ongoing private placement memorandum (PPM) offering, are expected to fund our operations for at least 12 months from the date of listing.",
+        "material-weakness": "We have identified material weaknesses in its internal controls over financial reporting"
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": []
@@ -1579,19 +2332,20 @@
           "phase-1": 34,
           "phase-2": 31,
           "phase-3": 18,
-          "pivotal": 7,
-          "topline": 5,
+          "pivotal": 8,
+          "topline": 11,
           "clinical-hold": 10
         },
         "regulatory": {
           "ind": 48,
           "nda-bla": 3,
           "expedited": 61,
-          "eu-mdr": 2
+          "eu-mdr": 7
         },
         "quality": {
           "cgmp": 20,
           "cdmo": 25,
+          "qsr": 1,
           "inspection": 5,
           "recall": 8
         },
@@ -1607,9 +2361,14 @@
         },
         "financial": {
           "egc": 29,
-          "runway": 3
+          "runway": 5,
+          "dual-class": 2
         }
       },
+      "quotes": {
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering, together with our existing cash, cash equivalents and marketable securities, will be sufficient to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1652,7 +2411,7 @@
           "phase-2": 35,
           "phase-3": 41,
           "pivotal": 17,
-          "topline": 1,
+          "topline": 4,
           "clinical-hold": 13,
           "clinical-validation": 2
         },
@@ -1680,9 +2439,14 @@
         "financial": {
           "material-weakness": 5,
           "egc": 27,
-          "runway": 1
+          "runway": 5
         }
       },
+      "quotes": {
+        "runway": "We believe that our existing cash, cash equivalents and marketable securities, together with the anticipated net proceeds from this offering, will enable us to fund our operating expenses and capital expenditure requirements into 2029.",
+        "material-weakness": "We have identified material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1724,7 +2488,7 @@
           "phase-1": 39,
           "phase-2": 1,
           "phase-3": 11,
-          "topline": 32,
+          "topline": 40,
           "clinical-hold": 13,
           "clinical-validation": 2
         },
@@ -1751,9 +2515,14 @@
         },
         "financial": {
           "egc": 35,
-          "runway": 2
+          "runway": 6,
+          "dual-class": 2
         }
       },
+      "quotes": {
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering, together with our existing cash, cash equivalents and investments, will be sufficient to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1804,7 +2573,7 @@
         "quality": {
           "cgmp": 2,
           "cdmo": 11,
-          "qsr": 15,
+          "qsr": 17,
           "inspection": 8,
           "recall": 39
         },
@@ -1820,12 +2589,18 @@
           "anti-kickback": 10
         },
         "financial": {
-          "going-concern": 3,
+          "going-concern": 4,
           "material-weakness": 4,
           "egc": 32,
-          "runway": 1
+          "runway": 3
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has incurred operating losses and negative cash flows from operations since its inception and an accumulated deficit as of December 31, 2025 that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current operating plan, we believe that the estimated net proceeds from this offering, together with our existing cash and cash equivalents, will be sufficient to fund our planned operating expenses for at least the next 12 months.",
+        "material-weakness": "We identified a material weakness in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1867,15 +2642,14 @@
           "phase-1": 15,
           "phase-2": 17,
           "phase-3": 20,
-          "pivotal": 4,
-          "topline": 3,
+          "pivotal": 5,
+          "topline": 6,
           "clinical-hold": 8
         },
         "regulatory": {
           "ind": 55,
           "nda-bla": 43,
-          "expedited": 30,
-          "pma-denovo": 4
+          "expedited": 30
         },
         "quality": {
           "cgmp": 15,
@@ -1894,11 +2668,18 @@
           "anti-kickback": 10
         },
         "financial": {
+          "going-concern": 1,
+          "material-weakness": 1,
           "egc": 25,
-          "runway": 3,
-          "dual-class": 1
+          "runway": 3
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company’s recurring losses from operations incurred since inception, expectation of continuing operating losses for the foreseeable future, and the need to raise additional capital to finance its future operations, raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "We expect that the net proceeds from this offering and the concurrent private placement, together with our existing cash, cash equivalents and short-term marketable securities will be sufficient to fund our operations into the second half of 2028.",
+        "material-weakness": "We previously identified a material weakness in our internal control over financial reporting for the years ended December 31, 2023 and 2022."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -1944,12 +2725,12 @@
         "regulatory": {
           "510k": 41,
           "pma-denovo": 52,
-          "eu-mdr": 4
+          "eu-mdr": 7
         },
         "quality": {
           "cgmp": 8,
-          "cdmo": 36,
-          "qsr": 3,
+          "cdmo": 8,
+          "qsr": 4,
           "inspection": 3,
           "recall": 9
         },
@@ -1965,10 +2746,16 @@
           "anti-kickback": 1
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
+          "material-weakness": 1,
           "egc": 21
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has a net loss from operations, negative cash flows from operations, and an accumulated deficit and that raises substantial doubt about its ability to continue as a going concern.",
+        "material-weakness": "During the periods presented in our financial statements included elsewhere in this prospectus material weaknesses in internal control over financial reporting was identified in connection with complex debt and equity transactions."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2010,8 +2797,8 @@
           "phase-1": 4,
           "phase-2": 11,
           "phase-3": 29,
-          "pivotal": 3,
-          "topline": 3,
+          "pivotal": 5,
+          "topline": 8,
           "clinical-hold": 14,
           "clinical-validation": 3
         },
@@ -2038,9 +2825,14 @@
         },
         "financial": {
           "egc": 21,
-          "runway": 1
+          "runway": 6,
+          "dual-class": 2
         }
       },
+      "quotes": {
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering together with our existing cash and cash equivalents, and an upfront payment of $50.0 million we expect to receive from Regeneron, will be sufficient to fund our operations into the second half of 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2082,8 +2874,8 @@
           "phase-1": 7,
           "phase-2": 68,
           "phase-3": 57,
-          "pivotal": 2,
-          "topline": 13,
+          "pivotal": 5,
+          "topline": 21,
           "clinical-hold": 14
         },
         "regulatory": {
@@ -2092,12 +2884,12 @@
           "expedited": 59,
           "510k": 32,
           "pma-denovo": 17,
-          "eu-mdr": 10
+          "eu-mdr": 11
         },
         "quality": {
           "cgmp": 27,
           "cdmo": 33,
-          "qsr": 3,
+          "qsr": 4,
           "inspection": 8,
           "recall": 20
         },
@@ -2112,11 +2904,17 @@
           "anti-kickback": 9
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
           "egc": 38,
-          "runway": 2
+          "runway": 4,
+          "dual-class": 1
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has incurred significant net losses and negative cash flows from operations since inception that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering, together with our existing cash, cash equivalents and short-term investments, will be sufficient to fund our operations into 2028."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2132,7 +2930,7 @@
       "sic": 2836,
       "sicDescription": "Biological Products, (No Diagnostic Substances)",
       "sectorBasis": "SEC SIC 2836 (Biological Products, (No Diagnostic Substances)); prospectus business description read and consistent",
-      "profile": "Clinical-stage in vivo CRISPR genome-editing therapies",
+      "profile": "Clinical-stage in vivo CRISPR therapies for disease prevention and lasting treatment",
       "offeringType": "underwritten IPO",
       "stateOfIncorporation": "DE",
       "exchanges": [
@@ -2159,7 +2957,7 @@
           "phase-2": 3,
           "phase-3": 2,
           "pivotal": 1,
-          "topline": 2,
+          "topline": 5,
           "clinical-hold": 4
         },
         "regulatory": {
@@ -2184,10 +2982,16 @@
           "anti-kickback": 11
         },
         "financial": {
+          "going-concern": 1,
           "egc": 34,
-          "runway": 1
+          "runway": 4
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has incurred recurring losses since inception that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "We believe that our existing cash, cash equivalents, and investments, together with the net proceeds from this offering and the concurrent private placement, will be sufficient for us to fund our operations and capital expenses into the first half of 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2229,7 +3033,7 @@
           "phase-1": 9,
           "phase-2": 10,
           "phase-3": 55,
-          "topline": 5,
+          "topline": 8,
           "clinical-hold": 3
         },
         "regulatory": {
@@ -2254,12 +3058,18 @@
           "anti-kickback": 3
         },
         "financial": {
-          "material-weakness": 1,
+          "going-concern": 1,
+          "material-weakness": 2,
           "egc": 27,
-          "runway": 2,
-          "dual-class": 59
+          "runway": 4
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has an accumulated deficit, has incurred recurring losses from operations, has a history of cash used in operations, and lacks sufficient liquidity to sustain operations that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "We believe that the estimated net proceeds from this offering, together with our existing cash and cash equivalents will enable us to fund our operating expenses and capital expenditure requirements through June 2028.",
+        "material-weakness": "We have previously identified a material weakness in our internal control over financial reporting and may identify additional material weaknesses in the future."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2327,9 +3137,14 @@
           "anti-kickback": 10
         },
         "financial": {
-          "egc": 26
+          "egc": 26,
+          "runway": 7
         }
       },
+      "quotes": {
+        "runway": "Based on our current operating plan, we believe that the net proceeds from this offering, together with our existing cash, cash equivalents and marketable securities will be sufficient for us to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2371,8 +3186,8 @@
           "phase-1": 20,
           "phase-2": 77,
           "phase-3": 110,
-          "pivotal": 7,
-          "topline": 3,
+          "pivotal": 10,
+          "topline": 9,
           "clinical-hold": 9,
           "clinical-validation": 1
         },
@@ -2399,9 +3214,13 @@
         },
         "financial": {
           "egc": 31,
-          "runway": 2
+          "runway": 5
         }
       },
+      "quotes": {
+        "runway": "We believe, based on our current operating plan, that the net proceeds from this offering, together with our existing cash and cash equivalents, will be sufficient to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2443,8 +3262,8 @@
           "phase-1": 63,
           "phase-2": 23,
           "phase-3": 6,
-          "pivotal": 1,
-          "topline": 1,
+          "pivotal": 7,
+          "topline": 8,
           "clinical-hold": 4,
           "clinical-validation": 2
         },
@@ -2471,10 +3290,16 @@
           "anti-kickback": 13
         },
         "financial": {
-          "going-concern": 3,
-          "egc": 39
+          "going-concern": 4,
+          "egc": 39,
+          "runway": 7
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has incurred net losses and negative cash flows from operations since inception, has a significant accumulated deficit and expects to continue to incur net losses for the foreseeable future which are factors that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the estimated net proceeds from this offering, will be sufficient to fund our projected operating expenses and capital expenditures into the first quarter of 2028."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2516,8 +3341,8 @@
           "phase-1": 33,
           "phase-2": 28,
           "phase-3": 39,
-          "pivotal": 9,
-          "topline": 16,
+          "pivotal": 11,
+          "topline": 23,
           "clinical-hold": 7,
           "clinical-validation": 2
         },
@@ -2534,7 +3359,6 @@
         },
         "commercial": {
           "reimbursement": 60,
-          "coding": 39,
           "medicare": 56,
           "payer": 50,
           "sales-force": 7
@@ -2544,11 +3368,18 @@
           "anti-kickback": 13
         },
         "financial": {
-          "going-concern": 4,
+          "going-concern": 5,
           "material-weakness": 3,
-          "egc": 33
+          "egc": 33,
+          "runway": 4
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has incurred net losses and negative cash flows from operations since inception that raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current operating plan, we estimate that our existing cash and cash equivalents as of the date of this prospectus, together with the net proceeds from this offering, will be sufficient to fund our projected operating expenses and capital expenditure requirements through the end of 2028.",
+        "material-weakness": "We identified a material weakness in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2591,7 +3422,7 @@
           "phase-2": 32,
           "phase-3": 10,
           "pivotal": 2,
-          "topline": 2,
+          "topline": 4,
           "clinical-hold": 14
         },
         "regulatory": {
@@ -2616,12 +3447,18 @@
           "anti-kickback": 5
         },
         "financial": {
-          "going-concern": 1,
+          "going-concern": 2,
           "material-weakness": 2,
           "egc": 31,
-          "runway": 2
+          "runway": 6
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 3 to the financial statements, the Company has suffered recurring losses from operations and has not generated positive cash flows from operations which raise substantial doubt about its ability to continue as a going concern.",
+        "runway": "Based on our current plans, we believe our existing cash and cash equivalents, together with the net proceeds from this offering, will be sufficient to fund our operations and capital expenditure requirements through 2028.",
+        "material-weakness": "We have identified material weaknesses in our internal control over financial reporting."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2663,7 +3500,8 @@
           "phase-1": 37,
           "phase-2": 2,
           "phase-3": 3,
-          "topline": 6,
+          "pivotal": 1,
+          "topline": 7,
           "clinical-hold": 5,
           "clinical-validation": 2
         },
@@ -2689,11 +3527,16 @@
           "anti-kickback": 10
         },
         "financial": {
-          "going-concern": 4,
+          "going-concern": 5,
           "egc": 31,
-          "runway": 2
+          "runway": 5
         }
       },
+      "quotes": {
+        "going-concern": "The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has suffered recurring losses from operations, and has stated that substantial doubt exists about the Company’s ability to continue as a going concern.",
+        "runway": "Based on our current operating plan, we believe that the net proceeds from this offering, together with our existing cash, cash equivalents and marketable securities will be sufficient for us to fund our operations into 2029."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
@@ -2736,7 +3579,7 @@
           "phase-2": 51,
           "phase-3": 44,
           "pivotal": 5,
-          "topline": 6,
+          "topline": 16,
           "clinical-hold": 10,
           "clinical-validation": 9
         },
@@ -2762,9 +3605,14 @@
           "anti-kickback": 11
         },
         "financial": {
-          "egc": 32
+          "egc": 32,
+          "runway": 6
         }
       },
+      "quotes": {
+        "runway": "Based on our current operating plans, we believe that the net proceeds from this offering and concurrent private placement, along with our existing cash, cash equivalents, and short-term investments as of the date of this prospectus, will be sufficient to fund our projected operating expenses and capital expenditure requirements into 2030."
+      },
+      "signalsRead": "2026-12",
       "verified": "2026-10",
       "status": "verified",
       "gaps": [
