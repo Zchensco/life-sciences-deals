@@ -17,7 +17,9 @@ configs:
 
 # Life Sciences & Healthcare IPO Index dataset
 
-Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.25145493.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639562.svg)](https://doi.org/10.5281/zenodo.25639562)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25639562 (all versions: https://doi.org/10.5281/zenodo.25145493).
 
 39 US life sciences and healthcare IPOs and direct listings with final prospectuses filed between 3 July 2025 and 28 September 2026, traced through 410 SEC EDGAR filing records, with offering size and lead program stage read from the prospectus. Also licensing terms disclosed by the same companies, and sale process facts and contingent value right terms from US life sciences acquisitions.
 
